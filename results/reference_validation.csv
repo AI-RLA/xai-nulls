@@ -1,0 +1,26 @@
+dataset,arch,method,reference,check,n,worst,median,passes
+plantvillage,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"14x14 map before rescaling, max |diff| / max",46,1.7191892766277306e-05,2.1082836099139968e-07,True
+plantvillage,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"end-to-end 224x224 output, Pearson r",46,0.9999999998962348,0.9999999999999756,True
+plantvillage,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"all-zero maps: ours 2, reference 2, both 2",48,0.0,,True
+plantvillage,vit_b16,attention_rollout,timm's own attention weights + float64 rollout (Abnar & Zuidema 2020),"14x14 map, max |diff| / max",48,1.008720939175303e-06,4.460141220649483e-07,True
+plantvillage,vit_b16,attention_rollout,vit-explain convention (map / max),Pearson r,48,0.9999999999989003,0.9999999999997438,True
+deepweeds,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"14x14 map before rescaling, max |diff| / max",44,1.1419068641771446e-06,2.5654675539499294e-07,True
+deepweeds,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"end-to-end 224x224 output, Pearson r",44,0.9999999999996716,0.99999999999997,True
+deepweeds,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"all-zero maps: ours 4, reference 4, both 4",48,0.0,,True
+deepweeds,vit_b16,attention_rollout,timm's own attention weights + float64 rollout (Abnar & Zuidema 2020),"14x14 map, max |diff| / max",48,1.281145827505256e-06,6.701558104739509e-07,True
+deepweeds,vit_b16,attention_rollout,vit-explain convention (map / max),Pearson r,48,0.9999999999990709,0.9999999999995977,True
+plantseg,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"14x14 map before rescaling, max |diff| / max",47,8.529962087777676e-07,2.1689677964786824e-07,True
+plantseg,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"end-to-end 224x224 output, Pearson r",47,0.9999999999995347,0.9999999999999657,True
+plantseg,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"all-zero maps: ours 1, reference 1, both 1",48,0.0,,True
+plantseg,vit_b16,attention_rollout,timm's own attention weights + float64 rollout (Abnar & Zuidema 2020),"14x14 map, max |diff| / max",48,1.6332700861449426e-06,5.542459198512633e-07,True
+plantseg,vit_b16,attention_rollout,vit-explain convention (map / max),Pearson r,48,0.9999999999992012,0.999999999999724,True
+bracol,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"14x14 map before rescaling, max |diff| / max",12,5.166591108718421e-06,3.1111241582948423e-07,True
+bracol,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"end-to-end 224x224 output, Pearson r",12,0.9999999999887712,0.9999999999999831,True
+bracol,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"all-zero maps: ours 36, reference 36, both 36",48,0.0,,True
+bracol,vit_b16,attention_rollout,timm's own attention weights + float64 rollout (Abnar & Zuidema 2020),"14x14 map, max |diff| / max",48,1.2286362816033176e-06,6.212040251973999e-07,True
+bracol,vit_b16,attention_rollout,vit-explain convention (map / max),Pearson r,48,0.9999999999994816,0.9999999999997662,True
+carrotweeds,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"14x14 map before rescaling, max |diff| / max",23,2.919586449934286e-06,2.2009112399246078e-07,True
+carrotweeds,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"end-to-end 224x224 output, Pearson r",23,0.9999999999995363,0.9999999999999712,True
+carrotweeds,vit_b16,vit_gradcam,pytorch-grad-cam 1.5.4,"all-zero maps: ours 25, reference 25, both 25",48,0.0,,True
+carrotweeds,vit_b16,attention_rollout,timm's own attention weights + float64 rollout (Abnar & Zuidema 2020),"14x14 map, max |diff| / max",48,1.3886129459297732e-06,6.626705953374649e-07,True
+carrotweeds,vit_b16,attention_rollout,vit-explain convention (map / max),Pearson r,48,0.9999999999993897,0.999999999999765,True

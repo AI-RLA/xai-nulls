@@ -1,0 +1,1501 @@
+dataset,arch,category,metric,method,is_null,n,n_finite,mean,status
+plantvillage,resnet50,complexity,complexity,centred_gaussian@s100,True,100,100,10.791321690200892,ok
+plantvillage,resnet50,complexity,complexity,centred_gaussian@s20,True,100,100,8.829340879735264,ok
+plantvillage,resnet50,complexity,complexity,centred_gaussian@s40,True,100,100,10.16084302418898,ok
+plantvillage,resnet50,complexity,complexity,centred_gaussian@s56,True,100,100,10.569195625421942,ok
+plantvillage,resnet50,complexity,complexity,centred_gaussian@s70,True,100,100,10.7040717269609,ok
+plantvillage,resnet50,complexity,complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantvillage,resnet50,complexity,complexity,dataset_mean,True,100,100,10.523475173823511,ok
+plantvillage,resnet50,complexity,complexity,gradcam,False,100,100,10.335461136842689,ok
+plantvillage,resnet50,complexity,complexity,integrated_gradients,False,100,100,10.178100514503514,ok
+plantvillage,resnet50,complexity,complexity,kernelshap,False,100,100,10.572640537665809,ok
+plantvillage,resnet50,complexity,complexity,lime,False,100,100,10.560429113129056,ok
+plantvillage,resnet50,complexity,complexity,random_uniform,True,100,100,10.630235949952024,ok
+plantvillage,resnet50,complexity,effective_complexity,centred_gaussian@s100,True,100,100,50176.0,ok
+plantvillage,resnet50,complexity,effective_complexity,centred_gaussian@s20,True,100,100,28968.0,ok
+plantvillage,resnet50,complexity,effective_complexity,centred_gaussian@s40,True,100,100,50176.0,ok
+plantvillage,resnet50,complexity,effective_complexity,centred_gaussian@s56,True,100,100,50176.0,ok
+plantvillage,resnet50,complexity,effective_complexity,centred_gaussian@s70,True,100,100,50176.0,ok
+plantvillage,resnet50,complexity,effective_complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantvillage,resnet50,complexity,effective_complexity,dataset_mean,True,100,100,50176.0,ok
+plantvillage,resnet50,complexity,effective_complexity,gradcam,False,100,100,50065.33,ok
+plantvillage,resnet50,complexity,effective_complexity,integrated_gradients,False,100,100,50097.33,ok
+plantvillage,resnet50,complexity,effective_complexity,kernelshap,False,100,100,50176.0,ok
+plantvillage,resnet50,complexity,effective_complexity,lime,False,100,100,48533.48,ok
+plantvillage,resnet50,complexity,effective_complexity,random_uniform,True,100,100,50175.38,ok
+plantvillage,vit_b16,complexity,complexity,attention_rollout,False,100,100,10.718362421419696,ok
+plantvillage,vit_b16,complexity,complexity,centred_gaussian@s100,True,100,100,10.791321690200892,ok
+plantvillage,vit_b16,complexity,complexity,centred_gaussian@s20,True,100,100,8.829340879735264,ok
+plantvillage,vit_b16,complexity,complexity,centred_gaussian@s40,True,100,100,10.16084302418898,ok
+plantvillage,vit_b16,complexity,complexity,centred_gaussian@s56,True,100,100,10.569195625421942,ok
+plantvillage,vit_b16,complexity,complexity,centred_gaussian@s70,True,100,100,10.7040717269609,ok
+plantvillage,vit_b16,complexity,complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantvillage,vit_b16,complexity,complexity,dataset_mean,True,100,100,10.730536928852953,ok
+plantvillage,vit_b16,complexity,complexity,integrated_gradients,False,100,100,9.96243686371636,ok
+plantvillage,vit_b16,complexity,complexity,kernelshap,False,100,100,10.50478273376118,ok
+plantvillage,vit_b16,complexity,complexity,lime,False,100,100,10.348684295836213,ok
+plantvillage,vit_b16,complexity,complexity,random_uniform,True,100,100,10.630235949952024,ok
+plantvillage,vit_b16,complexity,complexity,vit_gradcam,False,100,98,10.249307868467923,ok
+plantvillage,vit_b16,complexity,effective_complexity,attention_rollout,False,100,100,50176.0,ok
+plantvillage,vit_b16,complexity,effective_complexity,centred_gaussian@s100,True,100,100,50176.0,ok
+plantvillage,vit_b16,complexity,effective_complexity,centred_gaussian@s20,True,100,100,28968.0,ok
+plantvillage,vit_b16,complexity,effective_complexity,centred_gaussian@s40,True,100,100,50176.0,ok
+plantvillage,vit_b16,complexity,effective_complexity,centred_gaussian@s56,True,100,100,50176.0,ok
+plantvillage,vit_b16,complexity,effective_complexity,centred_gaussian@s70,True,100,100,50176.0,ok
+plantvillage,vit_b16,complexity,effective_complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantvillage,vit_b16,complexity,effective_complexity,dataset_mean,True,100,100,50176.0,ok
+plantvillage,vit_b16,complexity,effective_complexity,integrated_gradients,False,100,100,50003.66,ok
+plantvillage,vit_b16,complexity,effective_complexity,kernelshap,False,100,100,50176.0,ok
+plantvillage,vit_b16,complexity,effective_complexity,lime,False,100,100,46988.81,ok
+plantvillage,vit_b16,complexity,effective_complexity,random_uniform,True,100,100,50175.38,ok
+plantvillage,vit_b16,complexity,effective_complexity,vit_gradcam,False,100,100,38105.9,ok
+deepweeds,resnet50,complexity,complexity,centred_gaussian@s100,True,100,100,10.791321690200892,ok
+deepweeds,resnet50,complexity,complexity,centred_gaussian@s20,True,100,100,8.829340879735264,ok
+deepweeds,resnet50,complexity,complexity,centred_gaussian@s40,True,100,100,10.16084302418898,ok
+deepweeds,resnet50,complexity,complexity,centred_gaussian@s56,True,100,100,10.569195625421942,ok
+deepweeds,resnet50,complexity,complexity,centred_gaussian@s70,True,100,100,10.7040717269609,ok
+deepweeds,resnet50,complexity,complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+deepweeds,resnet50,complexity,complexity,dataset_mean,True,100,100,10.46315833371564,ok
+deepweeds,resnet50,complexity,complexity,gradcam,False,100,100,10.25563187520405,ok
+deepweeds,resnet50,complexity,complexity,integrated_gradients,False,100,100,10.224536035426542,ok
+deepweeds,resnet50,complexity,complexity,kernelshap,False,100,100,10.493734369663423,ok
+deepweeds,resnet50,complexity,complexity,lime,False,100,100,10.47968344745136,ok
+deepweeds,resnet50,complexity,complexity,random_uniform,True,100,100,10.63004468167641,ok
+deepweeds,resnet50,complexity,effective_complexity,centred_gaussian@s100,True,100,100,50176.0,ok
+deepweeds,resnet50,complexity,effective_complexity,centred_gaussian@s20,True,100,100,28968.0,ok
+deepweeds,resnet50,complexity,effective_complexity,centred_gaussian@s40,True,100,100,50176.0,ok
+deepweeds,resnet50,complexity,effective_complexity,centred_gaussian@s56,True,100,100,50176.0,ok
+deepweeds,resnet50,complexity,effective_complexity,centred_gaussian@s70,True,100,100,50176.0,ok
+deepweeds,resnet50,complexity,effective_complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+deepweeds,resnet50,complexity,effective_complexity,dataset_mean,True,100,100,50176.0,ok
+deepweeds,resnet50,complexity,effective_complexity,gradcam,False,100,100,50155.86,ok
+deepweeds,resnet50,complexity,effective_complexity,integrated_gradients,False,100,100,50115.4,ok
+deepweeds,resnet50,complexity,effective_complexity,kernelshap,False,100,100,50085.03,ok
+deepweeds,resnet50,complexity,effective_complexity,lime,False,100,100,49209.12,ok
+deepweeds,resnet50,complexity,effective_complexity,random_uniform,True,100,100,50175.37,ok
+deepweeds,vit_b16,complexity,complexity,attention_rollout,False,100,100,10.733051114988417,ok
+deepweeds,vit_b16,complexity,complexity,centred_gaussian@s100,True,100,100,10.791321690200892,ok
+deepweeds,vit_b16,complexity,complexity,centred_gaussian@s20,True,100,100,8.829340879735264,ok
+deepweeds,vit_b16,complexity,complexity,centred_gaussian@s40,True,100,100,10.16084302418898,ok
+deepweeds,vit_b16,complexity,complexity,centred_gaussian@s56,True,100,100,10.569195625421942,ok
+deepweeds,vit_b16,complexity,complexity,centred_gaussian@s70,True,100,100,10.7040717269609,ok
+deepweeds,vit_b16,complexity,complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+deepweeds,vit_b16,complexity,complexity,dataset_mean,True,100,100,10.809303348630822,ok
+deepweeds,vit_b16,complexity,complexity,integrated_gradients,False,100,100,10.015634577016446,ok
+deepweeds,vit_b16,complexity,complexity,kernelshap,False,100,100,10.550134745734765,ok
+deepweeds,vit_b16,complexity,complexity,lime,False,100,100,10.419692951394133,ok
+deepweeds,vit_b16,complexity,complexity,random_uniform,True,100,100,10.63004468167641,ok
+deepweeds,vit_b16,complexity,complexity,vit_gradcam,False,100,94,9.815879895747608,ok
+deepweeds,vit_b16,complexity,effective_complexity,attention_rollout,False,100,100,50176.0,ok
+deepweeds,vit_b16,complexity,effective_complexity,centred_gaussian@s100,True,100,100,50176.0,ok
+deepweeds,vit_b16,complexity,effective_complexity,centred_gaussian@s20,True,100,100,28968.0,ok
+deepweeds,vit_b16,complexity,effective_complexity,centred_gaussian@s40,True,100,100,50176.0,ok
+deepweeds,vit_b16,complexity,effective_complexity,centred_gaussian@s56,True,100,100,50176.0,ok
+deepweeds,vit_b16,complexity,effective_complexity,centred_gaussian@s70,True,100,100,50176.0,ok
+deepweeds,vit_b16,complexity,effective_complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+deepweeds,vit_b16,complexity,effective_complexity,dataset_mean,True,100,100,50176.0,ok
+deepweeds,vit_b16,complexity,effective_complexity,integrated_gradients,False,100,100,49982.19,ok
+deepweeds,vit_b16,complexity,effective_complexity,kernelshap,False,100,100,50176.0,ok
+deepweeds,vit_b16,complexity,effective_complexity,lime,False,100,100,47789.64,ok
+deepweeds,vit_b16,complexity,effective_complexity,random_uniform,True,100,100,50175.37,ok
+deepweeds,vit_b16,complexity,effective_complexity,vit_gradcam,False,100,100,31924.65,ok
+bracol,resnet50,complexity,complexity,centred_gaussian@s100,True,100,100,10.791321690200892,ok
+bracol,resnet50,complexity,complexity,centred_gaussian@s20,True,100,100,8.829340879735264,ok
+bracol,resnet50,complexity,complexity,centred_gaussian@s40,True,100,100,10.16084302418898,ok
+bracol,resnet50,complexity,complexity,centred_gaussian@s56,True,100,100,10.569195625421942,ok
+bracol,resnet50,complexity,complexity,centred_gaussian@s70,True,100,100,10.7040717269609,ok
+bracol,resnet50,complexity,complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+bracol,resnet50,complexity,complexity,dataset_mean,True,100,100,10.469970775661736,ok
+bracol,resnet50,complexity,complexity,gradcam,False,100,100,9.951180104299771,ok
+bracol,resnet50,complexity,complexity,integrated_gradients,False,100,100,10.18715001676382,ok
+bracol,resnet50,complexity,complexity,kernelshap,False,100,100,10.487344439592457,ok
+bracol,resnet50,complexity,complexity,lime,False,100,100,10.241012590471898,ok
+bracol,resnet50,complexity,complexity,random_uniform,True,100,100,10.630074648183497,ok
+bracol,resnet50,complexity,effective_complexity,centred_gaussian@s100,True,100,100,50176.0,ok
+bracol,resnet50,complexity,effective_complexity,centred_gaussian@s20,True,100,100,28968.0,ok
+bracol,resnet50,complexity,effective_complexity,centred_gaussian@s40,True,100,100,50176.0,ok
+bracol,resnet50,complexity,effective_complexity,centred_gaussian@s56,True,100,100,50176.0,ok
+bracol,resnet50,complexity,effective_complexity,centred_gaussian@s70,True,100,100,50176.0,ok
+bracol,resnet50,complexity,effective_complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+bracol,resnet50,complexity,effective_complexity,dataset_mean,True,100,100,50176.0,ok
+bracol,resnet50,complexity,effective_complexity,gradcam,False,100,100,50070.47,ok
+bracol,resnet50,complexity,effective_complexity,integrated_gradients,False,100,100,50103.53,ok
+bracol,resnet50,complexity,effective_complexity,kernelshap,False,100,100,50176.0,ok
+bracol,resnet50,complexity,effective_complexity,lime,False,100,100,42665.12,ok
+bracol,resnet50,complexity,effective_complexity,random_uniform,True,100,100,50175.49,ok
+bracol,vit_b16,complexity,complexity,attention_rollout,False,100,100,10.620118757290996,ok
+bracol,vit_b16,complexity,complexity,centred_gaussian@s100,True,100,100,10.791321690200892,ok
+bracol,vit_b16,complexity,complexity,centred_gaussian@s20,True,100,100,8.829340879735264,ok
+bracol,vit_b16,complexity,complexity,centred_gaussian@s40,True,100,100,10.16084302418898,ok
+bracol,vit_b16,complexity,complexity,centred_gaussian@s56,True,100,100,10.569195625421942,ok
+bracol,vit_b16,complexity,complexity,centred_gaussian@s70,True,100,100,10.7040717269609,ok
+bracol,vit_b16,complexity,complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+bracol,vit_b16,complexity,complexity,dataset_mean,True,100,100,10.678500041562172,ok
+bracol,vit_b16,complexity,complexity,integrated_gradients,False,100,100,9.441647560393362,ok
+bracol,vit_b16,complexity,complexity,kernelshap,False,100,100,10.45783339721966,ok
+bracol,vit_b16,complexity,complexity,lime,False,100,100,10.073706184620702,ok
+bracol,vit_b16,complexity,complexity,random_uniform,True,100,100,10.630074648183497,ok
+bracol,vit_b16,complexity,complexity,vit_gradcam,False,100,28,9.71998750555086,ok
+bracol,vit_b16,complexity,effective_complexity,attention_rollout,False,100,100,50176.0,ok
+bracol,vit_b16,complexity,effective_complexity,centred_gaussian@s100,True,100,100,50176.0,ok
+bracol,vit_b16,complexity,effective_complexity,centred_gaussian@s20,True,100,100,28968.0,ok
+bracol,vit_b16,complexity,effective_complexity,centred_gaussian@s40,True,100,100,50176.0,ok
+bracol,vit_b16,complexity,effective_complexity,centred_gaussian@s56,True,100,100,50176.0,ok
+bracol,vit_b16,complexity,effective_complexity,centred_gaussian@s70,True,100,100,50176.0,ok
+bracol,vit_b16,complexity,effective_complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+bracol,vit_b16,complexity,effective_complexity,dataset_mean,True,100,100,50176.0,ok
+bracol,vit_b16,complexity,effective_complexity,integrated_gradients,False,100,100,49610.6,ok
+bracol,vit_b16,complexity,effective_complexity,kernelshap,False,100,100,50176.0,ok
+bracol,vit_b16,complexity,effective_complexity,lime,False,100,100,42846.5,ok
+bracol,vit_b16,complexity,effective_complexity,random_uniform,True,100,100,50175.49,ok
+bracol,vit_b16,complexity,effective_complexity,vit_gradcam,False,100,100,8771.99,ok
+plantvillage,resnet50,axiomatic,completeness,centred_gaussian@s100,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,completeness,centred_gaussian@s20,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,completeness,centred_gaussian@s40,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,completeness,centred_gaussian@s56,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,completeness,centred_gaussian@s70,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,completeness,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantvillage,resnet50,axiomatic,completeness,dataset_mean,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,completeness,gradcam,False,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,completeness,integrated_gradients,False,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,completeness,kernelshap,False,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,completeness,lime,False,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,completeness,random_uniform,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,completeness_error,centred_gaussian@s100,True,100,100,1600.5847886903755,ok
+plantvillage,resnet50,axiomatic,completeness_error,centred_gaussian@s20,True,100,100,116.8515530816952,ok
+plantvillage,resnet50,axiomatic,completeness_error,centred_gaussian@s40,True,100,100,465.6016089345992,ok
+plantvillage,resnet50,axiomatic,completeness_error,centred_gaussian@s56,True,100,100,840.7936166855071,ok
+plantvillage,resnet50,axiomatic,completeness_error,centred_gaussian@s70,True,100,100,1143.5797189468965,ok
+plantvillage,resnet50,axiomatic,completeness_error,constant,True,100,100,2351.835183111886,ok
+plantvillage,resnet50,axiomatic,completeness_error,dataset_mean,True,100,100,1066.4966370270952,ok
+plantvillage,resnet50,axiomatic,completeness_error,gradcam,False,100,100,566.6538864788694,ok
+plantvillage,resnet50,axiomatic,completeness_error,integrated_gradients,False,100,100,0.1132667232424127,ok
+plantvillage,resnet50,axiomatic,completeness_error,kernelshap,False,100,100,4690.568265031156,ok
+plantvillage,resnet50,axiomatic,completeness_error,lime,False,100,100,4229.946191149748,ok
+plantvillage,resnet50,axiomatic,completeness_error,random_uniform,True,100,100,1175.6345651485997,ok
+plantvillage,resnet50,axiomatic,input_invariance,centred_gaussian@s100,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,resnet50,axiomatic,input_invariance,centred_gaussian@s20,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,resnet50,axiomatic,input_invariance,centred_gaussian@s40,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,resnet50,axiomatic,input_invariance,centred_gaussian@s56,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,resnet50,axiomatic,input_invariance,centred_gaussian@s70,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,resnet50,axiomatic,input_invariance,constant,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,resnet50,axiomatic,input_invariance,dataset_mean,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,resnet50,axiomatic,input_invariance,gradcam,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,resnet50,axiomatic,input_invariance,integrated_gradients,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,resnet50,axiomatic,input_invariance,kernelshap,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,resnet50,axiomatic,input_invariance,lime,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,resnet50,axiomatic,input_invariance,random_uniform,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s100,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s20,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s40,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s56,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s70,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_dev,constant,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_dev,dataset_mean,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_dev,gradcam,False,100,100,0.0258953938952735,ok
+plantvillage,resnet50,axiomatic,input_invariance_dev,integrated_gradients,False,100,100,0.3616227769686743,ok
+plantvillage,resnet50,axiomatic,input_invariance_dev,kernelshap,False,100,100,0.4878836589578007,ok
+plantvillage,resnet50,axiomatic,input_invariance_dev,lime,False,100,100,0.2027885143628835,ok
+plantvillage,resnet50,axiomatic,input_invariance_dev,random_uniform,True,100,100,0.9960370702831398,ok
+plantvillage,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s100,True,100,100,1.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s20,True,100,100,1.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s40,True,100,100,1.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s56,True,100,100,1.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s70,True,100,100,1.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_repaired,constant,True,100,100,1.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_repaired,dataset_mean,True,100,100,1.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_repaired,gradcam,False,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_repaired,integrated_gradients,False,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_repaired,kernelshap,False,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_repaired,lime,False,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,input_invariance_repaired,random_uniform,True,100,100,0.0,ok
+plantvillage,resnet50,axiomatic,non_sensitivity,centred_gaussian@s100,True,100,100,2.0,ok
+plantvillage,resnet50,axiomatic,non_sensitivity,centred_gaussian@s20,True,100,100,2.0,ok
+plantvillage,resnet50,axiomatic,non_sensitivity,centred_gaussian@s40,True,100,100,2.0,ok
+plantvillage,resnet50,axiomatic,non_sensitivity,centred_gaussian@s56,True,100,100,2.0,ok
+plantvillage,resnet50,axiomatic,non_sensitivity,centred_gaussian@s70,True,100,100,2.0,ok
+plantvillage,resnet50,axiomatic,non_sensitivity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantvillage,resnet50,axiomatic,non_sensitivity,dataset_mean,True,100,100,2.0,ok
+plantvillage,resnet50,axiomatic,non_sensitivity,gradcam,False,100,100,2.0,ok
+plantvillage,resnet50,axiomatic,non_sensitivity,integrated_gradients,False,100,100,2.0,ok
+plantvillage,resnet50,axiomatic,non_sensitivity,kernelshap,False,100,100,2.0,ok
+plantvillage,resnet50,axiomatic,non_sensitivity,lime,False,100,100,1.98,ok
+plantvillage,resnet50,axiomatic,non_sensitivity,random_uniform,True,100,100,2.0,ok
+bracol,resnet50,axiomatic,completeness,centred_gaussian@s100,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,completeness,centred_gaussian@s20,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,completeness,centred_gaussian@s40,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,completeness,centred_gaussian@s56,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,completeness,centred_gaussian@s70,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,completeness,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+bracol,resnet50,axiomatic,completeness,dataset_mean,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,completeness,gradcam,False,100,100,0.0,ok
+bracol,resnet50,axiomatic,completeness,integrated_gradients,False,100,100,0.0,ok
+bracol,resnet50,axiomatic,completeness,kernelshap,False,100,100,0.0,ok
+bracol,resnet50,axiomatic,completeness,lime,False,100,100,0.0,ok
+bracol,resnet50,axiomatic,completeness,random_uniform,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,completeness_error,centred_gaussian@s100,True,100,100,106910.21554269614,ok
+bracol,resnet50,axiomatic,completeness_error,centred_gaussian@s20,True,100,100,7866.027853824016,ok
+bracol,resnet50,axiomatic,completeness_error,centred_gaussian@s40,True,100,100,31146.26796668328,ok
+bracol,resnet50,axiomatic,completeness_error,centred_gaussian@s56,True,100,100,56191.59737173707,ok
+bracol,resnet50,axiomatic,completeness_error,centred_gaussian@s70,True,100,100,76403.58886875064,ok
+bracol,resnet50,axiomatic,completeness_error,constant,True,100,100,157058.70806190497,ok
+bracol,resnet50,axiomatic,completeness_error,dataset_mean,True,100,100,52656.33307769901,ok
+bracol,resnet50,axiomatic,completeness_error,gradcam,False,100,100,2359.902726339457,ok
+bracol,resnet50,axiomatic,completeness_error,integrated_gradients,False,100,100,24.683785350047025,ok
+bracol,resnet50,axiomatic,completeness_error,kernelshap,False,100,100,5293.824449053808,ok
+bracol,resnet50,axiomatic,completeness_error,lime,False,100,100,43864.28950795036,ok
+bracol,resnet50,axiomatic,completeness_error,random_uniform,True,100,100,78344.58576285564,ok
+bracol,resnet50,axiomatic,input_invariance,centred_gaussian@s100,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,resnet50,axiomatic,input_invariance,centred_gaussian@s20,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,resnet50,axiomatic,input_invariance,centred_gaussian@s40,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,resnet50,axiomatic,input_invariance,centred_gaussian@s56,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,resnet50,axiomatic,input_invariance,centred_gaussian@s70,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,resnet50,axiomatic,input_invariance,constant,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,resnet50,axiomatic,input_invariance,dataset_mean,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,resnet50,axiomatic,input_invariance,gradcam,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,resnet50,axiomatic,input_invariance,integrated_gradients,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,resnet50,axiomatic,input_invariance,kernelshap,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,resnet50,axiomatic,input_invariance,lime,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,resnet50,axiomatic,input_invariance,random_uniform,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s100,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s20,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s40,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s56,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s70,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,input_invariance_dev,constant,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,input_invariance_dev,dataset_mean,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,input_invariance_dev,gradcam,False,100,100,0.0749308557076978,ok
+bracol,resnet50,axiomatic,input_invariance_dev,integrated_gradients,False,100,100,0.3278264369951869,ok
+bracol,resnet50,axiomatic,input_invariance_dev,kernelshap,False,100,100,0.3989427473202226,ok
+bracol,resnet50,axiomatic,input_invariance_dev,lime,False,100,100,0.2424133045843974,ok
+bracol,resnet50,axiomatic,input_invariance_dev,random_uniform,True,100,100,0.9958251440235136,ok
+bracol,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s100,True,100,100,1.0,ok
+bracol,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s20,True,100,100,1.0,ok
+bracol,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s40,True,100,100,1.0,ok
+bracol,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s56,True,100,100,1.0,ok
+bracol,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s70,True,100,100,1.0,ok
+bracol,resnet50,axiomatic,input_invariance_repaired,constant,True,100,100,1.0,ok
+bracol,resnet50,axiomatic,input_invariance_repaired,dataset_mean,True,100,100,1.0,ok
+bracol,resnet50,axiomatic,input_invariance_repaired,gradcam,False,100,100,0.0,ok
+bracol,resnet50,axiomatic,input_invariance_repaired,integrated_gradients,False,100,100,0.0,ok
+bracol,resnet50,axiomatic,input_invariance_repaired,kernelshap,False,100,100,0.0,ok
+bracol,resnet50,axiomatic,input_invariance_repaired,lime,False,100,100,0.0,ok
+bracol,resnet50,axiomatic,input_invariance_repaired,random_uniform,True,100,100,0.0,ok
+bracol,resnet50,axiomatic,non_sensitivity,centred_gaussian@s100,True,100,100,2.0,ok
+bracol,resnet50,axiomatic,non_sensitivity,centred_gaussian@s20,True,100,100,2.0,ok
+bracol,resnet50,axiomatic,non_sensitivity,centred_gaussian@s40,True,100,100,2.0,ok
+bracol,resnet50,axiomatic,non_sensitivity,centred_gaussian@s56,True,100,100,2.0,ok
+bracol,resnet50,axiomatic,non_sensitivity,centred_gaussian@s70,True,100,100,2.0,ok
+bracol,resnet50,axiomatic,non_sensitivity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+bracol,resnet50,axiomatic,non_sensitivity,dataset_mean,True,100,100,2.0,ok
+bracol,resnet50,axiomatic,non_sensitivity,gradcam,False,100,100,2.0,ok
+bracol,resnet50,axiomatic,non_sensitivity,integrated_gradients,False,100,100,2.0,ok
+bracol,resnet50,axiomatic,non_sensitivity,kernelshap,False,100,100,2.0,ok
+bracol,resnet50,axiomatic,non_sensitivity,lime,False,100,100,1.79,ok
+bracol,resnet50,axiomatic,non_sensitivity,random_uniform,True,100,100,2.0,ok
+deepweeds,resnet50,axiomatic,completeness,centred_gaussian@s100,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,completeness,centred_gaussian@s20,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,completeness,centred_gaussian@s40,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,completeness,centred_gaussian@s56,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,completeness,centred_gaussian@s70,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,completeness,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+deepweeds,resnet50,axiomatic,completeness,dataset_mean,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,completeness,gradcam,False,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,completeness,integrated_gradients,False,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,completeness,kernelshap,False,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,completeness,lime,False,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,completeness,random_uniform,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,completeness_error,centred_gaussian@s100,True,100,100,6877.458585231224,ok
+deepweeds,resnet50,axiomatic,completeness_error,centred_gaussian@s20,True,100,100,506.0361661263221,ok
+deepweeds,resnet50,axiomatic,completeness_error,centred_gaussian@s40,True,100,100,2003.6328170591448,ok
+deepweeds,resnet50,axiomatic,completeness_error,centred_gaussian@s56,True,100,100,3614.776055130807,ok
+deepweeds,resnet50,axiomatic,completeness_error,centred_gaussian@s70,True,100,100,4914.99506609755,ok
+deepweeds,resnet50,axiomatic,completeness_error,constant,True,100,100,10103.46545122625,ok
+deepweeds,resnet50,axiomatic,completeness_error,dataset_mean,True,100,100,3723.679586008095,ok
+deepweeds,resnet50,axiomatic,completeness_error,gradcam,False,100,100,1653.826641575049,ok
+deepweeds,resnet50,axiomatic,completeness_error,integrated_gradients,False,100,100,1.1301869976894208,ok
+deepweeds,resnet50,axiomatic,completeness_error,kernelshap,False,100,100,56203.339695341696,ok
+deepweeds,resnet50,axiomatic,completeness_error,lime,False,100,100,63831.47469823383,ok
+deepweeds,resnet50,axiomatic,completeness_error,random_uniform,True,100,100,5052.251359376767,ok
+deepweeds,resnet50,axiomatic,input_invariance,centred_gaussian@s100,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,resnet50,axiomatic,input_invariance,centred_gaussian@s20,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,resnet50,axiomatic,input_invariance,centred_gaussian@s40,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,resnet50,axiomatic,input_invariance,centred_gaussian@s56,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,resnet50,axiomatic,input_invariance,centred_gaussian@s70,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,resnet50,axiomatic,input_invariance,constant,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,resnet50,axiomatic,input_invariance,dataset_mean,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,resnet50,axiomatic,input_invariance,gradcam,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,resnet50,axiomatic,input_invariance,integrated_gradients,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,resnet50,axiomatic,input_invariance,kernelshap,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,resnet50,axiomatic,input_invariance,lime,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,resnet50,axiomatic,input_invariance,random_uniform,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s100,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s20,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s40,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s56,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s70,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_dev,constant,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_dev,dataset_mean,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_dev,gradcam,False,100,100,0.0419986385883019,ok
+deepweeds,resnet50,axiomatic,input_invariance_dev,integrated_gradients,False,100,100,0.30827017802939,ok
+deepweeds,resnet50,axiomatic,input_invariance_dev,kernelshap,False,100,100,0.036255549632327,ok
+deepweeds,resnet50,axiomatic,input_invariance_dev,lime,False,100,100,0.020106198826233,ok
+deepweeds,resnet50,axiomatic,input_invariance_dev,random_uniform,True,100,100,0.9964036437417698,ok
+deepweeds,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s100,True,100,100,1.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s20,True,100,100,1.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s40,True,100,100,1.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s56,True,100,100,1.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s70,True,100,100,1.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_repaired,constant,True,100,100,1.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_repaired,dataset_mean,True,100,100,1.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_repaired,gradcam,False,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_repaired,integrated_gradients,False,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_repaired,kernelshap,False,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_repaired,lime,False,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,input_invariance_repaired,random_uniform,True,100,100,0.0,ok
+deepweeds,resnet50,axiomatic,non_sensitivity,centred_gaussian@s100,True,100,100,2.0,ok
+deepweeds,resnet50,axiomatic,non_sensitivity,centred_gaussian@s20,True,100,100,2.0,ok
+deepweeds,resnet50,axiomatic,non_sensitivity,centred_gaussian@s40,True,100,100,2.0,ok
+deepweeds,resnet50,axiomatic,non_sensitivity,centred_gaussian@s56,True,100,100,2.0,ok
+deepweeds,resnet50,axiomatic,non_sensitivity,centred_gaussian@s70,True,100,100,2.0,ok
+deepweeds,resnet50,axiomatic,non_sensitivity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+deepweeds,resnet50,axiomatic,non_sensitivity,dataset_mean,True,100,100,2.0,ok
+deepweeds,resnet50,axiomatic,non_sensitivity,gradcam,False,100,100,2.0,ok
+deepweeds,resnet50,axiomatic,non_sensitivity,integrated_gradients,False,100,100,2.0,ok
+deepweeds,resnet50,axiomatic,non_sensitivity,kernelshap,False,100,100,2.0,ok
+deepweeds,resnet50,axiomatic,non_sensitivity,lime,False,100,100,2.0,ok
+deepweeds,resnet50,axiomatic,non_sensitivity,random_uniform,True,100,100,2.0,ok
+plantvillage,vit_b16,axiomatic,completeness,attention_rollout,False,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,completeness,centred_gaussian@s100,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,completeness,centred_gaussian@s20,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,completeness,centred_gaussian@s40,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,completeness,centred_gaussian@s56,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,completeness,centred_gaussian@s70,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,completeness,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantvillage,vit_b16,axiomatic,completeness,dataset_mean,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,completeness,integrated_gradients,False,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,completeness,kernelshap,False,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,completeness,lime,False,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,completeness,random_uniform,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,completeness,vit_gradcam,False,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,completeness_error,attention_rollout,False,100,100,7.373164134237973,ok
+plantvillage,vit_b16,axiomatic,completeness_error,centred_gaussian@s100,True,100,100,1500.6323592394724,ok
+plantvillage,vit_b16,axiomatic,completeness_error,centred_gaussian@s20,True,100,100,109.49661993781233,ok
+plantvillage,vit_b16,axiomatic,completeness_error,centred_gaussian@s40,True,100,100,436.4817242253736,ok
+plantvillage,vit_b16,axiomatic,completeness_error,centred_gaussian@s56,True,100,100,788.2585790914128,ok
+plantvillage,vit_b16,axiomatic,completeness_error,centred_gaussian@s70,True,100,100,1072.1482690375085,ok
+plantvillage,vit_b16,axiomatic,completeness_error,constant,True,100,100,2204.9983785229188,ok
+plantvillage,vit_b16,axiomatic,completeness_error,dataset_mean,True,100,100,976.4572504828548,ok
+plantvillage,vit_b16,axiomatic,completeness_error,integrated_gradients,False,100,100,0.0010582379629709,ok
+plantvillage,vit_b16,axiomatic,completeness_error,kernelshap,False,100,100,4851.102001393464,ok
+plantvillage,vit_b16,axiomatic,completeness_error,lime,False,100,100,3702.447571021272,ok
+plantvillage,vit_b16,axiomatic,completeness_error,random_uniform,True,100,100,1102.1178950622605,ok
+plantvillage,vit_b16,axiomatic,completeness_error,vit_gradcam,False,100,100,8.952060143328517,ok
+plantvillage,vit_b16,axiomatic,input_invariance,attention_rollout,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance,centred_gaussian@s100,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance,centred_gaussian@s20,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance,centred_gaussian@s40,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance,centred_gaussian@s56,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance,centred_gaussian@s70,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance,constant,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance,dataset_mean,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance,integrated_gradients,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance,kernelshap,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance,lime,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance,random_uniform,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance,vit_gradcam,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantvillage,vit_b16,axiomatic,input_invariance_dev,attention_rollout,False,100,100,0.0003156587346209,ok
+plantvillage,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s100,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s20,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s40,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s56,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s70,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_dev,constant,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_dev,dataset_mean,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_dev,integrated_gradients,False,100,100,0.2848019033538396,ok
+plantvillage,vit_b16,axiomatic,input_invariance_dev,kernelshap,False,100,100,0.3568613360881593,ok
+plantvillage,vit_b16,axiomatic,input_invariance_dev,lime,False,100,100,0.2582528056516066,ok
+plantvillage,vit_b16,axiomatic,input_invariance_dev,random_uniform,True,100,100,0.9960370702831398,ok
+plantvillage,vit_b16,axiomatic,input_invariance_dev,vit_gradcam,False,100,100,0.0002295936099477,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,attention_rollout,False,100,100,0.05,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s100,True,100,100,1.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s20,True,100,100,1.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s40,True,100,100,1.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s56,True,100,100,1.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s70,True,100,100,1.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,constant,True,100,100,1.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,dataset_mean,True,100,100,1.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,integrated_gradients,False,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,kernelshap,False,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,lime,False,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,random_uniform,True,100,100,0.0,ok
+plantvillage,vit_b16,axiomatic,input_invariance_repaired,vit_gradcam,False,100,100,0.16,ok
+plantvillage,vit_b16,axiomatic,non_sensitivity,attention_rollout,False,100,100,2.0,ok
+plantvillage,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s100,True,100,100,2.0,ok
+plantvillage,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s20,True,100,100,2.0,ok
+plantvillage,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s40,True,100,100,2.0,ok
+plantvillage,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s56,True,100,100,2.0,ok
+plantvillage,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s70,True,100,100,2.0,ok
+plantvillage,vit_b16,axiomatic,non_sensitivity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantvillage,vit_b16,axiomatic,non_sensitivity,dataset_mean,True,100,100,2.0,ok
+plantvillage,vit_b16,axiomatic,non_sensitivity,integrated_gradients,False,100,100,2.0,ok
+plantvillage,vit_b16,axiomatic,non_sensitivity,kernelshap,False,100,100,2.0,ok
+plantvillage,vit_b16,axiomatic,non_sensitivity,lime,False,100,100,1.9,ok
+plantvillage,vit_b16,axiomatic,non_sensitivity,random_uniform,True,100,100,2.0,ok
+plantvillage,vit_b16,axiomatic,non_sensitivity,vit_gradcam,False,100,100,1.35,ok
+bracol,vit_b16,axiomatic,completeness,attention_rollout,False,100,100,0.0,ok
+bracol,vit_b16,axiomatic,completeness,centred_gaussian@s100,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,completeness,centred_gaussian@s20,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,completeness,centred_gaussian@s40,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,completeness,centred_gaussian@s56,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,completeness,centred_gaussian@s70,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,completeness,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+bracol,vit_b16,axiomatic,completeness,dataset_mean,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,completeness,integrated_gradients,False,100,100,0.0,ok
+bracol,vit_b16,axiomatic,completeness,kernelshap,False,100,100,0.0,ok
+bracol,vit_b16,axiomatic,completeness,lime,False,100,100,0.0,ok
+bracol,vit_b16,axiomatic,completeness,random_uniform,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,completeness,vit_gradcam,False,100,100,0.0,ok
+bracol,vit_b16,axiomatic,completeness_error,attention_rollout,False,100,100,104.1792849301424,ok
+bracol,vit_b16,axiomatic,completeness_error,centred_gaussian@s100,True,100,100,16721.164176335038,ok
+bracol,vit_b16,axiomatic,completeness_error,centred_gaussian@s20,True,100,100,1229.7857989307156,ok
+bracol,vit_b16,axiomatic,completeness_error,centred_gaussian@s40,True,100,100,4871.019239483714,ok
+bracol,vit_b16,axiomatic,completeness_error,centred_gaussian@s56,True,100,100,8788.328103878695,ok
+bracol,vit_b16,axiomatic,completeness_error,centred_gaussian@s70,True,100,100,11949.66058938198,ok
+bracol,vit_b16,axiomatic,completeness_error,constant,True,100,100,24564.827603732483,ok
+bracol,vit_b16,axiomatic,completeness_error,dataset_mean,True,100,100,4350.074845638486,ok
+bracol,vit_b16,axiomatic,completeness_error,integrated_gradients,False,100,100,0.0366106742535086,ok
+bracol,vit_b16,axiomatic,completeness_error,kernelshap,False,100,100,6851.979187205362,ok
+bracol,vit_b16,axiomatic,completeness_error,lime,False,100,100,6269.495241569135,ok
+bracol,vit_b16,axiomatic,completeness_error,random_uniform,True,100,100,12298.076305719323,ok
+bracol,vit_b16,axiomatic,completeness_error,vit_gradcam,False,100,100,8.922511214758616,ok
+bracol,vit_b16,axiomatic,input_invariance,attention_rollout,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance,centred_gaussian@s100,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance,centred_gaussian@s20,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance,centred_gaussian@s40,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance,centred_gaussian@s56,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance,centred_gaussian@s70,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance,constant,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance,dataset_mean,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance,integrated_gradients,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance,kernelshap,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance,lime,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance,random_uniform,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance,vit_gradcam,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+bracol,vit_b16,axiomatic,input_invariance_dev,attention_rollout,False,100,100,0.0001358730086949,ok
+bracol,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s100,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s20,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s40,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s56,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s70,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,input_invariance_dev,constant,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,input_invariance_dev,dataset_mean,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,input_invariance_dev,integrated_gradients,False,100,100,0.2798766536349934,ok
+bracol,vit_b16,axiomatic,input_invariance_dev,kernelshap,False,100,100,0.3223912014820008,ok
+bracol,vit_b16,axiomatic,input_invariance_dev,lime,False,100,100,0.1951024246410313,ok
+bracol,vit_b16,axiomatic,input_invariance_dev,random_uniform,True,100,100,0.9958251440235136,ok
+bracol,vit_b16,axiomatic,input_invariance_dev,vit_gradcam,False,100,100,8.267478479677767e-05,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,attention_rollout,False,100,100,0.31,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s100,True,100,100,1.0,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s20,True,100,100,1.0,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s40,True,100,100,1.0,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s56,True,100,100,1.0,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s70,True,100,100,1.0,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,constant,True,100,100,1.0,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,dataset_mean,True,100,100,1.0,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,integrated_gradients,False,100,100,0.0,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,kernelshap,False,100,100,0.0,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,lime,False,100,100,0.0,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,random_uniform,True,100,100,0.0,ok
+bracol,vit_b16,axiomatic,input_invariance_repaired,vit_gradcam,False,100,100,0.78,ok
+bracol,vit_b16,axiomatic,non_sensitivity,attention_rollout,False,100,100,2.0,ok
+bracol,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s100,True,100,100,2.0,ok
+bracol,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s20,True,100,100,2.0,ok
+bracol,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s40,True,100,100,2.0,ok
+bracol,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s56,True,100,100,2.0,ok
+bracol,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s70,True,100,100,2.0,ok
+bracol,vit_b16,axiomatic,non_sensitivity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+bracol,vit_b16,axiomatic,non_sensitivity,dataset_mean,True,100,100,2.0,ok
+bracol,vit_b16,axiomatic,non_sensitivity,integrated_gradients,False,100,100,2.0,ok
+bracol,vit_b16,axiomatic,non_sensitivity,kernelshap,False,100,100,2.0,ok
+bracol,vit_b16,axiomatic,non_sensitivity,lime,False,100,100,1.82,ok
+bracol,vit_b16,axiomatic,non_sensitivity,random_uniform,True,100,100,2.0,ok
+bracol,vit_b16,axiomatic,non_sensitivity,vit_gradcam,False,100,100,0.36,ok
+deepweeds,vit_b16,axiomatic,completeness,attention_rollout,False,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,completeness,centred_gaussian@s100,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,completeness,centred_gaussian@s20,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,completeness,centred_gaussian@s40,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,completeness,centred_gaussian@s56,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,completeness,centred_gaussian@s70,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,completeness,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+deepweeds,vit_b16,axiomatic,completeness,dataset_mean,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,completeness,integrated_gradients,False,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,completeness,kernelshap,False,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,completeness,lime,False,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,completeness,random_uniform,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,completeness,vit_gradcam,False,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,completeness_error,attention_rollout,False,100,100,793.7504094843588,ok
+deepweeds,vit_b16,axiomatic,completeness_error,centred_gaussian@s100,True,100,100,136338.7861502768,ok
+deepweeds,vit_b16,axiomatic,completeness_error,centred_gaussian@s20,True,100,100,10031.602320373086,ok
+deepweeds,vit_b16,axiomatic,completeness_error,centred_gaussian@s40,True,100,100,39719.98319514078,ok
+deepweeds,vit_b16,axiomatic,completeness_error,centred_gaussian@s56,True,100,100,71659.31349872042,ok
+deepweeds,vit_b16,axiomatic,completeness_error,centred_gaussian@s70,True,100,100,97434.87676146568,ok
+deepweeds,vit_b16,axiomatic,completeness_error,constant,True,100,100,200291.19982763103,ok
+deepweeds,vit_b16,axiomatic,completeness_error,dataset_mean,True,100,100,116250.64312847772,ok
+deepweeds,vit_b16,axiomatic,completeness_error,integrated_gradients,False,100,100,0.0202073857751366,ok
+deepweeds,vit_b16,axiomatic,completeness_error,kernelshap,False,100,100,389123.0090892887,ok
+deepweeds,vit_b16,axiomatic,completeness_error,lime,False,100,100,412985.5027342876,ok
+deepweeds,vit_b16,axiomatic,completeness_error,random_uniform,True,100,100,100828.33381632244,ok
+deepweeds,vit_b16,axiomatic,completeness_error,vit_gradcam,False,100,100,213.179294674622,ok
+deepweeds,vit_b16,axiomatic,input_invariance,attention_rollout,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance,centred_gaussian@s100,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance,centred_gaussian@s20,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance,centred_gaussian@s40,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance,centred_gaussian@s56,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance,centred_gaussian@s70,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance,constant,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance,dataset_mean,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance,integrated_gradients,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance,kernelshap,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance,lime,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance,random_uniform,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance,vit_gradcam,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+deepweeds,vit_b16,axiomatic,input_invariance_dev,attention_rollout,False,100,100,0.0002220588911567,ok
+deepweeds,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s100,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s20,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s40,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s56,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s70,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_dev,constant,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_dev,dataset_mean,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_dev,integrated_gradients,False,100,100,0.2643504949168125,ok
+deepweeds,vit_b16,axiomatic,input_invariance_dev,kernelshap,False,100,100,0.249192193974615,ok
+deepweeds,vit_b16,axiomatic,input_invariance_dev,lime,False,100,100,0.1659590628272354,ok
+deepweeds,vit_b16,axiomatic,input_invariance_dev,random_uniform,True,100,100,0.9964036437417698,ok
+deepweeds,vit_b16,axiomatic,input_invariance_dev,vit_gradcam,False,100,100,0.0003086406113772,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,attention_rollout,False,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s100,True,100,100,1.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s20,True,100,100,1.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s40,True,100,100,1.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s56,True,100,100,1.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s70,True,100,100,1.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,constant,True,100,100,1.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,dataset_mean,True,100,100,1.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,integrated_gradients,False,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,kernelshap,False,100,100,0.01,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,lime,False,100,100,0.01,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,random_uniform,True,100,100,0.0,ok
+deepweeds,vit_b16,axiomatic,input_invariance_repaired,vit_gradcam,False,100,100,0.13,ok
+deepweeds,vit_b16,axiomatic,non_sensitivity,attention_rollout,False,100,100,2.0,ok
+deepweeds,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s100,True,100,100,2.0,ok
+deepweeds,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s20,True,100,100,2.0,ok
+deepweeds,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s40,True,100,100,2.0,ok
+deepweeds,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s56,True,100,100,2.0,ok
+deepweeds,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s70,True,100,100,2.0,ok
+deepweeds,vit_b16,axiomatic,non_sensitivity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+deepweeds,vit_b16,axiomatic,non_sensitivity,dataset_mean,True,100,100,2.0,ok
+deepweeds,vit_b16,axiomatic,non_sensitivity,integrated_gradients,False,100,100,2.0,ok
+deepweeds,vit_b16,axiomatic,non_sensitivity,kernelshap,False,100,100,2.0,ok
+deepweeds,vit_b16,axiomatic,non_sensitivity,lime,False,100,100,2.0,ok
+deepweeds,vit_b16,axiomatic,non_sensitivity,random_uniform,True,100,100,2.0,ok
+deepweeds,vit_b16,axiomatic,non_sensitivity,vit_gradcam,False,100,100,1.31,ok
+plantvillage,resnet50,randomisation,mprt,centred_gaussian@s100,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt,centred_gaussian@s20,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt,centred_gaussian@s40,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt,centred_gaussian@s56,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt,centred_gaussian@s70,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt,constant,True,50,0,,"refused at layer fc: The elements in the attribution vector are all equal to one, which may (on the map MPRT itself generated from a randomised model)"
+plantvillage,resnet50,randomisation,mprt,dataset_mean,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt,gradcam,False,50,50,0.1290791575374429,ok
+plantvillage,resnet50,randomisation,mprt,integrated_gradients,False,50,50,0.2120059714374988,ok
+plantvillage,resnet50,randomisation,mprt,kernelshap,False,50,50,0.137349718974043,ok
+plantvillage,resnet50,randomisation,mprt,lime,False,50,0,,"refused at layer layer2.0.conv3: The elements in the attribution vector are all equal to zero, which ma (on the map MPRT itself generated from a randomised model)"
+plantvillage,resnet50,randomisation,mprt,random_uniform,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s100,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s20,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s40,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s56,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s70,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_last,constant,True,50,0,,ok
+plantvillage,resnet50,randomisation,mprt_repaired_last,dataset_mean,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_last,gradcam,False,50,50,0.1290791575374429,ok
+plantvillage,resnet50,randomisation,mprt_repaired_last,integrated_gradients,False,50,50,0.2120059714374988,ok
+plantvillage,resnet50,randomisation,mprt_repaired_last,kernelshap,False,50,50,0.137349718974043,ok
+plantvillage,resnet50,randomisation,mprt_repaired_last,lime,False,50,0,,ok
+plantvillage,resnet50,randomisation,mprt_repaired_last,random_uniform,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s100,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s20,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s40,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s56,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s70,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_mean,constant,True,50,0,,ok
+plantvillage,resnet50,randomisation,mprt_repaired_mean,dataset_mean,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,mprt_repaired_mean,gradcam,False,50,50,0.1045426357613375,ok
+plantvillage,resnet50,randomisation,mprt_repaired_mean,integrated_gradients,False,50,50,0.3063495741077474,ok
+plantvillage,resnet50,randomisation,mprt_repaired_mean,kernelshap,False,50,50,0.1163397607330874,ok
+plantvillage,resnet50,randomisation,mprt_repaired_mean,lime,False,50,50,0.3986003945242116,ok
+plantvillage,resnet50,randomisation,mprt_repaired_mean,random_uniform,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,random_logit,centred_gaussian@s100,True,50,50,1.0000000000022842,ok
+plantvillage,resnet50,randomisation,random_logit,centred_gaussian@s20,True,50,50,0.9999999999969807,ok
+plantvillage,resnet50,randomisation,random_logit,centred_gaussian@s40,True,50,50,1.000000000000738,ok
+plantvillage,resnet50,randomisation,random_logit,centred_gaussian@s56,True,50,50,0.9999999999990586,ok
+plantvillage,resnet50,randomisation,random_logit,centred_gaussian@s70,True,50,50,1.0000000000090628,ok
+plantvillage,resnet50,randomisation,random_logit,constant,True,50,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantvillage,resnet50,randomisation,random_logit,dataset_mean,True,50,50,1.0,ok
+plantvillage,resnet50,randomisation,random_logit,gradcam,False,50,0,,refused: Attributions should not all be less than zero.
+plantvillage,resnet50,randomisation,random_logit,integrated_gradients,False,50,50,0.4585801173427194,ok
+plantvillage,resnet50,randomisation,random_logit,kernelshap,False,50,50,0.1065576332035342,ok
+plantvillage,resnet50,randomisation,random_logit,lime,False,50,50,0.1320141684253876,ok
+plantvillage,resnet50,randomisation,random_logit,random_uniform,True,50,50,0.0058057056028869,ok
+bracol,resnet50,randomisation,mprt,centred_gaussian@s100,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt,centred_gaussian@s20,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt,centred_gaussian@s40,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt,centred_gaussian@s56,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt,centred_gaussian@s70,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt,constant,True,50,0,,"refused at layer fc: The elements in the attribution vector are all equal to one, which may (on the map MPRT itself generated from a randomised model)"
+bracol,resnet50,randomisation,mprt,dataset_mean,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt,gradcam,False,50,50,-0.2027927390965902,ok
+bracol,resnet50,randomisation,mprt,integrated_gradients,False,50,50,0.1077418861114373,ok
+bracol,resnet50,randomisation,mprt,kernelshap,False,50,50,0.0516347849066376,ok
+bracol,resnet50,randomisation,mprt,lime,False,50,0,,"refused at layer layer2.1.conv3: The elements in the attribution vector are all equal to zero, which ma (on the map MPRT itself generated from a randomised model)"
+bracol,resnet50,randomisation,mprt,random_uniform,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s100,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s20,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s40,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s56,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s70,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_last,constant,True,50,0,,ok
+bracol,resnet50,randomisation,mprt_repaired_last,dataset_mean,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_last,gradcam,False,50,50,-0.2027927390965902,ok
+bracol,resnet50,randomisation,mprt_repaired_last,integrated_gradients,False,50,50,0.1077418861114373,ok
+bracol,resnet50,randomisation,mprt_repaired_last,kernelshap,False,50,50,0.0516347849066376,ok
+bracol,resnet50,randomisation,mprt_repaired_last,lime,False,50,0,,ok
+bracol,resnet50,randomisation,mprt_repaired_last,random_uniform,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s100,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s20,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s40,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s56,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s70,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_mean,constant,True,50,0,,ok
+bracol,resnet50,randomisation,mprt_repaired_mean,dataset_mean,True,50,50,1.0,ok
+bracol,resnet50,randomisation,mprt_repaired_mean,gradcam,False,50,50,0.0808296993821638,ok
+bracol,resnet50,randomisation,mprt_repaired_mean,integrated_gradients,False,50,50,0.2579461512835072,ok
+bracol,resnet50,randomisation,mprt_repaired_mean,kernelshap,False,50,50,0.0640370089466801,ok
+bracol,resnet50,randomisation,mprt_repaired_mean,lime,False,50,50,0.1229523198364317,ok
+bracol,resnet50,randomisation,mprt_repaired_mean,random_uniform,True,50,50,1.0,ok
+bracol,resnet50,randomisation,random_logit,centred_gaussian@s100,True,50,50,1.0000000000022842,ok
+bracol,resnet50,randomisation,random_logit,centred_gaussian@s20,True,50,50,0.9999999999969807,ok
+bracol,resnet50,randomisation,random_logit,centred_gaussian@s40,True,50,50,1.000000000000738,ok
+bracol,resnet50,randomisation,random_logit,centred_gaussian@s56,True,50,50,0.9999999999990586,ok
+bracol,resnet50,randomisation,random_logit,centred_gaussian@s70,True,50,50,1.0000000000090628,ok
+bracol,resnet50,randomisation,random_logit,constant,True,50,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+bracol,resnet50,randomisation,random_logit,dataset_mean,True,50,50,1.0,ok
+bracol,resnet50,randomisation,random_logit,gradcam,False,50,0,,refused: Attributions should not all be less than zero.
+bracol,resnet50,randomisation,random_logit,integrated_gradients,False,50,50,0.4523875353346309,ok
+bracol,resnet50,randomisation,random_logit,kernelshap,False,50,50,-0.0415589217748508,ok
+bracol,resnet50,randomisation,random_logit,lime,False,50,50,-0.0123487754665832,ok
+bracol,resnet50,randomisation,random_logit,random_uniform,True,50,50,0.0052357766843827,ok
+deepweeds,resnet50,randomisation,mprt,centred_gaussian@s100,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt,centred_gaussian@s20,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt,centred_gaussian@s40,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt,centred_gaussian@s56,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt,centred_gaussian@s70,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt,constant,True,50,0,,"refused at layer fc: The elements in the attribution vector are all equal to one, which may (on the map MPRT itself generated from a randomised model)"
+deepweeds,resnet50,randomisation,mprt,dataset_mean,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt,gradcam,False,50,50,0.1891540924343774,ok
+deepweeds,resnet50,randomisation,mprt,integrated_gradients,False,50,50,0.2276884184284481,ok
+deepweeds,resnet50,randomisation,mprt,kernelshap,False,50,50,0.6426264356126251,ok
+deepweeds,resnet50,randomisation,mprt,lime,False,50,0,,"refused at layer layer1.1.conv2: The elements in the attribution vector are all equal to zero, which ma (on the map MPRT itself generated from a randomised model)"
+deepweeds,resnet50,randomisation,mprt,random_uniform,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s100,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s20,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s40,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s56,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s70,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_last,constant,True,50,0,,ok
+deepweeds,resnet50,randomisation,mprt_repaired_last,dataset_mean,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_last,gradcam,False,50,50,0.1891540924343774,ok
+deepweeds,resnet50,randomisation,mprt_repaired_last,integrated_gradients,False,50,50,0.2276884184284481,ok
+deepweeds,resnet50,randomisation,mprt_repaired_last,kernelshap,False,50,50,0.6426264356126251,ok
+deepweeds,resnet50,randomisation,mprt_repaired_last,lime,False,50,0,,ok
+deepweeds,resnet50,randomisation,mprt_repaired_last,random_uniform,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s100,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s20,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s40,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s56,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s70,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_mean,constant,True,50,0,,ok
+deepweeds,resnet50,randomisation,mprt_repaired_mean,dataset_mean,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,mprt_repaired_mean,gradcam,False,50,50,0.0593905582975411,ok
+deepweeds,resnet50,randomisation,mprt_repaired_mean,integrated_gradients,False,50,50,0.2929670085951372,ok
+deepweeds,resnet50,randomisation,mprt_repaired_mean,kernelshap,False,50,50,0.5604319950195829,ok
+deepweeds,resnet50,randomisation,mprt_repaired_mean,lime,False,50,50,0.7119397918787361,ok
+deepweeds,resnet50,randomisation,mprt_repaired_mean,random_uniform,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,random_logit,centred_gaussian@s100,True,50,50,1.0000000000022842,ok
+deepweeds,resnet50,randomisation,random_logit,centred_gaussian@s20,True,50,50,0.9999999999969807,ok
+deepweeds,resnet50,randomisation,random_logit,centred_gaussian@s40,True,50,50,1.000000000000738,ok
+deepweeds,resnet50,randomisation,random_logit,centred_gaussian@s56,True,50,50,0.9999999999990586,ok
+deepweeds,resnet50,randomisation,random_logit,centred_gaussian@s70,True,50,50,1.0000000000090628,ok
+deepweeds,resnet50,randomisation,random_logit,constant,True,50,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+deepweeds,resnet50,randomisation,random_logit,dataset_mean,True,50,50,1.0,ok
+deepweeds,resnet50,randomisation,random_logit,gradcam,False,50,0,,refused: Attributions should not all be less than zero.
+deepweeds,resnet50,randomisation,random_logit,integrated_gradients,False,50,50,0.3457409550412616,ok
+deepweeds,resnet50,randomisation,random_logit,kernelshap,False,50,50,0.1692072090910724,ok
+deepweeds,resnet50,randomisation,random_logit,lime,False,50,50,0.1870636611175408,ok
+deepweeds,resnet50,randomisation,random_logit,random_uniform,True,50,50,0.0051870662021091,ok
+deepweeds,vit_b16,randomisation,mprt,attention_rollout,False,50,50,0.0031793737714811,ok
+deepweeds,vit_b16,randomisation,mprt,centred_gaussian@s100,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt,centred_gaussian@s20,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt,centred_gaussian@s40,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt,centred_gaussian@s56,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt,centred_gaussian@s70,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt,constant,True,50,0,,"refused at layer head: The elements in the attribution vector are all equal to one, which may (on the map MPRT itself generated from a randomised model)"
+deepweeds,vit_b16,randomisation,mprt,dataset_mean,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt,integrated_gradients,False,50,50,0.230100371233312,ok
+deepweeds,vit_b16,randomisation,mprt,kernelshap,False,50,50,0.3404346962115002,ok
+deepweeds,vit_b16,randomisation,mprt,lime,False,50,48,0.468158977897099,ok
+deepweeds,vit_b16,randomisation,mprt,random_uniform,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt,vit_gradcam,False,50,30,-0.0213828920869147,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,attention_rollout,False,50,50,0.0031793737714811,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s100,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s20,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s40,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s56,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s70,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,constant,True,50,0,,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,dataset_mean,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,integrated_gradients,False,50,50,0.230100371233312,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,kernelshap,False,50,50,0.3404346962115002,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,lime,False,50,48,0.468158977897099,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,random_uniform,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_last,vit_gradcam,False,50,30,-0.0213828920869147,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,attention_rollout,False,50,50,0.9038057763309162,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s100,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s20,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s40,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s56,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s70,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,constant,True,50,0,,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,dataset_mean,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,integrated_gradients,False,50,50,0.4366635018569495,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,kernelshap,False,50,50,0.2458986007280184,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,lime,False,50,50,0.3325856187667654,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,random_uniform,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,mprt_repaired_mean,vit_gradcam,False,50,46,0.0095178922776411,ok
+deepweeds,vit_b16,randomisation,random_logit,attention_rollout,False,50,50,0.683999130323369,ok
+deepweeds,vit_b16,randomisation,random_logit,centred_gaussian@s100,True,50,50,1.0000000000022842,ok
+deepweeds,vit_b16,randomisation,random_logit,centred_gaussian@s20,True,50,50,0.9999999999969807,ok
+deepweeds,vit_b16,randomisation,random_logit,centred_gaussian@s40,True,50,50,1.000000000000738,ok
+deepweeds,vit_b16,randomisation,random_logit,centred_gaussian@s56,True,50,50,0.9999999999990586,ok
+deepweeds,vit_b16,randomisation,random_logit,centred_gaussian@s70,True,50,50,1.0000000000090628,ok
+deepweeds,vit_b16,randomisation,random_logit,constant,True,50,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+deepweeds,vit_b16,randomisation,random_logit,dataset_mean,True,50,50,1.0,ok
+deepweeds,vit_b16,randomisation,random_logit,integrated_gradients,False,50,50,0.64643815819052,ok
+deepweeds,vit_b16,randomisation,random_logit,kernelshap,False,50,0,,refused: Attributions should not all be less than zero.
+deepweeds,vit_b16,randomisation,random_logit,lime,False,50,0,,refused: Attributions should not all be less than zero.
+deepweeds,vit_b16,randomisation,random_logit,random_uniform,True,50,50,0.0051870662021091,ok
+deepweeds,vit_b16,randomisation,random_logit,vit_gradcam,False,50,50,0.2379386251017335,ok
+plantvillage,vit_b16,randomisation,mprt,attention_rollout,False,50,50,0.0881758660085515,ok
+plantvillage,vit_b16,randomisation,mprt,centred_gaussian@s100,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt,centred_gaussian@s20,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt,centred_gaussian@s40,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt,centred_gaussian@s56,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt,centred_gaussian@s70,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt,constant,True,50,0,,"refused at layer head: The elements in the attribution vector are all equal to one, which may (on the map MPRT itself generated from a randomised model)"
+plantvillage,vit_b16,randomisation,mprt,dataset_mean,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt,integrated_gradients,False,50,50,0.156123941327104,ok
+plantvillage,vit_b16,randomisation,mprt,kernelshap,False,50,50,0.1112778589528922,ok
+plantvillage,vit_b16,randomisation,mprt,lime,False,50,39,0.0621120889140885,ok
+plantvillage,vit_b16,randomisation,mprt,random_uniform,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt,vit_gradcam,False,50,35,0.0768198582444975,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,attention_rollout,False,50,50,0.0881758660085515,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s100,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s20,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s40,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s56,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s70,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,constant,True,50,0,,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,dataset_mean,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,integrated_gradients,False,50,50,0.156123941327104,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,kernelshap,False,50,50,0.1112778589528922,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,lime,False,50,39,0.0621120889140885,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,random_uniform,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_last,vit_gradcam,False,50,35,0.0768198582444975,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,attention_rollout,False,50,50,0.9047956702359392,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s100,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s20,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s40,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s56,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s70,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,constant,True,50,0,,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,dataset_mean,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,integrated_gradients,False,50,50,0.3901316088264516,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,kernelshap,False,50,50,0.1835762367380176,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,lime,False,50,50,0.180383577727412,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,random_uniform,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,mprt_repaired_mean,vit_gradcam,False,50,48,0.0727749046988203,ok
+plantvillage,vit_b16,randomisation,random_logit,attention_rollout,False,50,50,0.7925742261084762,ok
+plantvillage,vit_b16,randomisation,random_logit,centred_gaussian@s100,True,50,50,1.0000000000022842,ok
+plantvillage,vit_b16,randomisation,random_logit,centred_gaussian@s20,True,50,50,0.9999999999969807,ok
+plantvillage,vit_b16,randomisation,random_logit,centred_gaussian@s40,True,50,50,1.000000000000738,ok
+plantvillage,vit_b16,randomisation,random_logit,centred_gaussian@s56,True,50,50,0.9999999999990586,ok
+plantvillage,vit_b16,randomisation,random_logit,centred_gaussian@s70,True,50,50,1.0000000000090628,ok
+plantvillage,vit_b16,randomisation,random_logit,constant,True,50,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantvillage,vit_b16,randomisation,random_logit,dataset_mean,True,50,50,1.0,ok
+plantvillage,vit_b16,randomisation,random_logit,integrated_gradients,False,50,50,0.6717900906018507,ok
+plantvillage,vit_b16,randomisation,random_logit,kernelshap,False,50,50,0.0279194222388145,ok
+plantvillage,vit_b16,randomisation,random_logit,lime,False,50,50,-0.0329997470078987,ok
+plantvillage,vit_b16,randomisation,random_logit,random_uniform,True,50,50,0.0058057056028869,ok
+plantvillage,vit_b16,randomisation,random_logit,vit_gradcam,False,50,0,,"refused: The elements in the attribution vector are all equal to zero, which may cause inconsistent"
+bracol,vit_b16,randomisation,mprt,attention_rollout,False,50,50,0.3198312838047909,ok
+bracol,vit_b16,randomisation,mprt,centred_gaussian@s100,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt,centred_gaussian@s20,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt,centred_gaussian@s40,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt,centred_gaussian@s56,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt,centred_gaussian@s70,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt,constant,True,50,0,,"refused at layer head: The elements in the attribution vector are all equal to one, which may (on the map MPRT itself generated from a randomised model)"
+bracol,vit_b16,randomisation,mprt,dataset_mean,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt,integrated_gradients,False,50,50,-0.0002700179932427,ok
+bracol,vit_b16,randomisation,mprt,kernelshap,False,50,50,0.0523779955873642,ok
+bracol,vit_b16,randomisation,mprt,lime,False,50,42,0.0427315580809508,ok
+bracol,vit_b16,randomisation,mprt,random_uniform,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt,vit_gradcam,False,50,10,0.2392120470767015,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,attention_rollout,False,50,50,0.3198312838047909,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s100,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s20,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s40,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s56,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s70,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,constant,True,50,0,,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,dataset_mean,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,integrated_gradients,False,50,50,-0.0002700179932427,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,kernelshap,False,50,50,0.0523779955873642,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,lime,False,50,42,0.0427315580809508,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,random_uniform,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_last,vit_gradcam,False,50,10,0.2392120470767015,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,attention_rollout,False,50,50,0.8878153107324634,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s100,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s20,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s40,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s56,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s70,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,constant,True,50,0,,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,dataset_mean,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,integrated_gradients,False,50,50,0.413962485054646,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,kernelshap,False,50,50,0.2981175115542988,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,lime,False,50,50,0.2678539780030949,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,random_uniform,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,mprt_repaired_mean,vit_gradcam,False,50,13,0.3508582563032177,ok
+bracol,vit_b16,randomisation,random_logit,attention_rollout,False,50,50,0.6821844653580663,ok
+bracol,vit_b16,randomisation,random_logit,centred_gaussian@s100,True,50,50,1.0000000000022842,ok
+bracol,vit_b16,randomisation,random_logit,centred_gaussian@s20,True,50,50,0.9999999999969807,ok
+bracol,vit_b16,randomisation,random_logit,centred_gaussian@s40,True,50,50,1.000000000000738,ok
+bracol,vit_b16,randomisation,random_logit,centred_gaussian@s56,True,50,50,0.9999999999990586,ok
+bracol,vit_b16,randomisation,random_logit,centred_gaussian@s70,True,50,50,1.0000000000090628,ok
+bracol,vit_b16,randomisation,random_logit,constant,True,50,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+bracol,vit_b16,randomisation,random_logit,dataset_mean,True,50,50,1.0,ok
+bracol,vit_b16,randomisation,random_logit,integrated_gradients,False,50,50,0.8606602556570904,ok
+bracol,vit_b16,randomisation,random_logit,kernelshap,False,50,50,-0.0123813741850715,ok
+bracol,vit_b16,randomisation,random_logit,lime,False,50,50,0.1074631899437846,ok
+bracol,vit_b16,randomisation,random_logit,random_uniform,True,50,50,0.0052357766843827,ok
+bracol,vit_b16,randomisation,random_logit,vit_gradcam,False,50,0,,"refused: The elements in the attribution vector are all equal to zero, which may cause inconsistent"
+carrotweeds,resnet50,complexity,complexity,centred_gaussian@s100,True,100,100,10.791321690200892,ok
+carrotweeds,resnet50,complexity,complexity,centred_gaussian@s20,True,100,100,8.829340879735264,ok
+carrotweeds,resnet50,complexity,complexity,centred_gaussian@s40,True,100,100,10.16084302418898,ok
+carrotweeds,resnet50,complexity,complexity,centred_gaussian@s56,True,100,100,10.569195625421942,ok
+carrotweeds,resnet50,complexity,complexity,centred_gaussian@s70,True,100,100,10.7040717269609,ok
+carrotweeds,resnet50,complexity,complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+carrotweeds,resnet50,complexity,complexity,dataset_mean,True,100,100,10.308141723956211,ok
+carrotweeds,resnet50,complexity,complexity,gradcam,False,100,100,10.07619753135815,ok
+carrotweeds,resnet50,complexity,complexity,integrated_gradients,False,100,100,10.131940097388188,ok
+carrotweeds,resnet50,complexity,complexity,kernelshap,False,100,100,10.455491967575483,ok
+carrotweeds,resnet50,complexity,complexity,lime,False,100,100,10.166044347029,ok
+carrotweeds,resnet50,complexity,complexity,random_uniform,True,100,100,10.630181186710672,ok
+carrotweeds,resnet50,complexity,effective_complexity,centred_gaussian@s100,True,100,100,50176.0,ok
+carrotweeds,resnet50,complexity,effective_complexity,centred_gaussian@s20,True,100,100,28968.0,ok
+carrotweeds,resnet50,complexity,effective_complexity,centred_gaussian@s40,True,100,100,50176.0,ok
+carrotweeds,resnet50,complexity,effective_complexity,centred_gaussian@s56,True,100,100,50176.0,ok
+carrotweeds,resnet50,complexity,effective_complexity,centred_gaussian@s70,True,100,100,50176.0,ok
+carrotweeds,resnet50,complexity,effective_complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+carrotweeds,resnet50,complexity,effective_complexity,dataset_mean,True,100,100,50176.0,ok
+carrotweeds,resnet50,complexity,effective_complexity,gradcam,False,100,100,50132.64,ok
+carrotweeds,resnet50,complexity,effective_complexity,integrated_gradients,False,100,100,50021.53,ok
+carrotweeds,resnet50,complexity,effective_complexity,kernelshap,False,100,100,50176.0,ok
+carrotweeds,resnet50,complexity,effective_complexity,lime,False,100,100,43270.76,ok
+carrotweeds,resnet50,complexity,effective_complexity,random_uniform,True,100,100,50175.52,ok
+carrotweeds,vit_b16,complexity,complexity,attention_rollout,False,100,100,10.592347655483197,ok
+carrotweeds,vit_b16,complexity,complexity,centred_gaussian@s100,True,100,100,10.791321690200892,ok
+carrotweeds,vit_b16,complexity,complexity,centred_gaussian@s20,True,100,100,8.829340879735264,ok
+carrotweeds,vit_b16,complexity,complexity,centred_gaussian@s40,True,100,100,10.16084302418898,ok
+carrotweeds,vit_b16,complexity,complexity,centred_gaussian@s56,True,100,100,10.569195625421942,ok
+carrotweeds,vit_b16,complexity,complexity,centred_gaussian@s70,True,100,100,10.7040717269609,ok
+carrotweeds,vit_b16,complexity,complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+carrotweeds,vit_b16,complexity,complexity,dataset_mean,True,100,100,10.744420872090036,ok
+carrotweeds,vit_b16,complexity,complexity,integrated_gradients,False,100,100,9.948661578809888,ok
+carrotweeds,vit_b16,complexity,complexity,kernelshap,False,100,100,10.465888708598492,ok
+carrotweeds,vit_b16,complexity,complexity,lime,False,100,100,10.151256894220827,ok
+carrotweeds,vit_b16,complexity,complexity,random_uniform,True,100,100,10.630181186710672,ok
+carrotweeds,vit_b16,complexity,complexity,vit_gradcam,False,100,50,8.716685749988503,ok
+carrotweeds,vit_b16,complexity,effective_complexity,attention_rollout,False,100,100,50176.0,ok
+carrotweeds,vit_b16,complexity,effective_complexity,centred_gaussian@s100,True,100,100,50176.0,ok
+carrotweeds,vit_b16,complexity,effective_complexity,centred_gaussian@s20,True,100,100,28968.0,ok
+carrotweeds,vit_b16,complexity,effective_complexity,centred_gaussian@s40,True,100,100,50176.0,ok
+carrotweeds,vit_b16,complexity,effective_complexity,centred_gaussian@s56,True,100,100,50176.0,ok
+carrotweeds,vit_b16,complexity,effective_complexity,centred_gaussian@s70,True,100,100,50176.0,ok
+carrotweeds,vit_b16,complexity,effective_complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+carrotweeds,vit_b16,complexity,effective_complexity,dataset_mean,True,100,100,50176.0,ok
+carrotweeds,vit_b16,complexity,effective_complexity,integrated_gradients,False,100,100,49941.6,ok
+carrotweeds,vit_b16,complexity,effective_complexity,kernelshap,False,100,100,50176.0,ok
+carrotweeds,vit_b16,complexity,effective_complexity,lime,False,100,100,43892.14,ok
+carrotweeds,vit_b16,complexity,effective_complexity,random_uniform,True,100,100,50175.52,ok
+carrotweeds,vit_b16,complexity,effective_complexity,vit_gradcam,False,100,100,9465.13,ok
+carrotweeds,resnet50,axiomatic,completeness,centred_gaussian@s100,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,completeness,centred_gaussian@s20,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,completeness,centred_gaussian@s40,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,completeness,centred_gaussian@s56,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,completeness,centred_gaussian@s70,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,completeness,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+carrotweeds,resnet50,axiomatic,completeness,dataset_mean,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,completeness,gradcam,False,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,completeness,integrated_gradients,False,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,completeness,kernelshap,False,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,completeness,lime,False,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,completeness,random_uniform,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,completeness_error,centred_gaussian@s100,True,100,100,6548.567342962447,ok
+carrotweeds,resnet50,axiomatic,completeness_error,centred_gaussian@s20,True,100,100,481.0196766924776,ok
+carrotweeds,resnet50,axiomatic,completeness_error,centred_gaussian@s40,True,100,100,1907.1908621304904,ok
+carrotweeds,resnet50,axiomatic,completeness_error,centred_gaussian@s56,True,100,100,3441.493212713253,ok
+carrotweeds,resnet50,axiomatic,completeness_error,centred_gaussian@s70,True,100,100,4679.700367519891,ok
+carrotweeds,resnet50,axiomatic,completeness_error,constant,True,100,100,9620.714995964696,ok
+carrotweeds,resnet50,axiomatic,completeness_error,dataset_mean,True,100,100,2122.720667054696,ok
+carrotweeds,resnet50,axiomatic,completeness_error,gradcam,False,100,100,979.1052520310992,ok
+carrotweeds,resnet50,axiomatic,completeness_error,integrated_gradients,False,100,100,0.373730753892195,ok
+carrotweeds,resnet50,axiomatic,completeness_error,kernelshap,False,100,100,4837.351145905955,ok
+carrotweeds,resnet50,axiomatic,completeness_error,lime,False,100,100,5226.048947218034,ok
+carrotweeds,resnet50,axiomatic,completeness_error,random_uniform,True,100,100,4808.047304632726,ok
+carrotweeds,resnet50,axiomatic,input_invariance,centred_gaussian@s100,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,resnet50,axiomatic,input_invariance,centred_gaussian@s20,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,resnet50,axiomatic,input_invariance,centred_gaussian@s40,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,resnet50,axiomatic,input_invariance,centred_gaussian@s56,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,resnet50,axiomatic,input_invariance,centred_gaussian@s70,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,resnet50,axiomatic,input_invariance,constant,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,resnet50,axiomatic,input_invariance,dataset_mean,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,resnet50,axiomatic,input_invariance,gradcam,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,resnet50,axiomatic,input_invariance,integrated_gradients,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,resnet50,axiomatic,input_invariance,kernelshap,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,resnet50,axiomatic,input_invariance,lime,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,resnet50,axiomatic,input_invariance,random_uniform,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s100,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s20,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s40,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s56,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s70,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_dev,constant,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_dev,dataset_mean,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_dev,gradcam,False,100,100,0.0375806583327633,ok
+carrotweeds,resnet50,axiomatic,input_invariance_dev,integrated_gradients,False,100,100,0.3316943314457666,ok
+carrotweeds,resnet50,axiomatic,input_invariance_dev,kernelshap,False,100,100,0.3699557166412945,ok
+carrotweeds,resnet50,axiomatic,input_invariance_dev,lime,False,100,100,0.1892735763747718,ok
+carrotweeds,resnet50,axiomatic,input_invariance_dev,random_uniform,True,100,100,0.9958374931559478,ok
+carrotweeds,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s100,True,100,100,1.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s20,True,100,100,1.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s40,True,100,100,1.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s56,True,100,100,1.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s70,True,100,100,1.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_repaired,constant,True,100,100,1.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_repaired,dataset_mean,True,100,100,1.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_repaired,gradcam,False,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_repaired,integrated_gradients,False,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_repaired,kernelshap,False,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_repaired,lime,False,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,input_invariance_repaired,random_uniform,True,100,100,0.0,ok
+carrotweeds,resnet50,axiomatic,non_sensitivity,centred_gaussian@s100,True,100,100,2.0,ok
+carrotweeds,resnet50,axiomatic,non_sensitivity,centred_gaussian@s20,True,100,100,2.0,ok
+carrotweeds,resnet50,axiomatic,non_sensitivity,centred_gaussian@s40,True,100,100,2.0,ok
+carrotweeds,resnet50,axiomatic,non_sensitivity,centred_gaussian@s56,True,100,100,2.0,ok
+carrotweeds,resnet50,axiomatic,non_sensitivity,centred_gaussian@s70,True,100,100,2.0,ok
+carrotweeds,resnet50,axiomatic,non_sensitivity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+carrotweeds,resnet50,axiomatic,non_sensitivity,dataset_mean,True,100,100,2.0,ok
+carrotweeds,resnet50,axiomatic,non_sensitivity,gradcam,False,100,100,2.0,ok
+carrotweeds,resnet50,axiomatic,non_sensitivity,integrated_gradients,False,100,100,2.0,ok
+carrotweeds,resnet50,axiomatic,non_sensitivity,kernelshap,False,100,100,2.0,ok
+carrotweeds,resnet50,axiomatic,non_sensitivity,lime,False,100,100,1.82,ok
+carrotweeds,resnet50,axiomatic,non_sensitivity,random_uniform,True,100,100,2.0,ok
+carrotweeds,vit_b16,axiomatic,completeness,attention_rollout,False,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,completeness,centred_gaussian@s100,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,completeness,centred_gaussian@s20,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,completeness,centred_gaussian@s40,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,completeness,centred_gaussian@s56,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,completeness,centred_gaussian@s70,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,completeness,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+carrotweeds,vit_b16,axiomatic,completeness,dataset_mean,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,completeness,integrated_gradients,False,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,completeness,kernelshap,False,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,completeness,lime,False,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,completeness,random_uniform,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,completeness,vit_gradcam,False,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,attention_rollout,False,100,100,47.78170763918874,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,centred_gaussian@s100,True,100,100,10462.78808560273,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,centred_gaussian@s20,True,100,100,768.9894257107231,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,centred_gaussian@s40,True,100,100,3047.507384956447,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,centred_gaussian@s56,True,100,100,5498.780763924669,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,centred_gaussian@s70,True,100,100,7476.998574170911,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,constant,True,100,100,15370.99522952309,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,dataset_mean,True,100,100,5657.635378919209,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,integrated_gradients,False,100,100,0.003817430871701,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,kernelshap,False,100,100,6155.652192081154,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,lime,False,100,100,4418.061730286555,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,random_uniform,True,100,100,7683.016791469703,ok
+carrotweeds,vit_b16,axiomatic,completeness_error,vit_gradcam,False,100,100,5.707006247385498,ok
+carrotweeds,vit_b16,axiomatic,input_invariance,attention_rollout,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance,centred_gaussian@s100,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance,centred_gaussian@s20,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance,centred_gaussian@s40,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance,centred_gaussian@s56,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance,centred_gaussian@s70,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance,constant,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance,dataset_mean,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance,integrated_gradients,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance,kernelshap,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance,lime,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance,random_uniform,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance,vit_gradcam,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,attention_rollout,False,100,100,0.0002275539830941,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s100,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s20,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s40,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s56,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s70,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,constant,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,dataset_mean,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,integrated_gradients,False,100,100,0.2927751646163788,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,kernelshap,False,100,100,0.374128441682243,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,lime,False,100,100,0.2370058620078435,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,random_uniform,True,100,100,0.9958374931559478,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_dev,vit_gradcam,False,100,100,0.0001375707741778,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,attention_rollout,False,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s100,True,100,100,1.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s20,True,100,100,1.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s40,True,100,100,1.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s56,True,100,100,1.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s70,True,100,100,1.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,constant,True,100,100,1.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,dataset_mean,True,100,100,1.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,integrated_gradients,False,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,kernelshap,False,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,lime,False,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,random_uniform,True,100,100,0.0,ok
+carrotweeds,vit_b16,axiomatic,input_invariance_repaired,vit_gradcam,False,100,100,0.75,ok
+carrotweeds,vit_b16,axiomatic,non_sensitivity,attention_rollout,False,100,100,2.0,ok
+carrotweeds,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s100,True,100,100,2.0,ok
+carrotweeds,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s20,True,100,100,2.0,ok
+carrotweeds,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s40,True,100,100,2.0,ok
+carrotweeds,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s56,True,100,100,2.0,ok
+carrotweeds,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s70,True,100,100,2.0,ok
+carrotweeds,vit_b16,axiomatic,non_sensitivity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+carrotweeds,vit_b16,axiomatic,non_sensitivity,dataset_mean,True,100,100,2.0,ok
+carrotweeds,vit_b16,axiomatic,non_sensitivity,integrated_gradients,False,100,100,2.0,ok
+carrotweeds,vit_b16,axiomatic,non_sensitivity,kernelshap,False,100,100,2.0,ok
+carrotweeds,vit_b16,axiomatic,non_sensitivity,lime,False,100,100,1.85,ok
+carrotweeds,vit_b16,axiomatic,non_sensitivity,random_uniform,True,100,100,2.0,ok
+carrotweeds,vit_b16,axiomatic,non_sensitivity,vit_gradcam,False,100,100,0.66,ok
+carrotweeds,resnet50,randomisation,mprt,centred_gaussian@s100,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt,centred_gaussian@s20,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt,centred_gaussian@s40,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt,centred_gaussian@s56,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt,centred_gaussian@s70,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt,constant,True,50,0,,"refused at layer fc: The elements in the attribution vector are all equal to one, which may (on the map MPRT itself generated from a randomised model)"
+carrotweeds,resnet50,randomisation,mprt,dataset_mean,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt,gradcam,False,50,50,0.0648553559015058,ok
+carrotweeds,resnet50,randomisation,mprt,integrated_gradients,False,50,50,0.1897433956326083,ok
+carrotweeds,resnet50,randomisation,mprt,kernelshap,False,50,50,0.2230398595111759,ok
+carrotweeds,resnet50,randomisation,mprt,lime,False,50,0,,"refused at layer layer2.0.conv3: The elements in the attribution vector are all equal to zero, which ma (on the map MPRT itself generated from a randomised model)"
+carrotweeds,resnet50,randomisation,mprt,random_uniform,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s100,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s20,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s40,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s56,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s70,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_last,constant,True,50,0,,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_last,dataset_mean,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_last,gradcam,False,50,50,0.0648553559015058,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_last,integrated_gradients,False,50,50,0.1897433956326083,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_last,kernelshap,False,50,50,0.2230398595111759,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_last,lime,False,50,0,,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_last,random_uniform,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s100,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s20,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s40,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s56,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s70,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_mean,constant,True,50,0,,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_mean,dataset_mean,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_mean,gradcam,False,50,50,0.0637803659158373,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_mean,integrated_gradients,False,50,50,0.2706345832459067,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_mean,kernelshap,False,50,50,0.1704778022760767,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_mean,lime,False,50,50,0.0752421061096608,ok
+carrotweeds,resnet50,randomisation,mprt_repaired_mean,random_uniform,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,random_logit,centred_gaussian@s100,True,50,50,1.0000000000022842,ok
+carrotweeds,resnet50,randomisation,random_logit,centred_gaussian@s20,True,50,50,0.9999999999969807,ok
+carrotweeds,resnet50,randomisation,random_logit,centred_gaussian@s40,True,50,50,1.000000000000738,ok
+carrotweeds,resnet50,randomisation,random_logit,centred_gaussian@s56,True,50,50,0.9999999999990586,ok
+carrotweeds,resnet50,randomisation,random_logit,centred_gaussian@s70,True,50,50,1.0000000000090628,ok
+carrotweeds,resnet50,randomisation,random_logit,constant,True,50,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+carrotweeds,resnet50,randomisation,random_logit,dataset_mean,True,50,50,1.0,ok
+carrotweeds,resnet50,randomisation,random_logit,gradcam,False,50,0,,refused: Attributions should not all be less than zero.
+carrotweeds,resnet50,randomisation,random_logit,integrated_gradients,False,50,50,0.4828882808335356,ok
+carrotweeds,resnet50,randomisation,random_logit,kernelshap,False,50,50,-0.0381249768619077,ok
+carrotweeds,resnet50,randomisation,random_logit,lime,False,50,50,0.0205602226613264,ok
+carrotweeds,resnet50,randomisation,random_logit,random_uniform,True,50,50,0.0061553595920432,ok
+carrotweeds,vit_b16,randomisation,mprt,attention_rollout,False,50,50,0.0912149260748279,ok
+carrotweeds,vit_b16,randomisation,mprt,centred_gaussian@s100,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt,centred_gaussian@s20,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt,centred_gaussian@s40,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt,centred_gaussian@s56,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt,centred_gaussian@s70,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt,constant,True,50,0,,"refused at layer head: The elements in the attribution vector are all equal to one, which may (on the map MPRT itself generated from a randomised model)"
+carrotweeds,vit_b16,randomisation,mprt,dataset_mean,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt,integrated_gradients,False,50,50,0.1174073305952052,ok
+carrotweeds,vit_b16,randomisation,mprt,kernelshap,False,50,50,0.0775436312262045,ok
+carrotweeds,vit_b16,randomisation,mprt,lime,False,50,23,0.1127053863513472,ok
+carrotweeds,vit_b16,randomisation,mprt,random_uniform,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt,vit_gradcam,False,50,8,-0.0401446203987911,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,attention_rollout,False,50,50,0.0912149260748279,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s100,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s20,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s40,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s56,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s70,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,constant,True,50,0,,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,dataset_mean,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,integrated_gradients,False,50,50,0.1174073305952052,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,kernelshap,False,50,50,0.0775436312262045,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,lime,False,50,23,0.1127053863513472,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,random_uniform,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_last,vit_gradcam,False,50,8,-0.0401446203987911,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,attention_rollout,False,50,50,0.8955229680399538,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s100,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s20,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s40,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s56,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s70,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,constant,True,50,0,,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,dataset_mean,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,integrated_gradients,False,50,50,0.4055049984641434,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,kernelshap,False,50,50,0.2135741228151591,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,lime,False,50,50,0.2463333597190946,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,random_uniform,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,mprt_repaired_mean,vit_gradcam,False,50,24,0.1632665265469449,ok
+carrotweeds,vit_b16,randomisation,random_logit,attention_rollout,False,50,50,0.6083797518496827,ok
+carrotweeds,vit_b16,randomisation,random_logit,centred_gaussian@s100,True,50,50,1.0000000000022842,ok
+carrotweeds,vit_b16,randomisation,random_logit,centred_gaussian@s20,True,50,50,0.9999999999969807,ok
+carrotweeds,vit_b16,randomisation,random_logit,centred_gaussian@s40,True,50,50,1.000000000000738,ok
+carrotweeds,vit_b16,randomisation,random_logit,centred_gaussian@s56,True,50,50,0.9999999999990586,ok
+carrotweeds,vit_b16,randomisation,random_logit,centred_gaussian@s70,True,50,50,1.0000000000090628,ok
+carrotweeds,vit_b16,randomisation,random_logit,constant,True,50,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+carrotweeds,vit_b16,randomisation,random_logit,dataset_mean,True,50,50,1.0,ok
+carrotweeds,vit_b16,randomisation,random_logit,integrated_gradients,False,50,50,0.7697844567993851,ok
+carrotweeds,vit_b16,randomisation,random_logit,kernelshap,False,50,50,0.0360723167296431,ok
+carrotweeds,vit_b16,randomisation,random_logit,lime,False,50,50,0.1078359569491487,ok
+carrotweeds,vit_b16,randomisation,random_logit,random_uniform,True,50,50,0.0061553595920432,ok
+carrotweeds,vit_b16,randomisation,random_logit,vit_gradcam,False,50,0,,"refused: The elements in the attribution vector are all equal to zero, which may cause inconsistent"
+plantseg,resnet50,complexity,complexity,centred_gaussian@s100,True,100,100,10.791321690200892,ok
+plantseg,resnet50,complexity,complexity,centred_gaussian@s20,True,100,100,8.829340879735264,ok
+plantseg,resnet50,complexity,complexity,centred_gaussian@s40,True,100,100,10.16084302418898,ok
+plantseg,resnet50,complexity,complexity,centred_gaussian@s56,True,100,100,10.569195625421942,ok
+plantseg,resnet50,complexity,complexity,centred_gaussian@s70,True,100,100,10.7040717269609,ok
+plantseg,resnet50,complexity,complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantseg,resnet50,complexity,complexity,dataset_mean,True,100,100,10.42638126043692,ok
+plantseg,resnet50,complexity,complexity,gradcam,False,100,100,10.134240968858716,ok
+plantseg,resnet50,complexity,complexity,integrated_gradients,False,100,100,10.124976043152587,ok
+plantseg,resnet50,complexity,complexity,kernelshap,False,100,100,10.450208532315724,ok
+plantseg,resnet50,complexity,complexity,lime,False,100,100,10.21972524366106,ok
+plantseg,resnet50,complexity,complexity,random_uniform,True,100,100,10.630153117230153,ok
+plantseg,resnet50,complexity,effective_complexity,centred_gaussian@s100,True,100,100,50176.0,ok
+plantseg,resnet50,complexity,effective_complexity,centred_gaussian@s20,True,100,100,28968.0,ok
+plantseg,resnet50,complexity,effective_complexity,centred_gaussian@s40,True,100,100,50176.0,ok
+plantseg,resnet50,complexity,effective_complexity,centred_gaussian@s56,True,100,100,50176.0,ok
+plantseg,resnet50,complexity,effective_complexity,centred_gaussian@s70,True,100,100,50176.0,ok
+plantseg,resnet50,complexity,effective_complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantseg,resnet50,complexity,effective_complexity,dataset_mean,True,100,100,50176.0,ok
+plantseg,resnet50,complexity,effective_complexity,gradcam,False,100,100,50097.91,ok
+plantseg,resnet50,complexity,effective_complexity,integrated_gradients,False,100,100,50066.3,ok
+plantseg,resnet50,complexity,effective_complexity,kernelshap,False,100,100,50145.44,ok
+plantseg,resnet50,complexity,effective_complexity,lime,False,100,100,43362.85,ok
+plantseg,resnet50,complexity,effective_complexity,random_uniform,True,100,100,50175.48,ok
+plantseg,vit_b16,complexity,complexity,attention_rollout,False,100,100,10.701999323169852,ok
+plantseg,vit_b16,complexity,complexity,centred_gaussian@s100,True,100,100,10.791321690200892,ok
+plantseg,vit_b16,complexity,complexity,centred_gaussian@s20,True,100,100,8.829340879735264,ok
+plantseg,vit_b16,complexity,complexity,centred_gaussian@s40,True,100,100,10.16084302418898,ok
+plantseg,vit_b16,complexity,complexity,centred_gaussian@s56,True,100,100,10.569195625421942,ok
+plantseg,vit_b16,complexity,complexity,centred_gaussian@s70,True,100,100,10.7040717269609,ok
+plantseg,vit_b16,complexity,complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantseg,vit_b16,complexity,complexity,dataset_mean,True,100,100,10.80941490039582,ok
+plantseg,vit_b16,complexity,complexity,integrated_gradients,False,100,100,10.001630557821857,ok
+plantseg,vit_b16,complexity,complexity,kernelshap,False,100,100,10.48567863314035,ok
+plantseg,vit_b16,complexity,complexity,lime,False,100,100,10.306728954969458,ok
+plantseg,vit_b16,complexity,complexity,random_uniform,True,100,100,10.630153117230153,ok
+plantseg,vit_b16,complexity,complexity,vit_gradcam,False,100,99,10.10302058298225,ok
+plantseg,vit_b16,complexity,effective_complexity,attention_rollout,False,100,100,50176.0,ok
+plantseg,vit_b16,complexity,effective_complexity,centred_gaussian@s100,True,100,100,50176.0,ok
+plantseg,vit_b16,complexity,effective_complexity,centred_gaussian@s20,True,100,100,28968.0,ok
+plantseg,vit_b16,complexity,effective_complexity,centred_gaussian@s40,True,100,100,50176.0,ok
+plantseg,vit_b16,complexity,effective_complexity,centred_gaussian@s56,True,100,100,50176.0,ok
+plantseg,vit_b16,complexity,effective_complexity,centred_gaussian@s70,True,100,100,50176.0,ok
+plantseg,vit_b16,complexity,effective_complexity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantseg,vit_b16,complexity,effective_complexity,dataset_mean,True,100,100,50176.0,ok
+plantseg,vit_b16,complexity,effective_complexity,integrated_gradients,False,100,100,49976.88,ok
+plantseg,vit_b16,complexity,effective_complexity,kernelshap,False,100,100,50176.0,ok
+plantseg,vit_b16,complexity,effective_complexity,lime,False,100,100,46618.91,ok
+plantseg,vit_b16,complexity,effective_complexity,random_uniform,True,100,100,50175.48,ok
+plantseg,vit_b16,complexity,effective_complexity,vit_gradcam,False,100,100,38326.16,ok
+plantseg,resnet50,axiomatic,completeness,centred_gaussian@s100,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,completeness,centred_gaussian@s20,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,completeness,centred_gaussian@s40,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,completeness,centred_gaussian@s56,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,completeness,centred_gaussian@s70,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,completeness,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantseg,resnet50,axiomatic,completeness,dataset_mean,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,completeness,gradcam,False,100,100,0.0,ok
+plantseg,resnet50,axiomatic,completeness,integrated_gradients,False,100,100,0.0,ok
+plantseg,resnet50,axiomatic,completeness,kernelshap,False,100,100,0.0,ok
+plantseg,resnet50,axiomatic,completeness,lime,False,100,100,0.0,ok
+plantseg,resnet50,axiomatic,completeness,random_uniform,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,completeness_error,centred_gaussian@s100,True,100,100,9064.221688579428,ok
+plantseg,resnet50,axiomatic,completeness_error,centred_gaussian@s20,True,100,100,666.0953744709461,ok
+plantseg,resnet50,axiomatic,completeness_error,centred_gaussian@s40,True,100,100,2640.066807350225,ok
+plantseg,resnet50,axiomatic,completeness_error,centred_gaussian@s56,True,100,100,4763.703184507657,ok
+plantseg,resnet50,axiomatic,completeness_error,centred_gaussian@s70,True,100,100,6477.512562043474,ok
+plantseg,resnet50,axiomatic,completeness_error,constant,True,100,100,13316.398262144863,ok
+plantseg,resnet50,axiomatic,completeness_error,dataset_mean,True,100,100,4333.351965275143,ok
+plantseg,resnet50,axiomatic,completeness_error,gradcam,False,100,100,972.4706445336026,ok
+plantseg,resnet50,axiomatic,completeness_error,integrated_gradients,False,100,100,0.2373730149548843,ok
+plantseg,resnet50,axiomatic,completeness_error,kernelshap,False,100,100,7961.311043828322,ok
+plantseg,resnet50,axiomatic,completeness_error,lime,False,100,100,9055.1629797248,ok
+plantseg,resnet50,axiomatic,completeness_error,random_uniform,True,100,100,6657.984955722714,ok
+plantseg,resnet50,axiomatic,input_invariance,centred_gaussian@s100,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,resnet50,axiomatic,input_invariance,centred_gaussian@s20,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,resnet50,axiomatic,input_invariance,centred_gaussian@s40,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,resnet50,axiomatic,input_invariance,centred_gaussian@s56,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,resnet50,axiomatic,input_invariance,centred_gaussian@s70,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,resnet50,axiomatic,input_invariance,constant,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,resnet50,axiomatic,input_invariance,dataset_mean,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,resnet50,axiomatic,input_invariance,gradcam,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,resnet50,axiomatic,input_invariance,integrated_gradients,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,resnet50,axiomatic,input_invariance,kernelshap,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,resnet50,axiomatic,input_invariance,lime,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,resnet50,axiomatic,input_invariance,random_uniform,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s100,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s20,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s40,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s56,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,input_invariance_dev,centred_gaussian@s70,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,input_invariance_dev,constant,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,input_invariance_dev,dataset_mean,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,input_invariance_dev,gradcam,False,100,100,0.0205941400836046,ok
+plantseg,resnet50,axiomatic,input_invariance_dev,integrated_gradients,False,100,100,0.2769471534006461,ok
+plantseg,resnet50,axiomatic,input_invariance_dev,kernelshap,False,100,100,0.2556245272447975,ok
+plantseg,resnet50,axiomatic,input_invariance_dev,lime,False,100,100,0.1180399104209298,ok
+plantseg,resnet50,axiomatic,input_invariance_dev,random_uniform,True,100,100,0.995997354267603,ok
+plantseg,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s100,True,100,100,1.0,ok
+plantseg,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s20,True,100,100,1.0,ok
+plantseg,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s40,True,100,100,1.0,ok
+plantseg,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s56,True,100,100,1.0,ok
+plantseg,resnet50,axiomatic,input_invariance_repaired,centred_gaussian@s70,True,100,100,1.0,ok
+plantseg,resnet50,axiomatic,input_invariance_repaired,constant,True,100,100,1.0,ok
+plantseg,resnet50,axiomatic,input_invariance_repaired,dataset_mean,True,100,100,1.0,ok
+plantseg,resnet50,axiomatic,input_invariance_repaired,gradcam,False,100,100,0.0,ok
+plantseg,resnet50,axiomatic,input_invariance_repaired,integrated_gradients,False,100,100,0.0,ok
+plantseg,resnet50,axiomatic,input_invariance_repaired,kernelshap,False,100,100,0.0,ok
+plantseg,resnet50,axiomatic,input_invariance_repaired,lime,False,100,100,0.0,ok
+plantseg,resnet50,axiomatic,input_invariance_repaired,random_uniform,True,100,100,0.0,ok
+plantseg,resnet50,axiomatic,non_sensitivity,centred_gaussian@s100,True,100,100,2.0,ok
+plantseg,resnet50,axiomatic,non_sensitivity,centred_gaussian@s20,True,100,100,2.0,ok
+plantseg,resnet50,axiomatic,non_sensitivity,centred_gaussian@s40,True,100,100,2.0,ok
+plantseg,resnet50,axiomatic,non_sensitivity,centred_gaussian@s56,True,100,100,2.0,ok
+plantseg,resnet50,axiomatic,non_sensitivity,centred_gaussian@s70,True,100,100,2.0,ok
+plantseg,resnet50,axiomatic,non_sensitivity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantseg,resnet50,axiomatic,non_sensitivity,dataset_mean,True,100,100,2.0,ok
+plantseg,resnet50,axiomatic,non_sensitivity,gradcam,False,100,100,2.0,ok
+plantseg,resnet50,axiomatic,non_sensitivity,integrated_gradients,False,100,100,2.0,ok
+plantseg,resnet50,axiomatic,non_sensitivity,kernelshap,False,100,100,2.0,ok
+plantseg,resnet50,axiomatic,non_sensitivity,lime,False,100,100,1.73,ok
+plantseg,resnet50,axiomatic,non_sensitivity,random_uniform,True,100,100,2.0,ok
+plantseg,vit_b16,axiomatic,completeness,attention_rollout,False,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,completeness,centred_gaussian@s100,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,completeness,centred_gaussian@s20,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,completeness,centred_gaussian@s40,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,completeness,centred_gaussian@s56,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,completeness,centred_gaussian@s70,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,completeness,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantseg,vit_b16,axiomatic,completeness,dataset_mean,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,completeness,integrated_gradients,False,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,completeness,kernelshap,False,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,completeness,lime,False,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,completeness,random_uniform,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,completeness,vit_gradcam,False,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,completeness_error,attention_rollout,False,100,100,16.56998173103162,ok
+plantseg,vit_b16,axiomatic,completeness_error,centred_gaussian@s100,True,100,100,3195.49401298208,ok
+plantseg,vit_b16,axiomatic,completeness_error,centred_gaussian@s20,True,100,100,234.23041750356165,ok
+plantseg,vit_b16,axiomatic,completeness_error,centred_gaussian@s40,True,100,100,930.2725492919204,ok
+plantseg,vit_b16,axiomatic,completeness_error,centred_gaussian@s56,True,100,100,1679.088041998376,ok
+plantseg,vit_b16,axiomatic,completeness_error,centred_gaussian@s70,True,100,100,2283.394422906301,ok
+plantseg,vit_b16,axiomatic,completeness_error,constant,True,100,100,4694.854134262015,ok
+plantseg,vit_b16,axiomatic,completeness_error,dataset_mean,True,100,100,2842.181869414172,ok
+plantseg,vit_b16,axiomatic,completeness_error,integrated_gradients,False,100,100,0.0039333218046225,ok
+plantseg,vit_b16,axiomatic,completeness_error,kernelshap,False,100,100,7495.291397844106,ok
+plantseg,vit_b16,axiomatic,completeness_error,lime,False,100,100,6044.907900036395,ok
+plantseg,vit_b16,axiomatic,completeness_error,random_uniform,True,100,100,2347.262049187036,ok
+plantseg,vit_b16,axiomatic,completeness_error,vit_gradcam,False,100,100,16.43685555817724,ok
+plantseg,vit_b16,axiomatic,input_invariance,attention_rollout,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance,centred_gaussian@s100,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance,centred_gaussian@s20,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance,centred_gaussian@s40,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance,centred_gaussian@s56,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance,centred_gaussian@s70,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance,constant,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance,dataset_mean,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance,integrated_gradients,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance,kernelshap,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance,lime,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance,random_uniform,True,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance,vit_gradcam,False,100,0,,refused: RuntimeError: Input type (torch.FloatTensor) and weight type (torch.cuda.FloatTensor) should b
+plantseg,vit_b16,axiomatic,input_invariance_dev,attention_rollout,False,100,100,0.0002040903746061,ok
+plantseg,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s100,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s20,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s40,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s56,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_dev,centred_gaussian@s70,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_dev,constant,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_dev,dataset_mean,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_dev,integrated_gradients,False,100,100,0.2557954706085137,ok
+plantseg,vit_b16,axiomatic,input_invariance_dev,kernelshap,False,100,100,0.30773606426771,ok
+plantseg,vit_b16,axiomatic,input_invariance_dev,lime,False,100,100,0.1771351031405813,ok
+plantseg,vit_b16,axiomatic,input_invariance_dev,random_uniform,True,100,100,0.995997354267603,ok
+plantseg,vit_b16,axiomatic,input_invariance_dev,vit_gradcam,False,100,100,0.0001081546944152,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,attention_rollout,False,100,100,0.14,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s100,True,100,100,1.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s20,True,100,100,1.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s40,True,100,100,1.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s56,True,100,100,1.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,centred_gaussian@s70,True,100,100,1.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,constant,True,100,100,1.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,dataset_mean,True,100,100,1.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,integrated_gradients,False,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,kernelshap,False,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,lime,False,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,random_uniform,True,100,100,0.0,ok
+plantseg,vit_b16,axiomatic,input_invariance_repaired,vit_gradcam,False,100,100,0.51,ok
+plantseg,vit_b16,axiomatic,non_sensitivity,attention_rollout,False,100,100,2.0,ok
+plantseg,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s100,True,100,100,2.0,ok
+plantseg,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s20,True,100,100,2.0,ok
+plantseg,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s40,True,100,100,2.0,ok
+plantseg,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s56,True,100,100,2.0,ok
+plantseg,vit_b16,axiomatic,non_sensitivity,centred_gaussian@s70,True,100,100,2.0,ok
+plantseg,vit_b16,axiomatic,non_sensitivity,constant,True,100,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantseg,vit_b16,axiomatic,non_sensitivity,dataset_mean,True,100,100,2.0,ok
+plantseg,vit_b16,axiomatic,non_sensitivity,integrated_gradients,False,100,100,2.0,ok
+plantseg,vit_b16,axiomatic,non_sensitivity,kernelshap,False,100,100,2.0,ok
+plantseg,vit_b16,axiomatic,non_sensitivity,lime,False,100,100,1.93,ok
+plantseg,vit_b16,axiomatic,non_sensitivity,random_uniform,True,100,100,2.0,ok
+plantseg,vit_b16,axiomatic,non_sensitivity,vit_gradcam,False,100,100,1.53,ok
+plantseg,resnet50,randomisation,mprt,centred_gaussian@s100,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt,centred_gaussian@s20,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt,centred_gaussian@s40,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt,centred_gaussian@s56,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt,centred_gaussian@s70,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt,constant,True,50,0,,"refused at layer fc: The elements in the attribution vector are all equal to one, which may (on the map MPRT itself generated from a randomised model)"
+plantseg,resnet50,randomisation,mprt,dataset_mean,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt,gradcam,False,50,50,0.1548769454695104,ok
+plantseg,resnet50,randomisation,mprt,integrated_gradients,False,50,50,0.1953075155254071,ok
+plantseg,resnet50,randomisation,mprt,kernelshap,False,50,50,0.1593291021000643,ok
+plantseg,resnet50,randomisation,mprt,lime,False,50,0,,"refused at layer layer2.0.downsample.0: The elements in the attribution vector are all equal to zero, which ma (on the map MPRT itself generated from a randomised model)"
+plantseg,resnet50,randomisation,mprt,random_uniform,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s100,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s20,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s40,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s56,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_last,centred_gaussian@s70,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_last,constant,True,50,0,,ok
+plantseg,resnet50,randomisation,mprt_repaired_last,dataset_mean,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_last,gradcam,False,50,50,0.1548769454695104,ok
+plantseg,resnet50,randomisation,mprt_repaired_last,integrated_gradients,False,50,50,0.1953075155254071,ok
+plantseg,resnet50,randomisation,mprt_repaired_last,kernelshap,False,50,50,0.1593291021000643,ok
+plantseg,resnet50,randomisation,mprt_repaired_last,lime,False,50,0,,ok
+plantseg,resnet50,randomisation,mprt_repaired_last,random_uniform,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s100,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s20,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s40,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s56,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_mean,centred_gaussian@s70,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_mean,constant,True,50,0,,ok
+plantseg,resnet50,randomisation,mprt_repaired_mean,dataset_mean,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,mprt_repaired_mean,gradcam,False,50,50,0.1047484424730045,ok
+plantseg,resnet50,randomisation,mprt_repaired_mean,integrated_gradients,False,50,50,0.3095334940615867,ok
+plantseg,resnet50,randomisation,mprt_repaired_mean,kernelshap,False,50,50,0.1765599183233212,ok
+plantseg,resnet50,randomisation,mprt_repaired_mean,lime,False,50,50,0.2288966296504161,ok
+plantseg,resnet50,randomisation,mprt_repaired_mean,random_uniform,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,random_logit,centred_gaussian@s100,True,50,50,1.0000000000022842,ok
+plantseg,resnet50,randomisation,random_logit,centred_gaussian@s20,True,50,50,0.9999999999969807,ok
+plantseg,resnet50,randomisation,random_logit,centred_gaussian@s40,True,50,50,1.000000000000738,ok
+plantseg,resnet50,randomisation,random_logit,centred_gaussian@s56,True,50,50,0.9999999999990586,ok
+plantseg,resnet50,randomisation,random_logit,centred_gaussian@s70,True,50,50,1.0000000000090628,ok
+plantseg,resnet50,randomisation,random_logit,constant,True,50,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantseg,resnet50,randomisation,random_logit,dataset_mean,True,50,50,1.0,ok
+plantseg,resnet50,randomisation,random_logit,gradcam,False,50,0,,refused: Attributions should not all be less than zero.
+plantseg,resnet50,randomisation,random_logit,integrated_gradients,False,50,50,0.4951002696052357,ok
+plantseg,resnet50,randomisation,random_logit,kernelshap,False,50,50,-0.0397680625064556,ok
+plantseg,resnet50,randomisation,random_logit,lime,False,50,50,0.0115741446082875,ok
+plantseg,resnet50,randomisation,random_logit,random_uniform,True,50,50,0.0055754922567351,ok
+plantseg,vit_b16,randomisation,mprt,attention_rollout,False,50,50,-0.18503548234066514,ok
+plantseg,vit_b16,randomisation,mprt,centred_gaussian@s100,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt,centred_gaussian@s20,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt,centred_gaussian@s40,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt,centred_gaussian@s56,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt,centred_gaussian@s70,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt,constant,True,50,0,,"refused at layer head: The elements in the attribution vector are all equal to one, which may (on the map MPRT itself generated from a randomised model)"
+plantseg,vit_b16,randomisation,mprt,dataset_mean,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt,integrated_gradients,False,50,50,0.09896976998813503,ok
+plantseg,vit_b16,randomisation,mprt,kernelshap,False,50,50,0.12880524098266424,ok
+plantseg,vit_b16,randomisation,mprt,lime,False,50,48,0.12563427971995356,ok
+plantseg,vit_b16,randomisation,mprt,random_uniform,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt,vit_gradcam,False,50,42,-0.05580927073002595,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,attention_rollout,False,50,50,-0.18503548234066514,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s100,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s20,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s40,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s56,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,centred_gaussian@s70,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,constant,True,50,0,,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,dataset_mean,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,integrated_gradients,False,50,50,0.09896976998813503,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,kernelshap,False,50,50,0.12880524098266424,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,lime,False,50,48,0.12563427971995356,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,random_uniform,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_last,vit_gradcam,False,50,42,-0.05580927073002595,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,attention_rollout,False,50,50,0.8838354631387694,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s100,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s20,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s40,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s56,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,centred_gaussian@s70,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,constant,True,50,0,,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,dataset_mean,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,integrated_gradients,False,50,50,0.38459399340840583,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,kernelshap,False,50,50,0.21356680525162983,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,lime,False,50,50,0.25657032607867936,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,random_uniform,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,mprt_repaired_mean,vit_gradcam,False,50,49,-0.02187278083041314,ok
+plantseg,vit_b16,randomisation,random_logit,attention_rollout,False,50,50,0.7328658514429606,ok
+plantseg,vit_b16,randomisation,random_logit,centred_gaussian@s100,True,50,50,1.0000000000022842,ok
+plantseg,vit_b16,randomisation,random_logit,centred_gaussian@s20,True,50,50,0.9999999999969809,ok
+plantseg,vit_b16,randomisation,random_logit,centred_gaussian@s40,True,50,50,1.000000000000738,ok
+plantseg,vit_b16,randomisation,random_logit,centred_gaussian@s56,True,50,50,0.9999999999990586,ok
+plantseg,vit_b16,randomisation,random_logit,centred_gaussian@s70,True,50,50,1.0000000000090628,ok
+plantseg,vit_b16,randomisation,random_logit,constant,True,50,0,,"refused: The elements in the attribution vector are all equal to one, which may cause inconsistent "
+plantseg,vit_b16,randomisation,random_logit,dataset_mean,True,50,50,1.0,ok
+plantseg,vit_b16,randomisation,random_logit,integrated_gradients,False,50,50,0.6723805116146825,ok
+plantseg,vit_b16,randomisation,random_logit,kernelshap,False,50,50,-0.03197536974278991,ok
+plantseg,vit_b16,randomisation,random_logit,lime,False,50,50,-0.007119138342738414,ok
+plantseg,vit_b16,randomisation,random_logit,random_uniform,True,50,50,0.0055754922567351275,ok
+plantseg,vit_b16,randomisation,random_logit,vit_gradcam,False,50,0,,"refused: The elements in the attribution vector are all equal to zero, which may cause inconsistent"

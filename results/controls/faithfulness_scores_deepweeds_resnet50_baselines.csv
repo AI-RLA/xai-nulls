@@ -1,0 +1,11 @@
+dataset,arch,method,metric,score
+deepweeds,resnet50,random_uniform,faithfulness_correlation,-0.00584395281094094
+deepweeds,resnet50,random_uniform,pixel_flipping,0.263378405098667
+deepweeds,resnet50,random_uniform,monotonicity,0.04567815249266862
+deepweeds,resnet50,random_uniform,sparseness,0.33343347148992236
+deepweeds,resnet50,random_uniform,max_sensitivity,0.7092891865968705
+deepweeds,resnet50,centred_gaussian,faithfulness_correlation,0.013250702417989736
+deepweeds,resnet50,centred_gaussian,pixel_flipping,0.5163324127155454
+deepweeds,resnet50,centred_gaussian,monotonicity,0.49949843558513607
+deepweeds,resnet50,centred_gaussian,sparseness,0.39934795495297726
+deepweeds,resnet50,centred_gaussian,max_sensitivity,0.0

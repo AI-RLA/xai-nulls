@@ -1,0 +1,58 @@
+=== CarrotWeeds build report ===
+photographs with annotations: 3266
+instances: 19339  (degenerate boxes skipped: 0; with keypoint: 19339)
+
+instances per class (kept = >= 500 instances; the KEEP table in this file):
+  KEEP  weed_cot       8137
+  KEEP  DAUCS          7463
+  KEEP  CHEAL          1450
+  KEEP  SPRAR           726
+  KEEP  grasses         651
+  drop  weed_other      234
+  drop  1TRFG           164
+  drop  AMACH           115
+  drop  POLAV           109
+  drop  LAMAL            73
+  drop  SINAR            70
+  drop  CAPBP            70
+  drop  AMARE            21
+  drop  GASPA            11
+  drop  POROL            10
+  drop  GERMO             7
+  drop  STEME             7
+  drop  SENJA             6
+  drop  THLAR             5
+  drop  SONAR             5
+  drop  EROCI             2
+  drop  weed_dicotyl      2
+  drop  LACSE             1
+dropped: 18 classes / 912 instances
+
+photographs per session x split:
+split         test  train  val
+session                       
+JR2025          46    221   46
+JaetRobi        11     53   11
+image_202505   157    733  157
+image_202506    22    105   22
+mq              94    439   94
+project        134    631  134
+
+chips: 18427 from 3110 photographs; shifted 5142, side clamped 457, dropped below --min-box-px 0
+split     train   val  test
+class                      
+cheal      1000   236   214
+daucs      5364  1080  1019
+grasses     452    95   104
+sprar       507    84   135
+weed_cot   5890  1256   991
+chip side px: p5 98  p50 226  p95 1552  below 64 px: 112  below 512 px (upsampled): 13273
+other-class boxes inside the chip: mean 0.26; chips with >= 1: 0.145
+
+mask ratio (box fraction of the chip): mean 0.2622  median 0.2148  p10 0.1074  p90 0.5032
+=> chance off-mask mass 0.738, against 0.44 on PlantVillage, 0.73 on PlantSeg and 0.97 on BRACOL
+chips with a same-class union: 9043
+
+Saved -> data/carrotweeds
+         data/carrotweeds_masks
+         results/carrotweeds_manifest.csv

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xai-nulls"
+version = "0.1.0"
+description = "Null-family baselines and prior-corrected scoring for XAI evaluation metrics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Lukas Niehaus"}, {name = "Paul Wachter"}, {name = "Julius Schöning"}]
+# numpy only. Deliberately no torch, no quantus: the whole point is that this drops into any
+# evaluation harness, and a heavy dependency would stop people using it as a control.
+dependencies = ["numpy>=1.23"]
+
+[project.urls]
+Repository = "https://github.com/AI-RLA/xai-nulls"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["xai_nulls"]
+
+# pyproject.toml lives inside the package directory, so map the package to "." for pip install -e xai_nulls/
+[tool.setuptools.package-dir]
+xai_nulls = "."

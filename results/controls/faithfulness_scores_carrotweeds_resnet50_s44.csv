@@ -1,0 +1,17 @@
+dataset,arch,method,metric,score
+carrotweeds,resnet50,gradcam,faithfulness_correlation,0.1009637451671889
+carrotweeds,resnet50,gradcam,pixel_flipping,0.46752082149555824
+carrotweeds,resnet50,gradcam,monotonicity,0.6883357771260996
+carrotweeds,resnet50,gradcam,sparseness,0.6278404053140241
+carrotweeds,resnet50,integrated_gradients,faithfulness_correlation,-0.0051893722019076775
+carrotweeds,resnet50,integrated_gradients,pixel_flipping,0.2017558880088802
+carrotweeds,resnet50,integrated_gradients,monotonicity,0.40932184750733136
+carrotweeds,resnet50,integrated_gradients,sparseness,0.60361698389283
+carrotweeds,resnet50,kernelshap,faithfulness_correlation,0.03836182892117061
+carrotweeds,resnet50,kernelshap,pixel_flipping,0.5507438184298262
+carrotweeds,resnet50,kernelshap,monotonicity,0.13156707663731937
+carrotweeds,resnet50,kernelshap,sparseness,0.40712846393844093
+carrotweeds,resnet50,lime,faithfulness_correlation,0.03847668322719391
+carrotweeds,resnet50,lime,pixel_flipping,0.521621756129709
+carrotweeds,resnet50,lime,monotonicity,0.22158450630133825
+carrotweeds,resnet50,lime,sparseness,0.4833353446404704

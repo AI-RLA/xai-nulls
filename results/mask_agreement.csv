@@ -1,0 +1,3 @@
+arch,n_ground_truth,n_usable,usable_rejection_rate,iou_all,iou_usable,gt_fg_fraction,otsu_fg_fraction
+resnet50,200,84,0.58,0.8099,0.908,0.6024,0.5441
+vit_b16,200,84,0.58,0.8099,0.908,0.6024,0.5441

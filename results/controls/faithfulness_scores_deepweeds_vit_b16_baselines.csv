@@ -1,0 +1,11 @@
+dataset,arch,method,metric,score
+deepweeds,vit_b16,random_uniform,faithfulness_correlation,0.005913681801623756
+deepweeds,vit_b16,random_uniform,pixel_flipping,0.2457417580831927
+deepweeds,vit_b16,random_uniform,monotonicity,0.0045375358862771885
+deepweeds,vit_b16,random_uniform,sparseness,0.33343347148992236
+deepweeds,vit_b16,random_uniform,max_sensitivity,0.7094054543972015
+deepweeds,vit_b16,centred_gaussian,faithfulness_correlation,-0.0480209464196834
+deepweeds,vit_b16,centred_gaussian,pixel_flipping,0.4066369255918879
+deepweeds,vit_b16,centred_gaussian,monotonicity,0.2211139830169929
+deepweeds,vit_b16,centred_gaussian,sparseness,0.39934795495297726
+deepweeds,vit_b16,centred_gaussian,max_sensitivity,0.0

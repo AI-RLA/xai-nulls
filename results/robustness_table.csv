@@ -1,0 +1,19 @@
+group,check,tests,passes,null_ahead,separable,changed,note
+Published,as published,78,31.0,32.0,19.0,0,
+Statistics,selection-aware bootstrap,78,32.0,32.0,19.0,3,
+Statistics,sign-flip test,78,30.0,32.0,19.0,1,
+Statistics,Holm adjustment,78,21.0,32.0,13.0,10,
+Statistics,Benjamini–Hochberg adjustment,78,28.0,32.0,18.0,3,
+Null family,Pointing Game without the constant map,78,35.0,27.0,15.0,5,
+Metric implementation,"Pointing Game, ties at the maximum broken at random",78,34.0,28.0,18.0,4,
+Metric implementation,Relevance Mass Accuracy on |a|,78,30.0,36.0,23.0,6,
+Metric implementation,both,78,33.0,32.0,22.0,10,
+XAI method,transformer Grad-CAM without rectification,78,32.0,32.0,19.0,1,
+Metric implementation and XAI method,all three,78,33.0,32.0,22.0,10,
+Null family,mean Grad-CAM map from unscored images (localisation),78,31.0,32.0,19.0,0,
+Null family,image-only maps added (as shipped),78,25.0,38.0,27.0,11,
+Images,without the two tests on nine images,76,30.0,32.0,19.0,0,
+Images,mean of three evaluations (faithfulness),78,32.0,32.0,19.0,3,
+Images,400 images instead of 100 (faithfulness),78,32.0,32.0,20.0,5,
+Images,disjoint image samples,78,,,,18,"faithfulness: images 0-99, 100-199, 200-299; localisation: two halves"
+Training seed,"seeds 42, 43, 44",78,,,,29,"datasets: plantvillage, deepweeds, plantseg, bracol, carrotweeds"

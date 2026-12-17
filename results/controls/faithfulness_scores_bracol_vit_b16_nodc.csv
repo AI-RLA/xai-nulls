@@ -1,0 +1,6 @@
+dataset,arch,method,metric,score
+bracol,vit_b16,vit_gradcam_nodc,faithfulness_correlation,0.0031478057732502434
+bracol,vit_b16,vit_gradcam_nodc,pixel_flipping,0.4979388739812386
+bracol,vit_b16,vit_gradcam_nodc,monotonicity,0.4316141424136166
+bracol,vit_b16,vit_gradcam_nodc,sparseness,0.43147313868399917
+bracol,vit_b16,vit_gradcam_nodc,max_sensitivity,0.09598928268998862

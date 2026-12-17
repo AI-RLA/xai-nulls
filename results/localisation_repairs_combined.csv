@@ -1,0 +1,7 @@
+repairs,n_open,passes,null_ahead,null_separable,loc_passes,loc_null_ahead,loc_null_separable
+shipped,78,31,32,19,13,27,18
+pg_tiefair,78,34,28,18,16,23,17
+rma_abs,78,30,36,23,12,31,22
+nodc,78,32,32,19,14,27,18
+pg_tiefair+rma_abs,78,33,32,22,15,27,21
+pg_tiefair+rma_abs+nodc,78,33,32,22,15,27,21

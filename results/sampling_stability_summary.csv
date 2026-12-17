@@ -1,0 +1,26 @@
+category,statistic,value,n_tests,seed_value,note
+faithfulness,stable_outcome_blocks012,18.0,30,12 of 30,3-way outcome identical on blocks 0-2
+faithfulness,stable_verdict4_blocks012,16.0,30,,4-way verdict identical
+faithfulness,stable_outcome_on_seed_test_set,18.0,30,12 of 30,restricted to tests with a verdict on every seed
+faithfulness,pair_agreement_outcome_blocks012,0.7333,90,0.5667,66 of 90 test x pair; seeds 51 of 90
+faithfulness,pair_agreement_outcome_all_blocks,0.7654,162,,"124 of 162 test x pair over every pair of blocks (BRACOL 3 blocks, others 4)"
+faithfulness,pair_agreement_verdict4_all_blocks,0.7284,162,,118 of 162
+faithfulness,pass_on_one_null_ahead_on_another,0.0,30,5,
+faithfulness,passes_sample0,17.0,30,18/12/18,images 0-99; seed value = s42/s43/s44
+faithfulness,null_ahead_sample0,6.0,30,5/7/5,separably 1
+faithfulness,passes_sample1,15.0,30,18/12/18,images 100-199; seed value = s42/s43/s44
+faithfulness,null_ahead_sample1,7.0,30,5/7/5,separably 1
+faithfulness,passes_sample2,13.0,30,18/12/18,images 200-299; seed value = s42/s43/s44
+faithfulness,null_ahead_sample2,5.0,30,5/7/5,separably 0
+faithfulness,passes_sample3,13.0,24,18/12/18,images 300-399; seed value = s42/s43/s44
+faithfulness,null_ahead_sample3,4.0,24,5/7/5,separably 0
+localisation,stable_outcome_halves,42.0,48,37 of 48,3-way outcome identical on both halves
+localisation,stable_verdict4_halves,38.0,48,,4-way verdict identical
+localisation,stable_outcome_on_seed_test_set,42.0,48,37 of 48,restricted to tests with a verdict on every seed
+localisation,pair_agreement_outcome_halves,0.875,48,0.8472,42 of 48 test x pair; seeds 122 of 144
+localisation,pass_on_one_null_ahead_on_another,0.0,48,0,
+localisation,passes_sample0,13.0,48,13/15/14,images 0-99; seed value = s42/s43/s44
+localisation,null_ahead_sample0,26.0,48,27/26/29,separably 15
+localisation,passes_sample1,13.0,48,13/15/14,images 30-199; seed value = s42/s43/s44
+localisation,null_ahead_sample1,26.0,48,27/26/29,separably 15
+faithfulness,block0_matches_published_n100,25.0,30,,"block 0 = the published 100 images, re-scored in the n400 run"

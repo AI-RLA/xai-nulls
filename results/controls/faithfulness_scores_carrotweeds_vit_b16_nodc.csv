@@ -1,0 +1,6 @@
+dataset,arch,method,metric,score
+carrotweeds,vit_b16,vit_gradcam_nodc,faithfulness_correlation,0.01071023638205692
+carrotweeds,vit_b16,vit_gradcam_nodc,pixel_flipping,0.7034478424121321
+carrotweeds,vit_b16,vit_gradcam_nodc,monotonicity,-0.13130538774735023
+carrotweeds,vit_b16,vit_gradcam_nodc,sparseness,0.5853865799831419
+carrotweeds,vit_b16,vit_gradcam_nodc,max_sensitivity,0.2348029814660549

@@ -1,0 +1,49 @@
+category,metric,variant,primary,n_cells,n_pass,n_null_wins,n_nulls,winning_nulls,best_real_methods,verdict,note
+faithfulness,faithfulness_correlation,shipped,True,10,5,1,7,dataset_mean x1,"gradcam x4, integrated_gradients x4, vit_gradcam x1, kernelshap x1",mixed,
+faithfulness,pixel_flipping,shipped,True,10,7,2,7,random_uniform x2,"integrated_gradients x8, gradcam x1, attention_rollout x1",mixed,
+faithfulness,monotonicity,shipped,True,10,6,2,7,dataset_mean x2,"integrated_gradients x6, gradcam x4",mixed,
+robustness,max_sensitivity,shipped,True,10,0,10,7,centred_gaussian@s100 x10,"gradcam x5, attention_rollout x5",fails,
+localisation,pointing_game,shipped,True,8,0,8,8,"constant x6, centred_gaussian@s100 x2","lime x7, kernelshap x1",fails,
+localisation,pointing_game,shipped_excl_constant,False,8,4,3,7,centred_gaussian@s100 x3,"lime x7, kernelshap x1",mixed,
+localisation,pointing_game,corrected,False,8,8,0,8,,"integrated_gradients x4, gradcam x1, vit_gradcam x1, lime x1, attention_rollout x1",passes,
+localisation,pointing_game,shipped_content,False,8,0,8,13,"constant x6, centred_gaussian@s100 x2","lime x7, kernelshap x1",fails,
+localisation,pointing_game,corrected_content,False,8,3,4,13,"excess_green x2, excess_green@bl7 x2","integrated_gradients x4, gradcam x1, vit_gradcam x1, lime x1, attention_rollout x1",mixed,
+localisation,attribution_localisation,shipped,True,8,1,6,8,centred_gaussian@s20 x6,"gradcam x4, integrated_gradients x2, vit_gradcam x1, lime x1",mixed,
+localisation,attribution_localisation,shipped_excl_constant,False,8,1,6,7,centred_gaussian@s20 x6,"gradcam x4, integrated_gradients x2, vit_gradcam x1, lime x1",mixed,
+localisation,attribution_localisation,corrected,False,8,8,0,8,,"lime x4, integrated_gradients x2, gradcam x1, vit_gradcam x1",passes,
+localisation,attribution_localisation,shipped_content,False,8,2,6,13,"centred_gaussian@s20 x4, excess_green x2","gradcam x4, integrated_gradients x2, vit_gradcam x1, lime x1",mixed,
+localisation,attribution_localisation,corrected_content,False,8,4,4,13,excess_green x4,"lime x4, integrated_gradients x2, gradcam x1, vit_gradcam x1",mixed,
+localisation,top_k_intersection,shipped,True,8,3,5,8,centred_gaussian@s100 x5,"gradcam x3, lime x3, vit_gradcam x1, kernelshap x1",mixed,
+localisation,top_k_intersection,shipped_excl_constant,False,8,3,5,7,centred_gaussian@s100 x5,"gradcam x3, lime x3, vit_gradcam x1, kernelshap x1",mixed,
+localisation,top_k_intersection,corrected,False,8,8,0,8,,"lime x6, vit_gradcam x1, integrated_gradients x1",passes,
+localisation,top_k_intersection,shipped_content,False,8,2,5,13,"excess_green x2, excess_green@bl7 x2, centred_gaussian@s100 x1","gradcam x3, lime x3, vit_gradcam x1, kernelshap x1",mixed,
+localisation,top_k_intersection,corrected_content,False,8,3,4,13,"excess_green x2, excess_green@bl7 x2","lime x6, vit_gradcam x1, integrated_gradients x1",mixed,
+localisation,relevance_rank_accuracy,shipped,True,8,4,2,8,centred_gaussian@s100 x2,"gradcam x3, lime x3, vit_gradcam x1, attention_rollout x1",mixed,
+localisation,relevance_rank_accuracy,shipped_excl_constant,False,8,4,2,7,centred_gaussian@s100 x2,"gradcam x3, lime x3, vit_gradcam x1, attention_rollout x1",mixed,
+localisation,relevance_rank_accuracy,corrected,False,8,8,0,8,,"lime x4, gradcam x2, vit_gradcam x1, attention_rollout x1",passes,
+localisation,relevance_rank_accuracy,shipped_content,False,8,2,4,13,"excess_green x2, excess_green@bl7 x2","gradcam x3, lime x3, vit_gradcam x1, attention_rollout x1",mixed,
+localisation,relevance_rank_accuracy,corrected_content,False,8,2,4,13,"excess_green x2, excess_green@bl7 x2","lime x4, gradcam x2, vit_gradcam x1, attention_rollout x1",mixed,
+localisation,relevance_mass_accuracy,shipped,True,8,2,2,8,centred_gaussian@s20 x2,"integrated_gradients x4, gradcam x1, vit_gradcam x1, lime x1, kernelshap x1",mixed,
+localisation,relevance_mass_accuracy,shipped_excl_constant,False,8,2,2,7,centred_gaussian@s20 x2,"integrated_gradients x4, gradcam x1, vit_gradcam x1, lime x1, kernelshap x1",mixed,
+localisation,relevance_mass_accuracy,corrected,False,8,5,0,8,,"integrated_gradients x4, gradcam x1, vit_gradcam x1, lime x1, kernelshap x1",mixed,
+localisation,relevance_mass_accuracy,shipped_content,False,8,2,2,13,excess_green x2,"integrated_gradients x4, gradcam x1, vit_gradcam x1, lime x1, kernelshap x1",mixed,
+localisation,relevance_mass_accuracy,corrected_content,False,8,2,2,13,excess_green x2,"integrated_gradients x4, gradcam x1, vit_gradcam x1, lime x1, kernelshap x1",mixed,
+localisation,auc,shipped,True,8,3,4,8,centred_gaussian@s100 x4,"gradcam x3, vit_gradcam x2, attention_rollout x2, lime x1",mixed,
+localisation,auc,shipped_excl_constant,False,8,3,4,7,centred_gaussian@s100 x4,"gradcam x3, vit_gradcam x2, attention_rollout x2, lime x1",mixed,
+localisation,auc,corrected,False,8,8,0,8,,"lime x3, gradcam x2, vit_gradcam x2, attention_rollout x1",passes,
+localisation,auc,shipped_content,False,8,2,5,13,"excess_green x2, excess_green@bl7 x2, centred_gaussian@s100 x1","gradcam x3, vit_gradcam x2, attention_rollout x2, lime x1",mixed,
+localisation,auc,corrected_content,False,8,2,5,13,"excess_green x2, excess_green@bl7 x2, sobel x1","lime x3, gradcam x2, vit_gradcam x2, attention_rollout x1",mixed,
+complexity,sparseness,shipped,True,10,0,10,7,centred_gaussian@s20 x10,"integrated_gradients x8, gradcam x2",fails,
+complexity,complexity,shipped,True,10,0,9,7,centred_gaussian@s20 x9,"integrated_gradients x6, vit_gradcam x2, gradcam x2",fails,
+complexity,effective_complexity,shipped,True,10,2,8,7,centred_gaussian@s20 x8,"lime x5, vit_gradcam x5",mixed,"the passing cells (bracol/vit_b16, carrotweeds/vit_b16) reward all-zero vit_gradcam maps (the transformer Grad-CAM map is empty on many images, Sect. 5.1); do not count them as passes"
+randomisation,mprt,repaired,True,10,10,0,7,,"gradcam x5, vit_gradcam x2, lime x1, attention_rollout x1, integrated_gradients x1",passes,shipped metric raises on 1-2 arms per cell (assert on its own randomised maps); the shipped row is the cascade on the arms where the assert never fired
+randomisation,mprt,shipped,False,10,10,0,7,,"gradcam x5, vit_gradcam x2, lime x1, attention_rollout x1, integrated_gradients x1",passes,shipped metric raises on 1-2 arms per cell (assert on its own randomised maps); the shipped row is the cascade on the arms where the assert never fired
+randomisation,mprt,repaired_mean,False,10,10,0,7,,"gradcam x4, vit_gradcam x4, kernelshap x1, lime x1",passes,shipped metric raises on 1-2 arms per cell (assert on its own randomised maps); the shipped row is the cascade on the arms where the assert never fired
+randomisation,random_logit,shipped_noise_per_image,True,10,10,0,7,,"kernelshap x8, lime x1, vit_gradcam x1",passes,primary row scores uniform noise seeded per image; the batch-seeded noise is invalid for a metric that re-explains single images and is kept as the non-primary `shipped` row (4 of 10)
+randomisation,random_logit,shipped,False,10,4,4,7,random_uniform x4,"kernelshap x8, lime x1, vit_gradcam x1",mixed,primary row scores uniform noise seeded per image; the batch-seeded noise is invalid for a metric that re-explains single images and is kept as the non-primary `shipped` row (4 of 10)
+randomisation,random_logit,shipped_excl_random_uniform,False,10,10,0,6,,"kernelshap x8, lime x1, vit_gradcam x1",passes,primary row scores uniform noise seeded per image; the batch-seeded noise is invalid for a metric that re-explains single images and is kept as the non-primary `shipped` row (4 of 10)
+axiomatic,completeness,repaired,True,10,10,0,8,,integrated_gradients x10,passes,shipped metric is float == and returns 0.0 for every arm; repaired = relative completeness error
+axiomatic,completeness,shipped,False,10,0,0,7,,"gradcam x5, attention_rollout x5",fails,shipped metric is float == and returns 0.0 for every arm; repaired = relative completeness error
+axiomatic,non_sensitivity,shipped,True,10,8,0,7,,"vit_gradcam x5, lime x4, gradcam x1",mixed,"SPURIOUS PASS: shipped code reads a single corner pixel; not usable. Passing the null test is necessary, not sufficient"
+axiomatic,input_invariance,repaired,True,10,0,10,8,centred_gaussian@s100 x10,"gradcam x5, vit_gradcam x5",fails,"shipped metric crashes on every cell (device, bias=None, PatchEmbed); only repaired variants can be scored"
+axiomatic,input_invariance,repaired_dev,False,10,0,10,8,centred_gaussian@s100 x10,"gradcam x4, vit_gradcam x4, lime x1, attention_rollout x1",fails,"shipped metric crashes on every cell (device, bias=None, PatchEmbed); only repaired variants can be scored"

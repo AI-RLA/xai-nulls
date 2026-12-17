@@ -1,0 +1,11 @@
+dataset,arch,method,metric,score
+plantvillage,vit_b16,random_uniform,faithfulness_correlation,0.0045324194680078055
+plantvillage,vit_b16,random_uniform,pixel_flipping,0.22405738837823602
+plantvillage,vit_b16,random_uniform,monotonicity,0.014536129843791918
+plantvillage,vit_b16,random_uniform,sparseness,0.3332468998128487
+plantvillage,vit_b16,random_uniform,max_sensitivity,0.7090691584348678
+plantvillage,vit_b16,centred_gaussian,faithfulness_correlation,-0.017479277828642007
+plantvillage,vit_b16,centred_gaussian,pixel_flipping,0.5812977086438247
+plantvillage,vit_b16,centred_gaussian,monotonicity,0.48279880591379853
+plantvillage,vit_b16,centred_gaussian,sparseness,0.39934795495297726
+plantvillage,vit_b16,centred_gaussian,max_sensitivity,0.0

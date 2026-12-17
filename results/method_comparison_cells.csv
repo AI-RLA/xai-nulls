@@ -1,0 +1,1128 @@
+dataset,arch,category,metric,variant,method,family,mean,rank,n_methods,rank_score,is_best,artefact,best_null,margin_null,z_null,passes_null,null_ahead
+plantvillage,resnet50,faithfulness,faithfulness_correlation,primary,gradcam,Grad-CAM,0.00698,1.0,4,1.0,True,False,dataset_mean,-0.0212,-0.98232,False,True
+plantvillage,resnet50,faithfulness,faithfulness_correlation,primary,integrated_gradients,IG,-0.02883,4.0,4,0.0,False,False,dataset_mean,-0.057,-2.37702,False,True
+plantvillage,resnet50,faithfulness,faithfulness_correlation,primary,kernelshap,KernelSHAP,-0.00631,2.0,4,0.66667,False,False,dataset_mean,-0.0345,-1.51445,False,True
+plantvillage,resnet50,faithfulness,faithfulness_correlation,primary,lime,LIME,-0.01374,3.0,4,0.33333,False,False,dataset_mean,-0.0419,-1.96704,False,True
+plantvillage,resnet50,faithfulness,pixel_flipping,primary,gradcam,Grad-CAM,-0.23936,1.0,4,1.0,True,False,random_uniform,0.042,2.30588,True,False
+plantvillage,resnet50,faithfulness,pixel_flipping,primary,integrated_gradients,IG,-0.25437,2.0,4,0.66667,False,False,random_uniform,0.027,2.6069,True,False
+plantvillage,resnet50,faithfulness,pixel_flipping,primary,kernelshap,KernelSHAP,-0.25616,3.0,4,0.33333,False,False,random_uniform,0.0252,1.18874,False,False
+plantvillage,resnet50,faithfulness,pixel_flipping,primary,lime,LIME,-0.2673,4.0,4,0.0,False,False,random_uniform,0.0141,0.68918,False,False
+plantvillage,resnet50,faithfulness,monotonicity,primary,gradcam,Grad-CAM,0.63006,1.0,4,1.0,True,False,dataset_mean,0.1615,6.47321,True,False
+plantvillage,resnet50,faithfulness,monotonicity,primary,integrated_gradients,IG,0.50555,2.0,4,0.66667,False,False,dataset_mean,0.0282,0.63168,False,False
+plantvillage,resnet50,faithfulness,monotonicity,primary,kernelshap,KernelSHAP,0.21933,4.0,4,0.0,False,False,dataset_mean,-0.2537,-6.76073,False,True
+plantvillage,resnet50,faithfulness,monotonicity,primary,lime,LIME,0.29656,3.0,4,0.33333,False,False,dataset_mean,-0.1765,-4.66856,False,True
+plantvillage,resnet50,robustness,max_sensitivity,primary,gradcam,Grad-CAM,-0.1783,1.0,4,1.0,True,False,centred_gaussian@s100,-0.1783,-16.76106,False,True
+plantvillage,resnet50,robustness,max_sensitivity,primary,integrated_gradients,IG,-1.24025,2.0,4,0.66667,False,False,centred_gaussian@s100,-1.2402,-76.20038,False,True
+plantvillage,resnet50,robustness,max_sensitivity,primary,kernelshap,KernelSHAP,-1.51153,3.0,4,0.33333,False,False,centred_gaussian@s100,-1.5115,-20.58749,False,True
+plantvillage,resnet50,robustness,max_sensitivity,primary,lime,LIME,-1.86412,4.0,4,0.0,False,False,centred_gaussian@s100,-1.8641,-12.65767,False,True
+plantvillage,resnet50,complexity,sparseness,primary,gradcam,Grad-CAM,0.50663,2.0,4,0.66667,False,False,centred_gaussian@s20,-0.3932,-39.02137,False,True
+plantvillage,resnet50,complexity,sparseness,primary,integrated_gradients,IG,0.59106,1.0,4,1.0,True,False,centred_gaussian@s20,-0.3088,-66.14732,False,True
+plantvillage,resnet50,complexity,sparseness,primary,kernelshap,KernelSHAP,0.37973,3.0,4,0.33333,False,False,centred_gaussian@s20,-0.5201,-94.38852,False,True
+plantvillage,resnet50,complexity,sparseness,primary,lime,LIME,0.3767,4.0,4,0.0,False,False,centred_gaussian@s20,-0.5231,-55.72152,False,True
+plantvillage,resnet50,complexity,complexity,primary,gradcam,Grad-CAM,-10.33546,2.0,4,0.66667,False,False,centred_gaussian@s20,-1.5061,-79.24714,False,True
+plantvillage,resnet50,complexity,complexity,primary,integrated_gradients,IG,-10.1781,1.0,4,1.0,True,False,centred_gaussian@s20,-1.3488,-103.2675,False,True
+plantvillage,resnet50,complexity,complexity,primary,kernelshap,KernelSHAP,-10.57264,4.0,4,0.0,False,False,centred_gaussian@s20,-1.7433,-241.47477,False,True
+plantvillage,resnet50,complexity,complexity,primary,lime,LIME,-10.56043,3.0,4,0.33333,False,False,centred_gaussian@s20,-1.7311,-127.31542,False,True
+plantvillage,resnet50,complexity,effective_complexity,primary,gradcam,Grad-CAM,-50065.33,2.0,4,0.66667,False,False,centred_gaussian@s20,-21097.33,-1144.14482,False,True
+plantvillage,resnet50,complexity,effective_complexity,primary,integrated_gradients,IG,-50097.33,3.0,4,0.33333,False,False,centred_gaussian@s20,-21129.33,-3766.1121,False,True
+plantvillage,resnet50,complexity,effective_complexity,primary,kernelshap,KernelSHAP,-50176.0,4.0,4,0.0,False,False,centred_gaussian@s20,-21208.0,,False,True
+plantvillage,resnet50,complexity,effective_complexity,primary,lime,LIME,-48533.48,1.0,4,1.0,True,False,centred_gaussian@s20,-19565.48,-86.92574,False,True
+plantvillage,resnet50,randomisation,mprt,primary,gradcam,Grad-CAM,-0.12908,1.0,3,1.0,True,False,centred_gaussian@s100,0.8709,13.99151,True,False
+plantvillage,resnet50,randomisation,mprt,primary,integrated_gradients,IG,-0.21201,3.0,3,0.0,False,False,centred_gaussian@s100,0.788,67.44454,True,False
+plantvillage,resnet50,randomisation,mprt,primary,kernelshap,KernelSHAP,-0.13735,2.0,3,0.5,False,False,centred_gaussian@s100,0.8627,24.92103,True,False
+plantvillage,resnet50,randomisation,random_logit,primary,integrated_gradients,IG,-0.45858,3.0,3,0.0,False,False,random_uniform@img,0.5414,33.36931,True,False
+plantvillage,resnet50,randomisation,random_logit,primary,kernelshap,KernelSHAP,-0.10656,1.0,3,1.0,True,False,random_uniform@img,0.8934,58.56401,True,False
+plantvillage,resnet50,randomisation,random_logit,primary,lime,LIME,-0.13201,2.0,3,0.5,False,False,random_uniform@img,0.868,29.69075,True,False
+plantvillage,resnet50,axiomatic,completeness,primary,gradcam,Grad-CAM,-566.65389,2.0,4,0.66667,False,False,centred_gaussian@s20,-449.8023,-20.76165,False,True
+plantvillage,resnet50,axiomatic,completeness,primary,integrated_gradients,IG,-0.11327,1.0,4,1.0,True,False,centred_gaussian@s20,116.7383,19.24689,True,False
+plantvillage,resnet50,axiomatic,completeness,primary,kernelshap,KernelSHAP,-4690.56827,4.0,4,0.0,False,False,centred_gaussian@s20,-4573.7167,-37.33153,False,True
+plantvillage,resnet50,axiomatic,completeness,primary,lime,LIME,-4229.94619,3.0,4,0.33333,False,False,centred_gaussian@s20,-4113.0946,-22.05312,False,True
+plantvillage,resnet50,axiomatic,input_invariance,primary,gradcam,Grad-CAM,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+plantvillage,resnet50,axiomatic,input_invariance,primary,integrated_gradients,IG,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+plantvillage,resnet50,axiomatic,input_invariance,primary,kernelshap,KernelSHAP,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+plantvillage,resnet50,axiomatic,input_invariance,primary,lime,LIME,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+plantvillage,resnet50,localisation,pointing_game,primary,gradcam,Grad-CAM,0.98,2.0,4,0.66667,False,False,centred_gaussian@s100,-0.02,-2.24,False,True
+plantvillage,resnet50,localisation,pointing_game,primary,integrated_gradients,IG,0.72,4.0,4,0.0,False,False,centred_gaussian@s100,-0.28,-8.7808,False,True
+plantvillage,resnet50,localisation,pointing_game,primary,kernelshap,KernelSHAP,0.97,3.0,4,0.33333,False,False,centred_gaussian@s100,-0.03,-2.61333,False,True
+plantvillage,resnet50,localisation,pointing_game,primary,lime,LIME,0.995,1.0,4,1.0,True,False,centred_gaussian@s100,-0.005,-1.30667,False,True
+plantvillage,resnet50,localisation,pointing_game,corrected,gradcam,Grad-CAM,0.11146,1.0,4,1.0,True,False,dataset_mean,0.1115,9.20168,True,False
+plantvillage,resnet50,localisation,pointing_game,corrected,integrated_gradients,IG,-0.00121,4.0,4,0.0,False,False,dataset_mean,-0.0012,-0.04034,False,True
+plantvillage,resnet50,localisation,pointing_game,corrected,kernelshap,KernelSHAP,0.02101,3.0,4,0.33333,False,False,dataset_mean,0.021,1.51324,False,False
+plantvillage,resnet50,localisation,pointing_game,corrected,lime,LIME,0.02296,2.0,4,0.66667,False,False,dataset_mean,0.023,2.49061,True,False
+plantvillage,resnet50,localisation,attribution_localisation,primary,gradcam,Grad-CAM,0.88341,1.0,4,1.0,True,False,centred_gaussian@s20,-0.0985,-21.81469,False,True
+plantvillage,resnet50,localisation,attribution_localisation,primary,integrated_gradients,IG,0.67539,3.0,4,0.33333,False,False,centred_gaussian@s20,-0.3065,-28.67494,False,True
+plantvillage,resnet50,localisation,attribution_localisation,primary,kernelshap,KernelSHAP,0.6731,4.0,4,0.0,False,False,centred_gaussian@s20,-0.3088,-37.01823,False,True
+plantvillage,resnet50,localisation,attribution_localisation,primary,lime,LIME,0.71099,2.0,4,0.66667,False,False,centred_gaussian@s20,-0.2709,-32.87703,False,True
+plantvillage,resnet50,localisation,attribution_localisation,corrected,gradcam,Grad-CAM,0.09073,1.0,4,1.0,True,False,random_uniform,0.0907,16.16109,True,False
+plantvillage,resnet50,localisation,attribution_localisation,corrected,integrated_gradients,IG,0.01238,4.0,4,0.0,False,False,random_uniform,0.0123,2.01741,True,False
+plantvillage,resnet50,localisation,attribution_localisation,corrected,kernelshap,KernelSHAP,0.02862,3.0,4,0.33333,False,False,random_uniform,0.0286,9.74887,True,False
+plantvillage,resnet50,localisation,attribution_localisation,corrected,lime,LIME,0.04692,2.0,4,0.66667,False,False,random_uniform,0.0469,12.42216,True,False
+plantvillage,resnet50,localisation,top_k_intersection,primary,gradcam,Grad-CAM,0.9784,1.0,4,1.0,True,False,centred_gaussian@s100,-0.0156,-2.13818,False,True
+plantvillage,resnet50,localisation,top_k_intersection,primary,integrated_gradients,IG,0.6909,4.0,4,0.0,False,False,centred_gaussian@s100,-0.3031,-18.74057,False,True
+plantvillage,resnet50,localisation,top_k_intersection,primary,kernelshap,KernelSHAP,0.81654,3.0,4,0.33333,False,False,centred_gaussian@s100,-0.1775,-7.82677,False,True
+plantvillage,resnet50,localisation,top_k_intersection,primary,lime,LIME,0.88702,2.0,4,0.66667,False,False,centred_gaussian@s100,-0.107,-6.2979,False,True
+plantvillage,resnet50,localisation,top_k_intersection,corrected,gradcam,Grad-CAM,0.09853,2.0,4,0.66667,False,False,random_uniform,0.0985,9.92596,True,False
+plantvillage,resnet50,localisation,top_k_intersection,corrected,integrated_gradients,IG,0.00375,4.0,4,0.0,False,False,random_uniform,0.0037,0.32375,False,False
+plantvillage,resnet50,localisation,top_k_intersection,corrected,kernelshap,KernelSHAP,0.08681,3.0,4,0.33333,False,False,random_uniform,0.0868,4.91699,True,False
+plantvillage,resnet50,localisation,top_k_intersection,corrected,lime,LIME,0.13966,1.0,4,1.0,True,False,random_uniform,0.1396,9.48409,True,False
+plantvillage,resnet50,localisation,relevance_rank_accuracy,primary,gradcam,Grad-CAM,0.86026,1.0,4,1.0,True,False,centred_gaussian@s100,0.0232,3.8865,True,False
+plantvillage,resnet50,localisation,relevance_rank_accuracy,primary,integrated_gradients,IG,0.60554,4.0,4,0.0,False,False,centred_gaussian@s100,-0.2315,-32.06643,False,True
+plantvillage,resnet50,localisation,relevance_rank_accuracy,primary,kernelshap,KernelSHAP,0.68691,3.0,4,0.33333,False,False,centred_gaussian@s100,-0.1502,-23.18047,False,True
+plantvillage,resnet50,localisation,relevance_rank_accuracy,primary,lime,LIME,0.73358,2.0,4,0.66667,False,False,centred_gaussian@s100,-0.1035,-13.56923,False,True
+plantvillage,resnet50,localisation,relevance_rank_accuracy,corrected,gradcam,Grad-CAM,0.09313,1.0,4,1.0,True,False,random_uniform,0.0931,11.65981,True,False
+plantvillage,resnet50,localisation,relevance_rank_accuracy,corrected,integrated_gradients,IG,0.01026,4.0,4,0.0,False,False,random_uniform,0.0102,3.41744,True,False
+plantvillage,resnet50,localisation,relevance_rank_accuracy,corrected,kernelshap,KernelSHAP,0.03963,3.0,4,0.33333,False,False,random_uniform,0.0396,8.8704,True,False
+plantvillage,resnet50,localisation,relevance_rank_accuracy,corrected,lime,LIME,0.06259,2.0,4,0.66667,False,False,random_uniform,0.0625,9.83936,True,False
+plantvillage,resnet50,localisation,relevance_mass_accuracy,primary,gradcam,Grad-CAM,0.88598,1.0,4,1.0,True,False,centred_gaussian@s20,-0.0959,-20.43087,False,True
+plantvillage,resnet50,localisation,relevance_mass_accuracy,primary,integrated_gradients,IG,0.75993,2.0,4,0.66667,False,False,centred_gaussian@s20,-0.222,-19.12615,False,True
+plantvillage,resnet50,localisation,relevance_mass_accuracy,primary,kernelshap,KernelSHAP,0.71757,4.0,4,0.0,False,False,centred_gaussian@s20,-0.2643,-23.12625,False,True
+plantvillage,resnet50,localisation,relevance_mass_accuracy,primary,lime,LIME,0.72714,3.0,4,0.33333,False,False,centred_gaussian@s20,-0.2548,-26.92226,False,True
+plantvillage,resnet50,localisation,relevance_mass_accuracy,corrected,gradcam,Grad-CAM,0.09234,1.0,4,1.0,True,False,random_uniform,0.0923,15.86912,True,False
+plantvillage,resnet50,localisation,relevance_mass_accuracy,corrected,integrated_gradients,IG,0.08787,2.0,4,0.66667,False,False,random_uniform,0.0878,9.00984,True,False
+plantvillage,resnet50,localisation,relevance_mass_accuracy,corrected,kernelshap,KernelSHAP,0.04381,4.0,4,0.0,False,False,random_uniform,0.0437,4.39241,True,False
+plantvillage,resnet50,localisation,relevance_mass_accuracy,corrected,lime,LIME,0.05385,3.0,4,0.33333,False,False,random_uniform,0.0538,11.39978,True,False
+plantvillage,resnet50,localisation,auc,primary,gradcam,Grad-CAM,0.89622,1.0,4,1.0,True,False,centred_gaussian@s100,0.0109,1.41483,False,False
+plantvillage,resnet50,localisation,auc,primary,integrated_gradients,IG,0.50548,4.0,4,0.0,False,False,centred_gaussian@s100,-0.3798,-69.89746,False,True
+plantvillage,resnet50,localisation,auc,primary,kernelshap,KernelSHAP,0.63514,3.0,4,0.33333,False,False,centred_gaussian@s100,-0.2502,-25.27794,False,True
+plantvillage,resnet50,localisation,auc,primary,lime,LIME,0.70599,2.0,4,0.66667,False,False,centred_gaussian@s100,-0.1793,-16.30756,False,True
+plantvillage,resnet50,localisation,auc,corrected,gradcam,Grad-CAM,0.10978,1.0,4,1.0,True,False,random_uniform,0.1097,19.6358,True,False
+plantvillage,resnet50,localisation,auc,corrected,integrated_gradients,IG,0.00306,4.0,4,0.0,False,False,random_uniform,0.0029,9.47333,True,False
+plantvillage,resnet50,localisation,auc,corrected,kernelshap,KernelSHAP,0.04889,3.0,4,0.33333,False,False,random_uniform,0.0488,9.19692,True,False
+plantvillage,resnet50,localisation,auc,corrected,lime,LIME,0.07815,2.0,4,0.66667,False,False,random_uniform,0.078,12.13333,True,False
+plantvillage,resnet50,localisation,pointing_game,corrected_content,gradcam,Grad-CAM,0.11146,1.0,4,1.0,True,False,excess_green,-0.2318,-11.53117,False,True
+plantvillage,resnet50,localisation,pointing_game,corrected_content,integrated_gradients,IG,-0.00121,4.0,4,0.0,False,False,excess_green,-0.3444,-9.88322,False,True
+plantvillage,resnet50,localisation,pointing_game,corrected_content,kernelshap,KernelSHAP,0.02101,3.0,4,0.33333,False,False,excess_green,-0.3222,-15.23551,False,True
+plantvillage,resnet50,localisation,pointing_game,corrected_content,lime,LIME,0.02296,2.0,4,0.66667,False,False,excess_green,-0.3203,-17.48713,False,True
+plantvillage,resnet50,localisation,attribution_localisation,corrected_content,gradcam,Grad-CAM,0.09398,1.0,4,1.0,True,False,excess_green,-0.13,-25.22772,False,True
+plantvillage,resnet50,localisation,attribution_localisation,corrected_content,integrated_gradients,IG,0.01391,4.0,4,0.0,False,False,excess_green,-0.2101,-24.29475,False,True
+plantvillage,resnet50,localisation,attribution_localisation,corrected_content,kernelshap,KernelSHAP,0.03098,3.0,4,0.33333,False,False,excess_green,-0.193,-25.55946,False,True
+plantvillage,resnet50,localisation,attribution_localisation,corrected_content,lime,LIME,0.05032,2.0,4,0.66667,False,False,excess_green,-0.1736,-24.39111,False,True
+plantvillage,resnet50,localisation,top_k_intersection,corrected_content,gradcam,Grad-CAM,0.09853,2.0,4,0.66667,False,False,excess_green,-0.167,-15.33115,False,True
+plantvillage,resnet50,localisation,top_k_intersection,corrected_content,integrated_gradients,IG,0.00375,4.0,4,0.0,False,False,excess_green,-0.2618,-19.47355,False,True
+plantvillage,resnet50,localisation,top_k_intersection,corrected_content,kernelshap,KernelSHAP,0.08681,3.0,4,0.33333,False,False,excess_green,-0.1787,-9.2293,False,True
+plantvillage,resnet50,localisation,top_k_intersection,corrected_content,lime,LIME,0.13966,1.0,4,1.0,True,False,excess_green,-0.1258,-7.80278,False,True
+plantvillage,resnet50,localisation,relevance_rank_accuracy,corrected_content,gradcam,Grad-CAM,0.09313,1.0,4,1.0,True,False,excess_green,-0.1524,-30.17212,False,True
+plantvillage,resnet50,localisation,relevance_rank_accuracy,corrected_content,integrated_gradients,IG,0.01026,4.0,4,0.0,False,False,excess_green,-0.2353,-28.12122,False,True
+plantvillage,resnet50,localisation,relevance_rank_accuracy,corrected_content,kernelshap,KernelSHAP,0.03963,3.0,4,0.33333,False,False,excess_green,-0.2059,-23.80909,False,True
+plantvillage,resnet50,localisation,relevance_rank_accuracy,corrected_content,lime,LIME,0.06259,2.0,4,0.66667,False,False,excess_green,-0.1829,-23.35401,False,True
+plantvillage,resnet50,localisation,relevance_mass_accuracy,corrected_content,gradcam,Grad-CAM,0.09234,1.0,4,1.0,True,False,excess_green,-0.1257,-24.76101,False,True
+plantvillage,resnet50,localisation,relevance_mass_accuracy,corrected_content,integrated_gradients,IG,0.08787,2.0,4,0.66667,False,False,excess_green,-0.1302,-12.00904,False,True
+plantvillage,resnet50,localisation,relevance_mass_accuracy,corrected_content,kernelshap,KernelSHAP,0.04381,4.0,4,0.0,False,False,excess_green,-0.1743,-15.21728,False,True
+plantvillage,resnet50,localisation,relevance_mass_accuracy,corrected_content,lime,LIME,0.05385,3.0,4,0.33333,False,False,excess_green,-0.1642,-23.66412,False,True
+plantvillage,resnet50,localisation,auc,corrected_content,gradcam,Grad-CAM,0.10978,1.0,4,1.0,True,False,excess_green,-0.1493,-25.01094,False,True
+plantvillage,resnet50,localisation,auc,corrected_content,integrated_gradients,IG,0.00306,4.0,4,0.0,False,False,excess_green,-0.256,-61.56564,False,True
+plantvillage,resnet50,localisation,auc,corrected_content,kernelshap,KernelSHAP,0.04889,3.0,4,0.33333,False,False,excess_green,-0.2101,-28.99972,False,True
+plantvillage,resnet50,localisation,auc,corrected_content,lime,LIME,0.07815,2.0,4,0.66667,False,False,excess_green,-0.1809,-22.94913,False,True
+plantvillage,vit_b16,faithfulness,faithfulness_correlation,primary,attention_rollout,Attention Rollout,0.00848,3.0,5,0.5,False,False,centred_gaussian@s20,-0.0096,-0.39949,False,True
+plantvillage,vit_b16,faithfulness,faithfulness_correlation,primary,integrated_gradients,IG,0.00734,4.0,5,0.25,False,False,centred_gaussian@s20,-0.0107,-0.47394,False,True
+plantvillage,vit_b16,faithfulness,faithfulness_correlation,primary,kernelshap,KernelSHAP,-0.01022,5.0,5,0.0,False,False,centred_gaussian@s20,-0.0283,-1.26064,False,True
+plantvillage,vit_b16,faithfulness,faithfulness_correlation,primary,lime,LIME,0.01389,2.0,5,0.75,False,False,centred_gaussian@s20,-0.0042,-0.18092,False,True
+plantvillage,vit_b16,faithfulness,faithfulness_correlation,primary,vit_gradcam,Grad-CAM,0.01843,1.0,5,1.0,True,False,centred_gaussian@s20,0.0035,0.15843,False,False
+plantvillage,vit_b16,faithfulness,pixel_flipping,primary,attention_rollout,Attention Rollout,-0.39171,4.0,5,0.25,False,False,random_uniform,-0.1677,-6.98601,False,True
+plantvillage,vit_b16,faithfulness,pixel_flipping,primary,integrated_gradients,IG,-0.20719,1.0,5,1.0,True,False,random_uniform,0.0169,1.67293,False,False
+plantvillage,vit_b16,faithfulness,pixel_flipping,primary,kernelshap,KernelSHAP,-0.36258,3.0,5,0.5,False,False,random_uniform,-0.1385,-5.70894,False,True
+plantvillage,vit_b16,faithfulness,pixel_flipping,primary,lime,LIME,-0.33056,2.0,5,0.75,False,False,random_uniform,-0.1065,-4.38069,False,True
+plantvillage,vit_b16,faithfulness,pixel_flipping,primary,vit_gradcam,Grad-CAM,-0.40553,5.0,5,0.0,False,False,random_uniform,-0.1815,-7.65856,False,True
+plantvillage,vit_b16,faithfulness,monotonicity,primary,attention_rollout,Attention Rollout,0.32475,3.0,5,0.5,False,False,dataset_mean,-0.1733,-4.29416,False,True
+plantvillage,vit_b16,faithfulness,monotonicity,primary,integrated_gradients,IG,0.56536,1.0,5,1.0,True,False,dataset_mean,0.0699,1.82794,False,False
+plantvillage,vit_b16,faithfulness,monotonicity,primary,kernelshap,KernelSHAP,0.1568,5.0,5,0.0,False,False,dataset_mean,-0.3422,-8.23465,False,True
+plantvillage,vit_b16,faithfulness,monotonicity,primary,lime,LIME,0.16985,4.0,5,0.25,False,False,dataset_mean,-0.3286,-7.92197,False,True
+plantvillage,vit_b16,faithfulness,monotonicity,primary,vit_gradcam,Grad-CAM,0.42284,2.0,5,0.75,False,False,dataset_mean,-0.0886,-2.69026,False,True
+plantvillage,vit_b16,robustness,max_sensitivity,primary,attention_rollout,Attention Rollout,-0.06636,1.0,5,1.0,True,False,centred_gaussian@s100,-0.0664,-25.27068,False,True
+plantvillage,vit_b16,robustness,max_sensitivity,primary,integrated_gradients,IG,-0.32798,2.0,5,0.75,False,False,centred_gaussian@s100,-0.328,-51.02222,False,True
+plantvillage,vit_b16,robustness,max_sensitivity,primary,kernelshap,KernelSHAP,-1.47568,3.0,5,0.5,False,False,centred_gaussian@s100,-1.4757,-24.94499,False,True
+plantvillage,vit_b16,robustness,max_sensitivity,primary,lime,LIME,-1.55038,4.0,5,0.25,False,False,centred_gaussian@s100,-1.5504,-17.54494,False,True
+plantvillage,vit_b16,robustness,max_sensitivity,primary,vit_gradcam,Grad-CAM,-inf,5.0,5,0.0,False,False,centred_gaussian@s100,-0.238,-2.52015,False,True
+plantvillage,vit_b16,complexity,sparseness,primary,attention_rollout,Attention Rollout,0.23568,5.0,5,0.0,False,False,centred_gaussian@s20,-0.6641,-121.08242,False,True
+plantvillage,vit_b16,complexity,sparseness,primary,integrated_gradients,IG,0.65317,1.0,5,1.0,True,False,centred_gaussian@s20,-0.2466,-68.07549,False,True
+plantvillage,vit_b16,complexity,sparseness,primary,kernelshap,KernelSHAP,0.42922,4.0,5,0.25,False,False,centred_gaussian@s20,-0.4706,-93.64223,False,True
+plantvillage,vit_b16,complexity,sparseness,primary,lime,LIME,0.51004,2.0,5,0.75,False,False,centred_gaussian@s20,-0.3898,-50.26368,False,True
+plantvillage,vit_b16,complexity,sparseness,primary,vit_gradcam,Grad-CAM,0.46804,3.0,5,0.5,False,False,centred_gaussian@s20,-0.4318,-20.15067,False,True
+plantvillage,vit_b16,complexity,complexity,primary,attention_rollout,Attention Rollout,-10.71836,5.0,5,0.0,False,False,centred_gaussian@s20,-1.889,-387.69005,False,True
+plantvillage,vit_b16,complexity,complexity,primary,integrated_gradients,IG,-9.96244,1.0,5,1.0,True,False,centred_gaussian@s20,-1.1331,-89.37127,False,True
+plantvillage,vit_b16,complexity,complexity,primary,kernelshap,KernelSHAP,-10.50478,4.0,5,0.25,False,False,centred_gaussian@s20,-1.6754,-194.30675,False,True
+plantvillage,vit_b16,complexity,complexity,primary,lime,LIME,-10.34868,3.0,5,0.5,False,False,centred_gaussian@s20,-1.5193,-93.78986,False,True
+plantvillage,vit_b16,complexity,complexity,primary,vit_gradcam,Grad-CAM,-10.24931,2.0,5,0.75,False,False,centred_gaussian@s20,-1.42,-23.48692,False,True
+plantvillage,vit_b16,complexity,effective_complexity,primary,attention_rollout,Attention Rollout,-50176.0,4.5,5,0.125,False,False,centred_gaussian@s20,-21208.0,,False,True
+plantvillage,vit_b16,complexity,effective_complexity,primary,integrated_gradients,IG,-50003.66,3.0,5,0.5,False,False,centred_gaussian@s20,-21035.66,-3192.11945,False,True
+plantvillage,vit_b16,complexity,effective_complexity,primary,kernelshap,KernelSHAP,-50176.0,4.5,5,0.125,False,False,centred_gaussian@s20,-21208.0,,False,True
+plantvillage,vit_b16,complexity,effective_complexity,primary,lime,LIME,-46988.81,2.0,5,0.75,False,False,centred_gaussian@s20,-18020.81,-83.70043,False,True
+plantvillage,vit_b16,complexity,effective_complexity,primary,vit_gradcam,Grad-CAM,-38105.9,1.0,5,1.0,True,False,centred_gaussian@s20,-9137.9,-7.5728,False,True
+plantvillage,vit_b16,randomisation,mprt,primary,attention_rollout,Attention Rollout,-0.08818,3.0,5,0.5,False,False,centred_gaussian@s100,0.9118,25.38534,True,False
+plantvillage,vit_b16,randomisation,mprt,primary,integrated_gradients,IG,-0.15612,5.0,5,0.0,False,False,centred_gaussian@s100,0.8439,65.50669,True,False
+plantvillage,vit_b16,randomisation,mprt,primary,kernelshap,KernelSHAP,-0.11128,4.0,5,0.25,False,False,centred_gaussian@s100,0.8887,29.00669,True,False
+plantvillage,vit_b16,randomisation,mprt,primary,lime,LIME,-0.06211,1.0,5,1.0,True,False,centred_gaussian@s100,0.9379,27.49864,True,False
+plantvillage,vit_b16,randomisation,mprt,primary,vit_gradcam,Grad-CAM,-0.07682,2.0,5,0.75,False,False,centred_gaussian@s100,0.9232,16.35311,True,False
+plantvillage,vit_b16,randomisation,random_logit,primary,attention_rollout,Attention Rollout,-0.79257,4.0,4,0.0,False,False,random_uniform@img,0.2074,8.51317,True,False
+plantvillage,vit_b16,randomisation,random_logit,primary,integrated_gradients,IG,-0.67179,3.0,4,0.33333,False,False,random_uniform@img,0.3282,28.15195,True,False
+plantvillage,vit_b16,randomisation,random_logit,primary,kernelshap,KernelSHAP,-0.02792,2.0,4,0.66667,False,False,random_uniform@img,0.9721,74.42641,True,False
+plantvillage,vit_b16,randomisation,random_logit,primary,lime,LIME,0.033,1.0,4,1.0,True,False,random_uniform@img,1.033,60.8012,True,False
+plantvillage,vit_b16,axiomatic,completeness,primary,attention_rollout,Attention Rollout,-7.37316,2.0,5,0.75,False,False,centred_gaussian@s20,102.1235,36.62986,True,False
+plantvillage,vit_b16,axiomatic,completeness,primary,integrated_gradients,IG,-0.00106,1.0,5,1.0,True,False,centred_gaussian@s20,109.4956,36.37789,True,False
+plantvillage,vit_b16,axiomatic,completeness,primary,kernelshap,KernelSHAP,-4851.102,5.0,5,0.0,False,False,centred_gaussian@s20,-4741.6054,-39.38451,False,True
+plantvillage,vit_b16,axiomatic,completeness,primary,lime,LIME,-3702.44757,4.0,5,0.25,False,False,centred_gaussian@s20,-3592.951,-26.2468,False,True
+plantvillage,vit_b16,axiomatic,completeness,primary,vit_gradcam,Grad-CAM,-8.95206,3.0,5,0.5,False,False,centred_gaussian@s20,100.5446,32.14069,True,False
+plantvillage,vit_b16,axiomatic,input_invariance,primary,attention_rollout,Attention Rollout,0.05,2.0,5,0.75,False,False,centred_gaussian@s100,-0.95,-41.37778,False,True
+plantvillage,vit_b16,axiomatic,input_invariance,primary,integrated_gradients,IG,0.0,4.0,5,0.25,False,False,centred_gaussian@s100,-1.0,,False,True
+plantvillage,vit_b16,axiomatic,input_invariance,primary,kernelshap,KernelSHAP,0.0,4.0,5,0.25,False,False,centred_gaussian@s100,-1.0,,False,True
+plantvillage,vit_b16,axiomatic,input_invariance,primary,lime,LIME,0.0,4.0,5,0.25,False,False,centred_gaussian@s100,-1.0,,False,True
+plantvillage,vit_b16,axiomatic,input_invariance,primary,vit_gradcam,Grad-CAM,0.16,1.0,5,1.0,True,False,centred_gaussian@s100,-0.84,-23.52,False,True
+plantvillage,vit_b16,localisation,pointing_game,primary,attention_rollout,Attention Rollout,0.44,5.0,5,0.0,False,False,centred_gaussian@s100,-0.56,-15.68,False,True
+plantvillage,vit_b16,localisation,pointing_game,primary,integrated_gradients,IG,0.77,4.0,5,0.25,False,False,centred_gaussian@s100,-0.23,-7.51333,False,True
+plantvillage,vit_b16,localisation,pointing_game,primary,kernelshap,KernelSHAP,0.99,1.0,5,1.0,True,False,centred_gaussian@s100,-0.01,-1.568,False,True
+plantvillage,vit_b16,localisation,pointing_game,primary,lime,LIME,0.98,2.0,5,0.75,False,False,centred_gaussian@s100,-0.02,-2.24,False,True
+plantvillage,vit_b16,localisation,pointing_game,primary,vit_gradcam,Grad-CAM,0.975,3.0,5,0.5,False,False,centred_gaussian@s100,-0.025,-2.17778,False,True
+plantvillage,vit_b16,localisation,pointing_game,corrected,attention_rollout,Attention Rollout,-0.06186,5.0,5,0.0,False,False,dataset_mean,-0.0619,-1.59113,False,True
+plantvillage,vit_b16,localisation,pointing_game,corrected,integrated_gradients,IG,0.10048,2.0,5,0.75,False,False,dataset_mean,0.1005,2.84037,True,False
+plantvillage,vit_b16,localisation,pointing_game,corrected,kernelshap,KernelSHAP,0.06495,3.0,5,0.5,False,False,dataset_mean,0.0649,2.44154,True,False
+plantvillage,vit_b16,localisation,pointing_game,corrected,lime,LIME,0.03676,4.0,5,0.25,False,False,dataset_mean,0.0368,1.44112,False,False
+plantvillage,vit_b16,localisation,pointing_game,corrected,vit_gradcam,Grad-CAM,0.22312,1.0,5,1.0,True,False,dataset_mean,0.2231,7.67151,True,False
+plantvillage,vit_b16,localisation,attribution_localisation,primary,attention_rollout,Attention Rollout,0.64332,5.0,5,0.0,False,False,centred_gaussian@s20,-0.341,-48.7854,False,True
+plantvillage,vit_b16,localisation,attribution_localisation,primary,integrated_gradients,IG,0.70366,3.0,5,0.5,False,False,centred_gaussian@s20,-0.2806,-33.63768,False,True
+plantvillage,vit_b16,localisation,attribution_localisation,primary,kernelshap,KernelSHAP,0.67776,4.0,5,0.25,False,False,centred_gaussian@s20,-0.3066,-39.02182,False,True
+plantvillage,vit_b16,localisation,attribution_localisation,primary,lime,LIME,0.73388,2.0,5,0.75,False,False,centred_gaussian@s20,-0.2504,-30.3891,False,True
+plantvillage,vit_b16,localisation,attribution_localisation,primary,vit_gradcam,Grad-CAM,0.84509,1.0,5,1.0,True,False,centred_gaussian@s20,-0.1392,-13.50653,False,True
+plantvillage,vit_b16,localisation,attribution_localisation,corrected,attention_rollout,Attention Rollout,0.03914,5.0,5,0.0,False,False,random_uniform,0.0391,11.35348,True,False
+plantvillage,vit_b16,localisation,attribution_localisation,corrected,integrated_gradients,IG,0.07981,2.0,5,0.75,False,False,random_uniform,0.0797,12.64874,True,False
+plantvillage,vit_b16,localisation,attribution_localisation,corrected,kernelshap,KernelSHAP,0.04616,4.0,5,0.25,False,False,random_uniform,0.0461,9.31505,True,False
+plantvillage,vit_b16,localisation,attribution_localisation,corrected,lime,LIME,0.07722,3.0,5,0.5,False,False,random_uniform,0.0771,12.38656,True,False
+plantvillage,vit_b16,localisation,attribution_localisation,corrected,vit_gradcam,Grad-CAM,0.13279,1.0,5,1.0,True,False,random_uniform,0.1327,19.26607,True,False
+plantvillage,vit_b16,localisation,top_k_intersection,primary,attention_rollout,Attention Rollout,0.43945,5.0,5,0.0,False,False,centred_gaussian@s100,-0.5546,-26.54496,False,True
+plantvillage,vit_b16,localisation,top_k_intersection,primary,integrated_gradients,IG,0.75222,4.0,5,0.25,False,False,centred_gaussian@s100,-0.2418,-20.03924,False,True
+plantvillage,vit_b16,localisation,top_k_intersection,primary,kernelshap,KernelSHAP,0.85366,3.0,5,0.5,False,False,centred_gaussian@s100,-0.1404,-6.68734,False,True
+plantvillage,vit_b16,localisation,top_k_intersection,primary,lime,LIME,0.86118,2.0,5,0.75,False,False,centred_gaussian@s100,-0.1328,-6.64848,False,True
+plantvillage,vit_b16,localisation,top_k_intersection,primary,vit_gradcam,Grad-CAM,0.95313,1.0,5,1.0,True,False,centred_gaussian@s100,-0.0409,-4.11097,False,True
+plantvillage,vit_b16,localisation,top_k_intersection,corrected,attention_rollout,Attention Rollout,-0.02865,5.0,5,0.0,False,False,random_uniform,-0.0287,-1.6692,False,True
+plantvillage,vit_b16,localisation,top_k_intersection,corrected,integrated_gradients,IG,0.11888,4.0,5,0.25,False,False,random_uniform,0.1188,11.67158,True,False
+plantvillage,vit_b16,localisation,top_k_intersection,corrected,kernelshap,KernelSHAP,0.15569,2.0,5,0.75,False,False,random_uniform,0.1556,8.00462,True,False
+plantvillage,vit_b16,localisation,top_k_intersection,corrected,lime,LIME,0.14398,3.0,5,0.5,False,False,random_uniform,0.1439,7.75912,True,False
+plantvillage,vit_b16,localisation,top_k_intersection,corrected,vit_gradcam,Grad-CAM,0.21168,1.0,5,1.0,True,False,random_uniform,0.2116,16.20063,True,False
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,primary,attention_rollout,Attention Rollout,0.76293,2.0,5,0.75,False,False,centred_gaussian@s100,-0.0741,-8.20542,False,True
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,primary,integrated_gradients,IG,0.61233,5.0,5,0.0,False,False,centred_gaussian@s100,-0.2247,-30.79804,False,True
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,primary,kernelshap,KernelSHAP,0.67554,4.0,5,0.25,False,False,centred_gaussian@s100,-0.1615,-17.88362,False,True
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,primary,lime,LIME,0.70051,3.0,5,0.5,False,False,centred_gaussian@s100,-0.1366,-14.27925,False,True
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,primary,vit_gradcam,Grad-CAM,0.85181,1.0,5,1.0,True,False,centred_gaussian@s100,0.0147,1.35268,False,False
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,corrected,attention_rollout,Attention Rollout,0.13321,2.0,5,0.75,False,False,random_uniform,0.1331,18.30709,True,False
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,corrected,integrated_gradients,IG,0.01406,5.0,5,0.0,False,False,random_uniform,0.014,3.92,True,False
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,corrected,kernelshap,KernelSHAP,0.04921,4.0,5,0.25,False,False,random_uniform,0.0492,7.06462,True,False
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,corrected,lime,LIME,0.07076,3.0,5,0.5,False,False,random_uniform,0.0707,9.08669,True,False
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,corrected,vit_gradcam,Grad-CAM,0.14904,1.0,5,1.0,True,False,random_uniform,0.149,16.78391,True,False
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,primary,attention_rollout,Attention Rollout,0.64136,5.0,5,0.0,False,False,centred_gaussian@s20,-0.34,-46.6014,False,True
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,primary,integrated_gradients,IG,0.75339,3.0,5,0.5,False,False,centred_gaussian@s20,-0.228,-13.48054,False,True
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,primary,kernelshap,KernelSHAP,0.77461,2.0,5,0.75,False,False,centred_gaussian@s20,-0.2068,-13.03305,False,True
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,primary,lime,LIME,0.73855,4.0,5,0.25,False,False,centred_gaussian@s20,-0.2429,-8.60134,False,True
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,primary,vit_gradcam,Grad-CAM,0.85081,1.0,5,1.0,True,False,centred_gaussian@s20,-0.1306,-12.86312,False,True
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,corrected,attention_rollout,Attention Rollout,0.03924,5.0,5,0.0,False,False,random_uniform,0.0392,11.55368,True,False
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,corrected,integrated_gradients,IG,0.12742,2.0,5,0.75,False,False,random_uniform,0.1273,9.68963,True,False
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,corrected,kernelshap,KernelSHAP,0.10645,3.0,5,0.5,False,False,random_uniform,0.1064,9.39387,True,False
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,corrected,lime,LIME,0.08843,4.0,5,0.25,False,False,random_uniform,0.0883,6.69509,True,False
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,corrected,vit_gradcam,Grad-CAM,0.13585,1.0,5,1.0,True,False,random_uniform,0.1358,20.01263,True,False
+plantvillage,vit_b16,localisation,auc,primary,attention_rollout,Attention Rollout,0.68379,2.0,5,0.75,False,False,centred_gaussian@s100,-0.2015,-12.84358,False,True
+plantvillage,vit_b16,localisation,auc,primary,integrated_gradients,IG,0.50898,5.0,5,0.0,False,False,centred_gaussian@s100,-0.3763,-62.50407,False,True
+plantvillage,vit_b16,localisation,auc,primary,kernelshap,KernelSHAP,0.61528,4.0,5,0.25,False,False,centred_gaussian@s100,-0.27,-21.0,False,True
+plantvillage,vit_b16,localisation,auc,primary,lime,LIME,0.62747,3.0,5,0.5,False,False,centred_gaussian@s100,-0.2578,-17.18667,False,True
+plantvillage,vit_b16,localisation,auc,primary,vit_gradcam,Grad-CAM,0.86974,1.0,5,1.0,True,False,centred_gaussian@s100,-0.0156,-1.16038,False,True
+plantvillage,vit_b16,localisation,auc,corrected,attention_rollout,Attention Rollout,0.13928,2.0,5,0.75,False,False,random_uniform,0.1392,14.78764,True,False
+plantvillage,vit_b16,localisation,auc,corrected,integrated_gradients,IG,0.01022,5.0,5,0.0,False,False,random_uniform,0.0101,7.47019,True,False
+plantvillage,vit_b16,localisation,auc,corrected,kernelshap,KernelSHAP,0.06596,4.0,5,0.25,False,False,random_uniform,0.0658,9.01874,True,False
+plantvillage,vit_b16,localisation,auc,corrected,lime,LIME,0.0723,3.0,5,0.5,False,False,random_uniform,0.0722,9.0135,True,False
+plantvillage,vit_b16,localisation,auc,corrected,vit_gradcam,Grad-CAM,0.18406,1.0,5,1.0,True,False,random_uniform,0.1839,26.02484,True,False
+plantvillage,vit_b16,localisation,pointing_game,corrected_content,attention_rollout,Attention Rollout,-0.06186,5.0,5,0.0,False,False,excess_green,-0.4051,-11.20672,False,True
+plantvillage,vit_b16,localisation,pointing_game,corrected_content,integrated_gradients,IG,0.10048,2.0,5,0.75,False,False,excess_green,-0.2428,-7.63253,False,True
+plantvillage,vit_b16,localisation,pointing_game,corrected_content,kernelshap,KernelSHAP,0.06495,3.0,5,0.5,False,False,excess_green,-0.2783,-14.09478,False,True
+plantvillage,vit_b16,localisation,pointing_game,corrected_content,lime,LIME,0.03676,4.0,5,0.25,False,False,excess_green,-0.3065,-15.15107,False,True
+plantvillage,vit_b16,localisation,pointing_game,corrected_content,vit_gradcam,Grad-CAM,0.22312,1.0,5,1.0,True,False,excess_green,-0.1201,-5.07319,False,True
+plantvillage,vit_b16,localisation,attribution_localisation,corrected_content,attention_rollout,Attention Rollout,0.04192,5.0,5,0.0,False,False,excess_green,-0.1774,-33.11467,False,True
+plantvillage,vit_b16,localisation,attribution_localisation,corrected_content,integrated_gradients,IG,0.08581,2.0,5,0.75,False,False,excess_green,-0.1335,-20.68458,False,True
+plantvillage,vit_b16,localisation,attribution_localisation,corrected_content,kernelshap,KernelSHAP,0.05053,4.0,5,0.25,False,False,excess_green,-0.1688,-27.008,False,True
+plantvillage,vit_b16,localisation,attribution_localisation,corrected_content,lime,LIME,0.08477,3.0,5,0.5,False,False,excess_green,-0.1346,-19.32718,False,True
+plantvillage,vit_b16,localisation,attribution_localisation,corrected_content,vit_gradcam,Grad-CAM,0.1322,1.0,5,1.0,True,False,excess_green,-0.0872,-13.67296,False,True
+plantvillage,vit_b16,localisation,top_k_intersection,corrected_content,attention_rollout,Attention Rollout,-0.02865,5.0,5,0.0,False,False,excess_green,-0.2942,-16.03983,False,True
+plantvillage,vit_b16,localisation,top_k_intersection,corrected_content,integrated_gradients,IG,0.11888,4.0,5,0.25,False,False,excess_green,-0.1466,-13.42692,False,True
+plantvillage,vit_b16,localisation,top_k_intersection,corrected_content,kernelshap,KernelSHAP,0.15569,2.0,5,0.75,False,False,excess_green,-0.1098,-5.49701,False,True
+plantvillage,vit_b16,localisation,top_k_intersection,corrected_content,lime,LIME,0.14398,3.0,5,0.5,False,False,excess_green,-0.1215,-6.49768,False,True
+plantvillage,vit_b16,localisation,top_k_intersection,corrected_content,vit_gradcam,Grad-CAM,0.21168,1.0,5,1.0,True,False,excess_green,-0.0538,-3.83447,False,True
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,corrected_content,attention_rollout,Attention Rollout,0.13321,2.0,5,0.75,False,False,excess_green,-0.1123,-15.33854,False,True
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,corrected_content,integrated_gradients,IG,0.01406,5.0,5,0.0,False,False,excess_green,-0.2314,-28.70532,False,True
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,corrected_content,kernelshap,KernelSHAP,0.04921,4.0,5,0.25,False,False,excess_green,-0.1963,-22.90167,False,True
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,corrected_content,lime,LIME,0.07076,3.0,5,0.5,False,False,excess_green,-0.1748,-21.68405,False,True
+plantvillage,vit_b16,localisation,relevance_rank_accuracy,corrected_content,vit_gradcam,Grad-CAM,0.14904,1.0,5,1.0,True,False,excess_green,-0.0965,-13.75564,False,True
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,corrected_content,attention_rollout,Attention Rollout,0.03924,5.0,5,0.0,False,False,excess_green,-0.1796,-32.00145,False,True
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,corrected_content,integrated_gradients,IG,0.12742,2.0,5,0.75,False,False,excess_green,-0.0915,-7.03294,False,True
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,corrected_content,kernelshap,KernelSHAP,0.10645,3.0,5,0.5,False,False,excess_green,-0.1124,-9.9013,False,True
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,corrected_content,lime,LIME,0.08843,4.0,5,0.25,False,False,excess_green,-0.1305,-10.2312,False,True
+plantvillage,vit_b16,localisation,relevance_mass_accuracy,corrected_content,vit_gradcam,Grad-CAM,0.13585,1.0,5,1.0,True,False,excess_green,-0.083,-13.50041,False,True
+plantvillage,vit_b16,localisation,auc,corrected_content,attention_rollout,Attention Rollout,0.13928,2.0,5,0.75,False,False,excess_green,-0.1197,-13.4064,False,True
+plantvillage,vit_b16,localisation,auc,corrected_content,integrated_gradients,IG,0.01022,5.0,5,0.0,False,False,excess_green,-0.2488,-57.03485,False,True
+plantvillage,vit_b16,localisation,auc,corrected_content,kernelshap,KernelSHAP,0.06596,4.0,5,0.25,False,False,excess_green,-0.1931,-23.43505,False,True
+plantvillage,vit_b16,localisation,auc,corrected_content,lime,LIME,0.0723,3.0,5,0.5,False,False,excess_green,-0.1867,-20.9104,False,True
+plantvillage,vit_b16,localisation,auc,corrected_content,vit_gradcam,Grad-CAM,0.18406,1.0,5,1.0,True,False,excess_green,-0.075,-12.83843,False,True
+deepweeds,resnet50,faithfulness,faithfulness_correlation,primary,gradcam,Grad-CAM,0.029,1.0,4,1.0,True,False,centred_gaussian@s70,0.0002,0.00975,False,False
+deepweeds,resnet50,faithfulness,faithfulness_correlation,primary,integrated_gradients,IG,-0.03422,4.0,4,0.0,False,False,centred_gaussian@s70,-0.063,-3.02277,False,True
+deepweeds,resnet50,faithfulness,faithfulness_correlation,primary,kernelshap,KernelSHAP,0.02491,2.0,4,0.66667,False,False,centred_gaussian@s70,-0.0052,-0.24529,False,True
+deepweeds,resnet50,faithfulness,faithfulness_correlation,primary,lime,LIME,0.00384,3.0,4,0.33333,False,False,centred_gaussian@s70,-0.0262,-1.12245,False,True
+deepweeds,resnet50,faithfulness,pixel_flipping,primary,gradcam,Grad-CAM,-0.5059,4.0,4,0.0,False,False,random_uniform,-0.2425,-8.66545,False,True
+deepweeds,resnet50,faithfulness,pixel_flipping,primary,integrated_gradients,IG,-0.16201,1.0,4,1.0,True,False,random_uniform,0.1014,6.40077,True,False
+deepweeds,resnet50,faithfulness,pixel_flipping,primary,kernelshap,KernelSHAP,-0.45763,2.0,4,0.66667,False,False,random_uniform,-0.1943,-6.64042,False,True
+deepweeds,resnet50,faithfulness,pixel_flipping,primary,lime,LIME,-0.47247,3.0,4,0.33333,False,False,random_uniform,-0.2091,-7.14,False,True
+deepweeds,resnet50,faithfulness,monotonicity,primary,gradcam,Grad-CAM,0.59001,1.0,4,1.0,True,False,centred_gaussian@s40,0.0853,2.92287,True,False
+deepweeds,resnet50,faithfulness,monotonicity,primary,integrated_gradients,IG,0.51051,2.0,4,0.66667,False,False,centred_gaussian@s40,0.0058,0.12904,False,False
+deepweeds,resnet50,faithfulness,monotonicity,primary,kernelshap,KernelSHAP,0.0383,4.0,4,0.0,False,False,centred_gaussian@s40,-0.4657,-10.56449,False,True
+deepweeds,resnet50,faithfulness,monotonicity,primary,lime,LIME,0.05227,3.0,4,0.33333,False,False,centred_gaussian@s40,-0.4518,-10.30283,False,True
+deepweeds,resnet50,robustness,max_sensitivity,primary,gradcam,Grad-CAM,-0.43707,1.0,4,1.0,True,False,centred_gaussian@s100,-0.4371,-19.76277,False,True
+deepweeds,resnet50,robustness,max_sensitivity,primary,integrated_gradients,IG,-1.34932,3.0,4,0.33333,False,False,centred_gaussian@s100,-1.3493,-49.75782,False,True
+deepweeds,resnet50,robustness,max_sensitivity,primary,kernelshap,KernelSHAP,-1.44814,4.0,4,0.0,False,False,centred_gaussian@s100,-1.4481,-14.89518,False,True
+deepweeds,resnet50,robustness,max_sensitivity,primary,lime,LIME,-1.33776,2.0,4,0.66667,False,False,centred_gaussian@s100,-1.3378,-14.31271,False,True
+deepweeds,resnet50,complexity,sparseness,primary,gradcam,Grad-CAM,0.56169,2.0,4,0.66667,False,False,centred_gaussian@s20,-0.3381,-41.67774,False,True
+deepweeds,resnet50,complexity,sparseness,primary,integrated_gradients,IG,0.57645,1.0,4,1.0,True,False,centred_gaussian@s20,-0.3234,-136.31484,False,True
+deepweeds,resnet50,complexity,sparseness,primary,kernelshap,KernelSHAP,0.4056,4.0,4,0.0,False,False,centred_gaussian@s20,-0.4942,-49.67344,False,True
+deepweeds,resnet50,complexity,sparseness,primary,lime,LIME,0.40954,3.0,4,0.33333,False,False,centred_gaussian@s20,-0.4903,-46.76341,False,True
+deepweeds,resnet50,complexity,complexity,primary,gradcam,Grad-CAM,-10.25563,2.0,4,0.66667,False,False,centred_gaussian@s20,-1.4263,-84.07663,False,True
+deepweeds,resnet50,complexity,complexity,primary,integrated_gradients,IG,-10.22454,1.0,4,1.0,True,False,centred_gaussian@s20,-1.3952,-224.14689,False,True
+deepweeds,resnet50,complexity,complexity,primary,kernelshap,KernelSHAP,-10.49373,4.0,4,0.0,False,False,centred_gaussian@s20,-1.6644,-127.93035,False,True
+deepweeds,resnet50,complexity,complexity,primary,lime,LIME,-10.47968,3.0,4,0.33333,False,False,centred_gaussian@s20,-1.6503,-115.31508,False,True
+deepweeds,resnet50,complexity,effective_complexity,primary,gradcam,Grad-CAM,-50155.86,4.0,4,0.0,False,False,centred_gaussian@s20,-21187.86,-7529.22721,False,True
+deepweeds,resnet50,complexity,effective_complexity,primary,integrated_gradients,IG,-50115.4,3.0,4,0.33333,False,False,centred_gaussian@s20,-21147.4,-5005.72491,False,True
+deepweeds,resnet50,complexity,effective_complexity,primary,kernelshap,KernelSHAP,-50085.03,2.0,4,0.66667,False,False,centred_gaussian@s20,-21117.03,-321.10927,False,True
+deepweeds,resnet50,complexity,effective_complexity,primary,lime,LIME,-49209.12,1.0,4,1.0,True,False,centred_gaussian@s20,-20241.12,-120.63713,False,True
+deepweeds,resnet50,randomisation,mprt,primary,gradcam,Grad-CAM,-0.18915,1.0,3,1.0,True,False,centred_gaussian@s100,0.8108,25.32539,True,False
+deepweeds,resnet50,randomisation,mprt,primary,integrated_gradients,IG,-0.22769,2.0,3,0.5,False,False,centred_gaussian@s100,0.7723,174.99514,True,False
+deepweeds,resnet50,randomisation,mprt,primary,kernelshap,KernelSHAP,-0.64263,3.0,3,0.0,False,False,centred_gaussian@s100,0.3574,8.57935,True,False
+deepweeds,resnet50,randomisation,random_logit,primary,integrated_gradients,IG,-0.34574,3.0,3,0.0,False,False,random_uniform@img,0.6543,44.91867,True,False
+deepweeds,resnet50,randomisation,random_logit,primary,kernelshap,KernelSHAP,-0.16921,1.0,3,1.0,True,False,random_uniform@img,0.8308,19.94327,True,False
+deepweeds,resnet50,randomisation,random_logit,primary,lime,LIME,-0.18706,2.0,3,0.5,False,False,random_uniform@img,0.8129,18.50504,True,False
+deepweeds,resnet50,axiomatic,completeness,primary,gradcam,Grad-CAM,-1653.82664,2.0,4,0.66667,False,False,centred_gaussian@s20,-1147.7905,-3.15024,False,True
+deepweeds,resnet50,axiomatic,completeness,primary,integrated_gradients,IG,-1.13019,1.0,4,1.0,True,False,centred_gaussian@s20,504.906,4.47543,True,False
+deepweeds,resnet50,axiomatic,completeness,primary,kernelshap,KernelSHAP,-56203.3397,3.0,4,0.33333,False,False,centred_gaussian@s20,-55697.3035,-4.2424,False,True
+deepweeds,resnet50,axiomatic,completeness,primary,lime,LIME,-63831.4747,4.0,4,0.0,False,False,centred_gaussian@s20,-63325.4385,-3.73062,False,True
+deepweeds,resnet50,axiomatic,input_invariance,primary,gradcam,Grad-CAM,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+deepweeds,resnet50,axiomatic,input_invariance,primary,integrated_gradients,IG,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+deepweeds,resnet50,axiomatic,input_invariance,primary,kernelshap,KernelSHAP,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+deepweeds,resnet50,axiomatic,input_invariance,primary,lime,LIME,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+deepweeds,vit_b16,faithfulness,faithfulness_correlation,primary,attention_rollout,Attention Rollout,-0.01679,5.0,5,0.0,False,False,dataset_mean,-0.022,-0.96465,False,True
+deepweeds,vit_b16,faithfulness,faithfulness_correlation,primary,integrated_gradients,IG,0.04749,1.0,5,1.0,True,False,dataset_mean,0.0423,1.83628,False,False
+deepweeds,vit_b16,faithfulness,faithfulness_correlation,primary,kernelshap,KernelSHAP,0.01085,2.0,5,0.75,False,False,dataset_mean,0.0065,0.28791,False,False
+deepweeds,vit_b16,faithfulness,faithfulness_correlation,primary,lime,LIME,-0.004,3.0,5,0.5,False,False,dataset_mean,-0.0083,-0.35174,False,True
+deepweeds,vit_b16,faithfulness,faithfulness_correlation,primary,vit_gradcam,Grad-CAM,-0.01235,4.0,5,0.25,False,False,dataset_mean,-0.0166,-0.78875,False,True
+deepweeds,vit_b16,faithfulness,pixel_flipping,primary,attention_rollout,Attention Rollout,-0.29153,2.0,5,0.75,False,False,random_uniform,-0.0458,-1.43399,False,True
+deepweeds,vit_b16,faithfulness,pixel_flipping,primary,integrated_gradients,IG,-0.19626,1.0,5,1.0,True,False,random_uniform,0.0495,3.73873,True,False
+deepweeds,vit_b16,faithfulness,pixel_flipping,primary,kernelshap,KernelSHAP,-0.37303,5.0,5,0.0,False,False,random_uniform,-0.1273,-4.18638,False,True
+deepweeds,vit_b16,faithfulness,pixel_flipping,primary,lime,LIME,-0.35791,4.0,5,0.25,False,False,random_uniform,-0.1122,-3.96595,False,True
+deepweeds,vit_b16,faithfulness,pixel_flipping,primary,vit_gradcam,Grad-CAM,-0.34084,3.0,5,0.5,False,False,random_uniform,-0.0951,-3.55378,False,True
+deepweeds,vit_b16,faithfulness,monotonicity,primary,attention_rollout,Attention Rollout,0.21337,2.0,5,0.75,False,False,centred_gaussian@s56,-0.003,-0.06763,False,True
+deepweeds,vit_b16,faithfulness,monotonicity,primary,integrated_gradients,IG,0.47914,1.0,5,1.0,True,False,centred_gaussian@s56,0.2639,5.86112,True,False
+deepweeds,vit_b16,faithfulness,monotonicity,primary,kernelshap,KernelSHAP,-0.01368,4.0,5,0.25,False,False,centred_gaussian@s56,-0.2346,-6.09836,False,True
+deepweeds,vit_b16,faithfulness,monotonicity,primary,lime,LIME,-0.04404,5.0,5,0.0,False,False,centred_gaussian@s56,-0.265,-6.82972,False,True
+deepweeds,vit_b16,faithfulness,monotonicity,primary,vit_gradcam,Grad-CAM,0.01414,3.0,5,0.5,False,False,centred_gaussian@s56,-0.2,-4.34109,False,True
+deepweeds,vit_b16,robustness,max_sensitivity,primary,attention_rollout,Attention Rollout,-0.05155,1.0,5,1.0,True,False,centred_gaussian@s100,-0.0516,-37.45778,False,True
+deepweeds,vit_b16,robustness,max_sensitivity,primary,integrated_gradients,IG,-0.31781,2.0,5,0.75,False,False,centred_gaussian@s100,-0.3178,-58.76302,False,True
+deepweeds,vit_b16,robustness,max_sensitivity,primary,kernelshap,KernelSHAP,-1.40802,3.0,5,0.5,False,False,centred_gaussian@s100,-1.408,-18.81814,False,True
+deepweeds,vit_b16,robustness,max_sensitivity,primary,lime,LIME,-1.55642,4.0,5,0.25,False,False,centred_gaussian@s100,-1.5564,-12.12699,False,True
+deepweeds,vit_b16,robustness,max_sensitivity,primary,vit_gradcam,Grad-CAM,-inf,5.0,5,0.0,False,False,centred_gaussian@s100,-0.2412,-11.46065,False,True
+deepweeds,vit_b16,complexity,sparseness,primary,attention_rollout,Attention Rollout,0.21818,5.0,5,0.0,False,False,centred_gaussian@s20,-0.6816,-219.0059,False,True
+deepweeds,vit_b16,complexity,sparseness,primary,integrated_gradients,IG,0.63875,1.0,5,1.0,True,False,centred_gaussian@s20,-0.2611,-88.23379,False,True
+deepweeds,vit_b16,complexity,sparseness,primary,kernelshap,KernelSHAP,0.36695,4.0,5,0.25,False,False,centred_gaussian@s20,-0.5329,-49.73733,False,True
+deepweeds,vit_b16,complexity,sparseness,primary,lime,LIME,0.44159,3.0,5,0.5,False,False,centred_gaussian@s20,-0.4582,-35.70863,False,True
+deepweeds,vit_b16,complexity,sparseness,primary,vit_gradcam,Grad-CAM,0.59349,2.0,5,0.75,False,False,centred_gaussian@s20,-0.3063,-12.48125,False,True
+deepweeds,vit_b16,complexity,complexity,primary,attention_rollout,Attention Rollout,-10.73305,5.0,5,0.0,False,False,centred_gaussian@s20,-1.9037,-544.70832,False,True
+deepweeds,vit_b16,complexity,complexity,primary,integrated_gradients,IG,-10.01563,2.0,5,0.75,False,False,centred_gaussian@s20,-1.1863,-104.97282,False,True
+deepweeds,vit_b16,complexity,complexity,primary,kernelshap,KernelSHAP,-10.55013,4.0,5,0.25,False,False,centred_gaussian@s20,-1.7208,-130.98128,False,True
+deepweeds,vit_b16,complexity,complexity,primary,lime,LIME,-10.41969,3.0,5,0.5,False,False,centred_gaussian@s20,-1.5904,-87.6845,False,True
+deepweeds,vit_b16,complexity,complexity,primary,vit_gradcam,Grad-CAM,-9.81588,1.0,5,1.0,True,False,centred_gaussian@s20,-0.9865,-11.27757,False,True
+deepweeds,vit_b16,complexity,effective_complexity,primary,attention_rollout,Attention Rollout,-50176.0,4.5,5,0.125,False,False,centred_gaussian@s20,-21208.0,,False,True
+deepweeds,vit_b16,complexity,effective_complexity,primary,integrated_gradients,IG,-49982.19,3.0,5,0.5,False,False,centred_gaussian@s20,-21014.19,-1716.80265,False,True
+deepweeds,vit_b16,complexity,effective_complexity,primary,kernelshap,KernelSHAP,-50176.0,4.5,5,0.125,False,False,centred_gaussian@s20,-21208.0,,False,True
+deepweeds,vit_b16,complexity,effective_complexity,primary,lime,LIME,-47789.64,2.0,5,0.75,False,False,centred_gaussian@s20,-18821.64,-66.71751,False,True
+deepweeds,vit_b16,complexity,effective_complexity,primary,vit_gradcam,Grad-CAM,-31924.65,1.0,5,1.0,True,False,centred_gaussian@s20,-2956.65,-1.80162,False,True
+deepweeds,vit_b16,randomisation,mprt,primary,attention_rollout,Attention Rollout,-0.00318,2.0,5,0.75,False,False,centred_gaussian@s100,0.9968,43.65873,True,False
+deepweeds,vit_b16,randomisation,mprt,primary,integrated_gradients,IG,-0.2301,3.0,5,0.5,False,False,centred_gaussian@s100,0.7699,110.95618,True,False
+deepweeds,vit_b16,randomisation,mprt,primary,kernelshap,KernelSHAP,-0.34043,4.0,5,0.25,False,False,centred_gaussian@s100,0.6596,10.7466,True,False
+deepweeds,vit_b16,randomisation,mprt,primary,lime,LIME,-0.46816,5.0,5,0.0,False,False,centred_gaussian@s100,0.5318,10.23898,True,False
+deepweeds,vit_b16,randomisation,mprt,primary,vit_gradcam,Grad-CAM,0.02138,1.0,5,1.0,True,False,centred_gaussian@s100,1.0214,25.93192,True,False
+deepweeds,vit_b16,randomisation,random_logit,primary,attention_rollout,Attention Rollout,-0.684,3.0,3,0.0,False,False,random_uniform@img,0.316,13.13595,True,False
+deepweeds,vit_b16,randomisation,random_logit,primary,integrated_gradients,IG,-0.64644,2.0,3,0.5,False,False,random_uniform@img,0.3536,24.62011,True,False
+deepweeds,vit_b16,randomisation,random_logit,primary,vit_gradcam,Grad-CAM,-0.23794,1.0,3,1.0,True,False,random_uniform@img,0.7621,31.0867,True,False
+deepweeds,vit_b16,axiomatic,completeness,primary,attention_rollout,Attention Rollout,-793.75041,3.0,5,0.5,False,False,centred_gaussian@s20,9237.8519,1.44775,True,False
+deepweeds,vit_b16,axiomatic,completeness,primary,integrated_gradients,IG,-0.02021,1.0,5,1.0,True,False,centred_gaussian@s20,10031.5821,1.44763,True,False
+deepweeds,vit_b16,axiomatic,completeness,primary,kernelshap,KernelSHAP,-389123.00909,4.0,5,0.25,False,False,centred_gaussian@s20,-379091.4068,-1.62965,False,True
+deepweeds,vit_b16,axiomatic,completeness,primary,lime,LIME,-412985.50273,5.0,5,0.0,False,False,centred_gaussian@s20,-402953.9004,-1.79339,False,True
+deepweeds,vit_b16,axiomatic,completeness,primary,vit_gradcam,Grad-CAM,-213.17929,2.0,5,0.75,False,False,centred_gaussian@s20,9818.423,1.44703,True,False
+deepweeds,vit_b16,axiomatic,input_invariance,primary,attention_rollout,Attention Rollout,0.0,4.5,5,0.125,False,False,centred_gaussian@s100,-1.0,,False,True
+deepweeds,vit_b16,axiomatic,input_invariance,primary,integrated_gradients,IG,0.0,4.5,5,0.125,False,False,centred_gaussian@s100,-1.0,,False,True
+deepweeds,vit_b16,axiomatic,input_invariance,primary,kernelshap,KernelSHAP,0.01,2.5,5,0.625,False,False,centred_gaussian@s100,-0.99,-129.36,False,True
+deepweeds,vit_b16,axiomatic,input_invariance,primary,lime,LIME,0.01,2.5,5,0.625,False,False,centred_gaussian@s100,-0.99,-129.36,False,True
+deepweeds,vit_b16,axiomatic,input_invariance,primary,vit_gradcam,Grad-CAM,0.13,1.0,5,1.0,True,False,centred_gaussian@s100,-0.87,-26.23385,False,True
+plantseg,resnet50,faithfulness,faithfulness_correlation,primary,gradcam,Grad-CAM,0.0642,1.0,4,1.0,True,False,centred_gaussian@s40,0.0192,0.85918,False,False
+plantseg,resnet50,faithfulness,faithfulness_correlation,primary,integrated_gradients,IG,-0.03865,4.0,4,0.0,False,False,centred_gaussian@s40,-0.0837,-3.39301,False,True
+plantseg,resnet50,faithfulness,faithfulness_correlation,primary,kernelshap,KernelSHAP,0.01755,3.0,4,0.33333,False,False,centred_gaussian@s40,-0.0275,-1.16039,False,True
+plantseg,resnet50,faithfulness,faithfulness_correlation,primary,lime,LIME,0.03408,2.0,4,0.66667,False,False,centred_gaussian@s40,-0.011,-0.5109,False,True
+plantseg,resnet50,faithfulness,pixel_flipping,primary,gradcam,Grad-CAM,-0.25821,4.0,4,0.0,False,False,random_uniform,-0.1147,-5.66991,False,True
+plantseg,resnet50,faithfulness,pixel_flipping,primary,integrated_gradients,IG,-0.15592,1.0,4,1.0,True,False,random_uniform,-0.0124,-1.29277,False,True
+plantseg,resnet50,faithfulness,pixel_flipping,primary,kernelshap,KernelSHAP,-0.20658,3.0,4,0.33333,False,False,random_uniform,-0.0631,-2.16975,False,True
+plantseg,resnet50,faithfulness,pixel_flipping,primary,lime,LIME,-0.17992,2.0,4,0.66667,False,False,random_uniform,-0.0365,-1.25399,False,True
+plantseg,resnet50,faithfulness,monotonicity,primary,gradcam,Grad-CAM,0.54788,1.0,4,1.0,True,False,dataset_mean,-0.0343,-1.16817,False,True
+plantseg,resnet50,faithfulness,monotonicity,primary,integrated_gradients,IG,0.38774,2.0,4,0.66667,False,False,dataset_mean,-0.1944,-4.2525,False,True
+plantseg,resnet50,faithfulness,monotonicity,primary,kernelshap,KernelSHAP,0.16414,4.0,4,0.0,False,False,dataset_mean,-0.418,-12.3015,False,True
+plantseg,resnet50,faithfulness,monotonicity,primary,lime,LIME,0.26731,3.0,4,0.33333,False,False,dataset_mean,-0.3149,-9.19142,False,True
+plantseg,resnet50,robustness,max_sensitivity,primary,gradcam,Grad-CAM,-0.3183,1.0,4,1.0,True,False,centred_gaussian@s100,-0.3183,-13.17567,False,True
+plantseg,resnet50,robustness,max_sensitivity,primary,integrated_gradients,IG,-1.24935,3.0,4,0.33333,False,False,centred_gaussian@s100,-1.2493,-86.06777,False,True
+plantseg,resnet50,robustness,max_sensitivity,primary,kernelshap,KernelSHAP,-1.57321,4.0,4,0.0,False,False,centred_gaussian@s100,-1.5732,-34.43296,False,True
+plantseg,resnet50,robustness,max_sensitivity,primary,lime,LIME,-1.23898,2.0,4,0.66667,False,False,centred_gaussian@s100,-1.239,-20.87185,False,True
+plantseg,resnet50,complexity,sparseness,primary,gradcam,Grad-CAM,0.60821,2.0,4,0.66667,False,False,centred_gaussian@s20,-0.2916,-30.56342,False,True
+plantseg,resnet50,complexity,sparseness,primary,integrated_gradients,IG,0.6114,1.0,4,1.0,True,False,centred_gaussian@s20,-0.2884,-68.93463,False,True
+plantseg,resnet50,complexity,sparseness,primary,kernelshap,KernelSHAP,0.45195,4.0,4,0.0,False,False,centred_gaussian@s20,-0.4479,-52.72577,False,True
+plantseg,resnet50,complexity,sparseness,primary,lime,LIME,0.56187,3.0,4,0.33333,False,False,centred_gaussian@s20,-0.338,-35.33227,False,True
+plantseg,resnet50,complexity,complexity,primary,gradcam,Grad-CAM,-10.13424,2.0,4,0.66667,False,False,centred_gaussian@s20,-1.3049,-55.18024,False,True
+plantseg,resnet50,complexity,complexity,primary,integrated_gradients,IG,-10.12498,1.0,4,1.0,True,False,centred_gaussian@s20,-1.2956,-104.28649,False,True
+plantseg,resnet50,complexity,complexity,primary,kernelshap,KernelSHAP,-10.45021,4.0,4,0.0,False,False,centred_gaussian@s20,-1.6209,-95.98079,False,True
+plantseg,resnet50,complexity,complexity,primary,lime,LIME,-10.21973,3.0,4,0.33333,False,False,centred_gaussian@s20,-1.3904,-60.89797,False,True
+plantseg,resnet50,complexity,effective_complexity,primary,gradcam,Grad-CAM,-50097.91,3.0,4,0.33333,False,False,centred_gaussian@s20,-21129.91,-1563.33808,False,True
+plantseg,resnet50,complexity,effective_complexity,primary,integrated_gradients,IG,-50066.3,2.0,4,0.66667,False,False,centred_gaussian@s20,-21098.3,-3960.94558,False,True
+plantseg,resnet50,complexity,effective_complexity,primary,kernelshap,KernelSHAP,-50145.44,4.0,4,0.0,False,False,centred_gaussian@s20,-21177.44,-999.94658,False,True
+plantseg,resnet50,complexity,effective_complexity,primary,lime,LIME,-43362.85,1.0,4,1.0,True,False,centred_gaussian@s20,-14394.85,-41.8685,False,True
+plantseg,resnet50,randomisation,mprt,primary,gradcam,Grad-CAM,-0.15488,1.0,3,1.0,True,False,centred_gaussian@s100,0.8451,17.34446,True,False
+plantseg,resnet50,randomisation,mprt,primary,integrated_gradients,IG,-0.19531,3.0,3,0.0,False,False,centred_gaussian@s100,0.8047,85.02491,True,False
+plantseg,resnet50,randomisation,mprt,primary,kernelshap,KernelSHAP,-0.15933,2.0,3,0.5,False,False,centred_gaussian@s100,0.8407,22.43393,True,False
+plantseg,resnet50,randomisation,random_logit,primary,integrated_gradients,IG,-0.4951,3.0,3,0.0,False,False,random_uniform@img,0.5049,37.34355,True,False
+plantseg,resnet50,randomisation,random_logit,primary,kernelshap,KernelSHAP,0.03977,1.0,3,1.0,True,False,random_uniform@img,1.0398,54.49219,True,False
+plantseg,resnet50,randomisation,random_logit,primary,lime,LIME,-0.01157,2.0,3,0.5,False,False,random_uniform@img,0.9884,47.0781,True,False
+plantseg,resnet50,axiomatic,completeness,primary,gradcam,Grad-CAM,-972.47064,2.0,4,0.66667,False,False,centred_gaussian@s20,-306.3753,-3.444,False,True
+plantseg,resnet50,axiomatic,completeness,primary,integrated_gradients,IG,-0.23737,1.0,4,1.0,True,False,centred_gaussian@s20,665.858,7.83738,True,False
+plantseg,resnet50,axiomatic,completeness,primary,kernelshap,KernelSHAP,-7961.31104,3.0,4,0.33333,False,False,centred_gaussian@s20,-7295.2157,-5.26171,False,True
+plantseg,resnet50,axiomatic,completeness,primary,lime,LIME,-9055.16298,4.0,4,0.0,False,False,centred_gaussian@s20,-8389.0676,-5.91411,False,True
+plantseg,resnet50,axiomatic,input_invariance,primary,gradcam,Grad-CAM,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+plantseg,resnet50,axiomatic,input_invariance,primary,integrated_gradients,IG,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+plantseg,resnet50,axiomatic,input_invariance,primary,kernelshap,KernelSHAP,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+plantseg,resnet50,axiomatic,input_invariance,primary,lime,LIME,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+plantseg,resnet50,localisation,pointing_game,primary,gradcam,Grad-CAM,0.5202,4.0,4,0.0,False,False,constant,-0.4798,-13.78897,False,True
+plantseg,resnet50,localisation,pointing_game,primary,integrated_gradients,IG,0.56061,3.0,4,0.33333,False,False,constant,-0.4394,-12.62792,False,True
+plantseg,resnet50,localisation,pointing_game,primary,kernelshap,KernelSHAP,0.85859,2.0,4,0.66667,False,False,constant,-0.1414,-5.77985,False,True
+plantseg,resnet50,localisation,pointing_game,primary,lime,LIME,0.88889,1.0,4,1.0,True,False,constant,-0.1111,-5.06999,False,True
+plantseg,resnet50,localisation,pointing_game,corrected,gradcam,Grad-CAM,0.12557,2.0,4,0.66667,False,False,random_uniform,0.1208,3.0531,True,False
+plantseg,resnet50,localisation,pointing_game,corrected,integrated_gradients,IG,0.18118,1.0,4,1.0,True,False,random_uniform,0.1764,4.08681,True,False
+plantseg,resnet50,localisation,pointing_game,corrected,kernelshap,KernelSHAP,0.11334,4.0,4,0.0,False,False,random_uniform,0.1085,2.89137,True,False
+plantseg,resnet50,localisation,pointing_game,corrected,lime,LIME,0.11826,3.0,4,0.33333,False,False,random_uniform,0.1135,3.10698,True,False
+plantseg,resnet50,localisation,attribution_localisation,primary,gradcam,Grad-CAM,0.42295,1.0,4,1.0,True,False,centred_gaussian@s20,-0.0276,-2.1769,False,True
+plantseg,resnet50,localisation,attribution_localisation,primary,integrated_gradients,IG,0.35397,3.0,4,0.33333,False,False,centred_gaussian@s20,-0.0966,-6.56277,False,True
+plantseg,resnet50,localisation,attribution_localisation,primary,kernelshap,KernelSHAP,0.33318,4.0,4,0.0,False,False,centred_gaussian@s20,-0.1174,-7.54439,False,True
+plantseg,resnet50,localisation,attribution_localisation,primary,lime,LIME,0.38633,2.0,4,0.66667,False,False,centred_gaussian@s20,-0.0642,-4.38439,False,True
+plantseg,resnet50,localisation,attribution_localisation,corrected,gradcam,Grad-CAM,0.07075,2.0,4,0.66667,False,False,dataset_mean,0.0708,10.63356,True,False
+plantseg,resnet50,localisation,attribution_localisation,corrected,integrated_gradients,IG,0.03983,4.0,4,0.0,False,False,dataset_mean,0.0398,5.34301,True,False
+plantseg,resnet50,localisation,attribution_localisation,corrected,kernelshap,KernelSHAP,0.0411,3.0,4,0.33333,False,False,dataset_mean,0.0411,5.88,True,False
+plantseg,resnet50,localisation,attribution_localisation,corrected,lime,LIME,0.07637,1.0,4,1.0,True,False,dataset_mean,0.0764,9.98293,True,False
+plantseg,resnet50,localisation,top_k_intersection,primary,gradcam,Grad-CAM,0.54509,1.0,4,1.0,True,False,centred_gaussian@s100,0.0614,2.52824,True,False
+plantseg,resnet50,localisation,top_k_intersection,primary,integrated_gradients,IG,0.43442,4.0,4,0.0,False,False,centred_gaussian@s100,-0.0493,-2.20612,False,True
+plantseg,resnet50,localisation,top_k_intersection,primary,kernelshap,KernelSHAP,0.45166,3.0,4,0.33333,False,False,centred_gaussian@s100,-0.0321,-1.14915,False,True
+plantseg,resnet50,localisation,top_k_intersection,primary,lime,LIME,0.52525,2.0,4,0.66667,False,False,centred_gaussian@s100,0.0415,1.37981,False,False
+plantseg,resnet50,localisation,top_k_intersection,corrected,gradcam,Grad-CAM,0.14571,2.0,4,0.66667,False,False,centred_gaussian@s100,0.1457,5.81613,True,False
+plantseg,resnet50,localisation,top_k_intersection,corrected,integrated_gradients,IG,0.08707,4.0,4,0.0,False,False,centred_gaussian@s100,0.0871,3.79791,True,False
+plantseg,resnet50,localisation,top_k_intersection,corrected,kernelshap,KernelSHAP,0.11946,3.0,4,0.33333,False,False,centred_gaussian@s100,0.1195,4.30948,True,False
+plantseg,resnet50,localisation,top_k_intersection,corrected,lime,LIME,0.17836,1.0,4,1.0,True,False,centred_gaussian@s100,0.1784,5.91648,True,False
+plantseg,resnet50,localisation,relevance_rank_accuracy,primary,gradcam,Grad-CAM,0.45722,1.0,4,1.0,True,False,centred_gaussian@s100,0.0563,4.97063,True,False
+plantseg,resnet50,localisation,relevance_rank_accuracy,primary,integrated_gradients,IG,0.33766,4.0,4,0.0,False,False,centred_gaussian@s100,-0.0632,-6.05731,False,True
+plantseg,resnet50,localisation,relevance_rank_accuracy,primary,kernelshap,KernelSHAP,0.39988,3.0,4,0.33333,False,False,centred_gaussian@s100,-0.001,-0.07153,False,True
+plantseg,resnet50,localisation,relevance_rank_accuracy,primary,lime,LIME,0.44576,2.0,4,0.66667,False,False,centred_gaussian@s100,0.0449,3.25941,True,False
+plantseg,resnet50,localisation,relevance_rank_accuracy,corrected,gradcam,Grad-CAM,0.10181,3.0,4,0.33333,False,False,constant,0.1018,7.10064,True,False
+plantseg,resnet50,localisation,relevance_rank_accuracy,corrected,integrated_gradients,IG,0.04411,4.0,4,0.0,False,False,constant,0.0441,5.55859,True,False
+plantseg,resnet50,localisation,relevance_rank_accuracy,corrected,kernelshap,KernelSHAP,0.10232,2.0,4,0.66667,False,False,constant,0.1023,8.06873,True,False
+plantseg,resnet50,localisation,relevance_rank_accuracy,corrected,lime,LIME,0.13757,1.0,4,1.0,True,False,constant,0.1376,10.47363,True,False
+plantseg,resnet50,localisation,relevance_mass_accuracy,primary,gradcam,Grad-CAM,0.43288,4.0,4,0.0,False,False,centred_gaussian@s20,-0.0177,-1.00266,False,True
+plantseg,resnet50,localisation,relevance_mass_accuracy,primary,integrated_gradients,IG,0.68888,2.0,4,0.66667,False,False,centred_gaussian@s20,0.2383,4.13884,True,False
+plantseg,resnet50,localisation,relevance_mass_accuracy,primary,kernelshap,KernelSHAP,0.46076,3.0,4,0.33333,False,False,centred_gaussian@s20,0.0102,0.34769,False,False
+plantseg,resnet50,localisation,relevance_mass_accuracy,primary,lime,LIME,7.6022,1.0,4,1.0,True,False,centred_gaussian@s20,7.1517,1.2756,False,False
+plantseg,resnet50,localisation,relevance_mass_accuracy,corrected,gradcam,Grad-CAM,0.07348,4.0,4,0.0,False,False,dataset_mean,0.0735,4.18171,True,False
+plantseg,resnet50,localisation,relevance_mass_accuracy,corrected,integrated_gradients,IG,0.34258,2.0,4,0.66667,False,False,dataset_mean,0.3426,5.84164,True,False
+plantseg,resnet50,localisation,relevance_mass_accuracy,corrected,kernelshap,KernelSHAP,0.14194,3.0,4,0.33333,False,False,dataset_mean,0.1419,5.10788,True,False
+plantseg,resnet50,localisation,relevance_mass_accuracy,corrected,lime,LIME,7.09001,1.0,4,1.0,True,False,dataset_mean,7.09,1.30376,False,False
+plantseg,resnet50,localisation,auc,primary,gradcam,Grad-CAM,0.75414,1.0,4,1.0,True,False,centred_gaussian@s100,0.0629,5.10493,True,False
+plantseg,resnet50,localisation,auc,primary,integrated_gradients,IG,0.50384,4.0,4,0.0,False,False,centred_gaussian@s100,-0.1874,-15.90061,False,True
+plantseg,resnet50,localisation,auc,primary,kernelshap,KernelSHAP,0.6424,3.0,4,0.33333,False,False,centred_gaussian@s100,-0.0488,-3.32111,False,True
+plantseg,resnet50,localisation,auc,primary,lime,LIME,0.69825,2.0,4,0.66667,False,False,centred_gaussian@s100,0.007,0.46273,False,False
+plantseg,resnet50,localisation,auc,corrected,gradcam,Grad-CAM,0.12511,2.0,4,0.66667,False,False,random_uniform,0.1249,11.02721,True,False
+plantseg,resnet50,localisation,auc,corrected,integrated_gradients,IG,0.00331,4.0,4,0.0,False,False,random_uniform,0.0031,3.57412,True,False
+plantseg,resnet50,localisation,auc,corrected,kernelshap,KernelSHAP,0.10992,3.0,4,0.33333,False,False,random_uniform,0.1098,11.03631,True,False
+plantseg,resnet50,localisation,auc,corrected,lime,LIME,0.14969,1.0,4,1.0,True,False,random_uniform,0.1495,13.62884,True,False
+plantseg,resnet50,localisation,pointing_game,corrected_content,gradcam,Grad-CAM,0.12557,2.0,4,0.66667,False,False,sobel@bl7,0.0039,0.09138,False,False
+plantseg,resnet50,localisation,pointing_game,corrected_content,integrated_gradients,IG,0.18118,1.0,4,1.0,True,False,sobel@bl7,0.0595,1.23538,False,False
+plantseg,resnet50,localisation,pointing_game,corrected_content,kernelshap,KernelSHAP,0.11334,4.0,4,0.0,False,False,sobel@bl7,-0.0083,-0.21519,False,True
+plantseg,resnet50,localisation,pointing_game,corrected_content,lime,LIME,0.11826,3.0,4,0.33333,False,False,sobel@bl7,-0.0034,-0.09224,False,True
+plantseg,resnet50,localisation,attribution_localisation,corrected_content,gradcam,Grad-CAM,0.07075,2.0,4,0.66667,False,False,sobel,0.0261,2.71385,True,False
+plantseg,resnet50,localisation,attribution_localisation,corrected_content,integrated_gradients,IG,0.03983,4.0,4,0.0,False,False,sobel,-0.0048,-0.65561,False,True
+plantseg,resnet50,localisation,attribution_localisation,corrected_content,kernelshap,KernelSHAP,0.0411,3.0,4,0.33333,False,False,sobel,-0.0036,-0.58556,False,True
+plantseg,resnet50,localisation,attribution_localisation,corrected_content,lime,LIME,0.07637,1.0,4,1.0,True,False,sobel,0.0317,4.50232,True,False
+plantseg,resnet50,localisation,top_k_intersection,corrected_content,gradcam,Grad-CAM,0.14571,2.0,4,0.66667,False,False,sobel@bl7,0.0605,2.15404,True,False
+plantseg,resnet50,localisation,top_k_intersection,corrected_content,integrated_gradients,IG,0.08707,4.0,4,0.0,False,False,sobel@bl7,0.0019,0.076,False,False
+plantseg,resnet50,localisation,top_k_intersection,corrected_content,kernelshap,KernelSHAP,0.11946,3.0,4,0.33333,False,False,sobel@bl7,0.0343,1.26726,False,False
+plantseg,resnet50,localisation,top_k_intersection,corrected_content,lime,LIME,0.17836,1.0,4,1.0,True,False,sobel@bl7,0.0932,3.31829,True,False
+plantseg,resnet50,localisation,relevance_rank_accuracy,corrected_content,gradcam,Grad-CAM,0.10181,3.0,4,0.33333,False,False,sobel@bl7,0.0051,0.33376,False,False
+plantseg,resnet50,localisation,relevance_rank_accuracy,corrected_content,integrated_gradients,IG,0.04411,4.0,4,0.0,False,False,sobel@bl7,-0.0526,-3.89777,False,True
+plantseg,resnet50,localisation,relevance_rank_accuracy,corrected_content,kernelshap,KernelSHAP,0.10232,2.0,4,0.66667,False,False,sobel@bl7,0.0056,0.37207,False,False
+plantseg,resnet50,localisation,relevance_rank_accuracy,corrected_content,lime,LIME,0.13757,1.0,4,1.0,True,False,sobel@bl7,0.0409,2.70368,True,False
+plantseg,resnet50,localisation,relevance_mass_accuracy,corrected_content,gradcam,Grad-CAM,0.07348,4.0,4,0.0,False,False,sobel,0.0288,1.50528,False,False
+plantseg,resnet50,localisation,relevance_mass_accuracy,corrected_content,integrated_gradients,IG,0.34258,2.0,4,0.66667,False,False,sobel,0.2979,5.04872,True,False
+plantseg,resnet50,localisation,relevance_mass_accuracy,corrected_content,kernelshap,KernelSHAP,0.14194,3.0,4,0.33333,False,False,sobel,0.0973,3.45799,True,False
+plantseg,resnet50,localisation,relevance_mass_accuracy,corrected_content,lime,LIME,7.09001,1.0,4,1.0,True,False,sobel,7.0454,1.29606,False,False
+plantseg,resnet50,localisation,auc,corrected_content,gradcam,Grad-CAM,0.12511,2.0,4,0.66667,False,False,sobel,-0.0119,-0.95006,False,True
+plantseg,resnet50,localisation,auc,corrected_content,integrated_gradients,IG,0.00331,4.0,4,0.0,False,False,sobel,-0.1337,-15.88194,False,True
+plantseg,resnet50,localisation,auc,corrected_content,kernelshap,KernelSHAP,0.10992,3.0,4,0.33333,False,False,sobel,-0.0271,-2.55981,False,True
+plantseg,resnet50,localisation,auc,corrected_content,lime,LIME,0.14969,1.0,4,1.0,True,False,sobel,0.0127,1.17972,False,False
+plantseg,vit_b16,faithfulness,faithfulness_correlation,primary,attention_rollout,Attention Rollout,0.06762,2.0,5,0.75,False,False,centred_gaussian@s56,0.0124,0.47702,False,False
+plantseg,vit_b16,faithfulness,faithfulness_correlation,primary,integrated_gradients,IG,0.13102,1.0,5,1.0,True,False,centred_gaussian@s56,0.0758,2.74871,True,False
+plantseg,vit_b16,faithfulness,faithfulness_correlation,primary,kernelshap,KernelSHAP,-3e-05,5.0,5,0.0,False,False,centred_gaussian@s56,-0.0553,-2.54134,False,True
+plantseg,vit_b16,faithfulness,faithfulness_correlation,primary,lime,LIME,0.00055,4.0,5,0.25,False,False,centred_gaussian@s56,-0.0547,-2.49911,False,True
+plantseg,vit_b16,faithfulness,faithfulness_correlation,primary,vit_gradcam,Grad-CAM,0.06188,3.0,5,0.5,False,False,centred_gaussian@s56,0.0064,0.29274,False,False
+plantseg,vit_b16,faithfulness,pixel_flipping,primary,attention_rollout,Attention Rollout,-0.40474,5.0,5,0.0,False,False,random_uniform,-0.2886,-11.52049,False,True
+plantseg,vit_b16,faithfulness,pixel_flipping,primary,integrated_gradients,IG,-0.0918,1.0,5,1.0,True,False,random_uniform,0.0243,4.1963,True,False
+plantseg,vit_b16,faithfulness,pixel_flipping,primary,kernelshap,KernelSHAP,-0.35868,3.0,5,0.5,False,False,random_uniform,-0.2425,-7.39191,False,True
+plantseg,vit_b16,faithfulness,pixel_flipping,primary,lime,LIME,-0.28199,2.0,5,0.75,False,False,random_uniform,-0.1659,-6.08921,False,True
+plantseg,vit_b16,faithfulness,pixel_flipping,primary,vit_gradcam,Grad-CAM,-0.36677,4.0,5,0.25,False,False,random_uniform,-0.2506,-9.02068,False,True
+plantseg,vit_b16,faithfulness,monotonicity,primary,attention_rollout,Attention Rollout,0.14048,5.0,5,0.0,False,False,dataset_mean,-0.2491,-4.92422,False,True
+plantseg,vit_b16,faithfulness,monotonicity,primary,integrated_gradients,IG,0.5789,1.0,5,1.0,True,False,dataset_mean,0.1894,5.00977,True,False
+plantseg,vit_b16,faithfulness,monotonicity,primary,kernelshap,KernelSHAP,0.15077,4.0,5,0.25,False,False,dataset_mean,-0.2388,-6.90846,False,True
+plantseg,vit_b16,faithfulness,monotonicity,primary,lime,LIME,0.16584,3.0,5,0.5,False,False,dataset_mean,-0.2238,-6.38963,False,True
+plantseg,vit_b16,faithfulness,monotonicity,primary,vit_gradcam,Grad-CAM,0.28395,2.0,5,0.75,False,False,dataset_mean,-0.1036,-2.29572,False,True
+plantseg,vit_b16,robustness,max_sensitivity,primary,attention_rollout,Attention Rollout,-0.0655,1.0,5,1.0,True,False,centred_gaussian@s100,-0.0655,-29.17727,False,True
+plantseg,vit_b16,robustness,max_sensitivity,primary,integrated_gradients,IG,-0.34228,3.0,5,0.5,False,False,centred_gaussian@s100,-0.3423,-59.9025,False,True
+plantseg,vit_b16,robustness,max_sensitivity,primary,kernelshap,KernelSHAP,-1.29406,5.0,5,0.0,False,False,centred_gaussian@s100,-1.2941,-32.27018,False,True
+plantseg,vit_b16,robustness,max_sensitivity,primary,lime,LIME,-1.23387,4.0,5,0.25,False,False,centred_gaussian@s100,-1.2339,-20.06175,False,True
+plantseg,vit_b16,robustness,max_sensitivity,primary,vit_gradcam,Grad-CAM,-0.18477,2.0,5,0.75,False,False,centred_gaussian@s100,-0.1848,-7.52249,False,True
+plantseg,vit_b16,complexity,sparseness,primary,attention_rollout,Attention Rollout,0.25699,5.0,5,0.0,False,False,centred_gaussian@s20,-0.6428,-120.56344,False,True
+plantseg,vit_b16,complexity,sparseness,primary,integrated_gradients,IG,0.64095,1.0,5,1.0,True,False,centred_gaussian@s20,-0.2589,-106.83032,False,True
+plantseg,vit_b16,complexity,sparseness,primary,kernelshap,KernelSHAP,0.43407,4.0,5,0.25,False,False,centred_gaussian@s20,-0.4657,-63.16761,False,True
+plantseg,vit_b16,complexity,sparseness,primary,lime,LIME,0.52516,2.0,5,0.75,False,False,centred_gaussian@s20,-0.3747,-40.91432,False,True
+plantseg,vit_b16,complexity,sparseness,primary,vit_gradcam,Grad-CAM,0.50364,3.0,5,0.5,False,False,centred_gaussian@s20,-0.3962,-16.71802,False,True
+plantseg,vit_b16,complexity,complexity,primary,attention_rollout,Attention Rollout,-10.702,5.0,5,0.0,False,False,centred_gaussian@s20,-1.8727,-376.46072,False,True
+plantseg,vit_b16,complexity,complexity,primary,integrated_gradients,IG,-10.00163,1.0,5,1.0,True,False,centred_gaussian@s20,-1.1723,-133.97714,False,True
+plantseg,vit_b16,complexity,complexity,primary,kernelshap,KernelSHAP,-10.48568,4.0,5,0.25,False,False,centred_gaussian@s20,-1.6563,-132.504,False,True
+plantseg,vit_b16,complexity,complexity,primary,lime,LIME,-10.30673,3.0,5,0.5,False,False,centred_gaussian@s20,-1.4774,-77.21877,False,True
+plantseg,vit_b16,complexity,complexity,primary,vit_gradcam,Grad-CAM,-10.10302,2.0,5,0.75,False,False,centred_gaussian@s20,-1.2737,-14.87311,False,True
+plantseg,vit_b16,complexity,effective_complexity,primary,attention_rollout,Attention Rollout,-50176.0,4.5,5,0.125,False,False,centred_gaussian@s20,-21208.0,,False,True
+plantseg,vit_b16,complexity,effective_complexity,primary,integrated_gradients,IG,-49976.88,3.0,5,0.5,False,False,centred_gaussian@s20,-21008.88,-3022.05068,False,True
+plantseg,vit_b16,complexity,effective_complexity,primary,kernelshap,KernelSHAP,-50176.0,4.5,5,0.125,False,False,centred_gaussian@s20,-21208.0,,False,True
+plantseg,vit_b16,complexity,effective_complexity,primary,lime,LIME,-46618.91,2.0,5,0.75,False,False,centred_gaussian@s20,-17650.91,-69.63372,False,True
+plantseg,vit_b16,complexity,effective_complexity,primary,vit_gradcam,Grad-CAM,-38326.16,1.0,5,1.0,True,False,centred_gaussian@s20,-9358.16,-6.64966,False,True
+plantseg,vit_b16,randomisation,mprt,primary,attention_rollout,Attention Rollout,0.18504,1.0,5,1.0,True,False,centred_gaussian@s100,1.185,44.70837,True,False
+plantseg,vit_b16,randomisation,mprt,primary,integrated_gradients,IG,-0.09897,3.0,5,0.5,False,False,centred_gaussian@s100,0.901,79.19103,True,False
+plantseg,vit_b16,randomisation,mprt,primary,kernelshap,KernelSHAP,-0.12881,5.0,5,0.0,False,False,centred_gaussian@s100,0.8712,23.18468,True,False
+plantseg,vit_b16,randomisation,mprt,primary,lime,LIME,-0.12563,4.0,5,0.25,False,False,centred_gaussian@s100,0.8744,20.66093,True,False
+plantseg,vit_b16,randomisation,mprt,primary,vit_gradcam,Grad-CAM,0.05581,2.0,5,0.75,False,False,centred_gaussian@s100,1.0558,27.48165,True,False
+plantseg,vit_b16,randomisation,random_logit,primary,attention_rollout,Attention Rollout,-0.73287,4.0,4,0.0,False,False,random_uniform@img,0.2671,11.53119,True,False
+plantseg,vit_b16,randomisation,random_logit,primary,integrated_gradients,IG,-0.67238,3.0,4,0.33333,False,False,random_uniform@img,0.3276,25.22971,True,False
+plantseg,vit_b16,randomisation,random_logit,primary,kernelshap,KernelSHAP,0.03198,1.0,4,1.0,True,False,random_uniform@img,1.032,52.13196,True,False
+plantseg,vit_b16,randomisation,random_logit,primary,lime,LIME,0.00712,2.0,4,0.66667,False,False,random_uniform@img,1.0071,59.01094,True,False
+plantseg,vit_b16,axiomatic,completeness,primary,attention_rollout,Attention Rollout,-16.56998,3.0,5,0.5,False,False,centred_gaussian@s20,217.6604,8.34253,True,False
+plantseg,vit_b16,axiomatic,completeness,primary,integrated_gradients,IG,-0.00393,1.0,5,1.0,True,False,centred_gaussian@s20,234.2265,8.30878,True,False
+plantseg,vit_b16,axiomatic,completeness,primary,kernelshap,KernelSHAP,-7495.2914,5.0,5,0.0,False,False,centred_gaussian@s20,-7261.061,-8.14143,False,True
+plantseg,vit_b16,axiomatic,completeness,primary,lime,LIME,-6044.9079,4.0,5,0.25,False,False,centred_gaussian@s20,-5810.6775,-6.36124,False,True
+plantseg,vit_b16,axiomatic,completeness,primary,vit_gradcam,Grad-CAM,-16.43686,2.0,5,0.75,False,False,centred_gaussian@s20,217.7936,7.71696,True,False
+plantseg,vit_b16,axiomatic,input_invariance,primary,attention_rollout,Attention Rollout,0.14,2.0,5,0.75,False,False,centred_gaussian@s100,-0.86,-25.93231,False,True
+plantseg,vit_b16,axiomatic,input_invariance,primary,integrated_gradients,IG,0.0,4.0,5,0.25,False,False,centred_gaussian@s100,-1.0,,False,True
+plantseg,vit_b16,axiomatic,input_invariance,primary,kernelshap,KernelSHAP,0.0,4.0,5,0.25,False,False,centred_gaussian@s100,-1.0,,False,True
+plantseg,vit_b16,axiomatic,input_invariance,primary,lime,LIME,0.0,4.0,5,0.25,False,False,centred_gaussian@s100,-1.0,,False,True
+plantseg,vit_b16,axiomatic,input_invariance,primary,vit_gradcam,Grad-CAM,0.51,1.0,5,1.0,True,False,centred_gaussian@s100,-0.49,-9.604,False,True
+plantseg,vit_b16,localisation,pointing_game,primary,attention_rollout,Attention Rollout,0.29293,5.0,5,0.0,False,False,constant,-0.7071,-21.94641,False,True
+plantseg,vit_b16,localisation,pointing_game,primary,integrated_gradients,IG,0.62626,3.0,5,0.5,False,False,constant,-0.3737,-11.15692,False,True
+plantseg,vit_b16,localisation,pointing_game,primary,kernelshap,KernelSHAP,0.85354,2.0,5,0.75,False,False,constant,-0.1465,-5.68594,False,True
+plantseg,vit_b16,localisation,pointing_game,primary,lime,LIME,0.87374,1.0,5,1.0,True,False,constant,-0.1263,-5.4466,False,True
+plantseg,vit_b16,localisation,pointing_game,primary,vit_gradcam,Grad-CAM,0.38384,4.0,5,0.25,False,False,constant,-0.6162,-18.39683,False,True
+plantseg,vit_b16,localisation,pointing_game,corrected,attention_rollout,Attention Rollout,0.05284,5.0,5,0.0,False,False,random_uniform,0.048,1.36844,False,False
+plantseg,vit_b16,localisation,pointing_game,corrected,integrated_gradients,IG,0.29508,1.0,5,1.0,True,False,random_uniform,0.2903,6.38953,True,False
+plantseg,vit_b16,localisation,pointing_game,corrected,kernelshap,KernelSHAP,0.10898,3.0,5,0.5,False,False,random_uniform,0.1042,2.82674,True,False
+plantseg,vit_b16,localisation,pointing_game,corrected,lime,LIME,0.11093,2.0,5,0.75,False,False,random_uniform,0.1061,2.8585,True,False
+plantseg,vit_b16,localisation,pointing_game,corrected,vit_gradcam,Grad-CAM,0.10337,4.0,5,0.25,False,False,random_uniform,0.0986,2.64372,True,False
+plantseg,vit_b16,localisation,attribution_localisation,primary,attention_rollout,Attention Rollout,0.2625,5.0,5,0.0,False,False,centred_gaussian@s20,-0.1626,-9.09261,False,True
+plantseg,vit_b16,localisation,attribution_localisation,primary,integrated_gradients,IG,0.33927,1.0,5,1.0,True,False,centred_gaussian@s20,-0.0858,-4.99756,False,True
+plantseg,vit_b16,localisation,attribution_localisation,primary,kernelshap,KernelSHAP,0.30172,4.0,5,0.25,False,False,centred_gaussian@s20,-0.1234,-7.64183,False,True
+plantseg,vit_b16,localisation,attribution_localisation,primary,lime,LIME,0.33512,2.0,5,0.75,False,False,centred_gaussian@s20,-0.09,-5.72727,False,True
+plantseg,vit_b16,localisation,attribution_localisation,primary,vit_gradcam,Grad-CAM,0.31918,3.0,5,0.5,False,False,centred_gaussian@s20,-0.1059,-5.58719,False,True
+plantseg,vit_b16,localisation,attribution_localisation,corrected,attention_rollout,Attention Rollout,0.01604,5.0,5,0.0,False,False,centred_gaussian@s20,0.016,0.88965,False,False
+plantseg,vit_b16,localisation,attribution_localisation,corrected,integrated_gradients,IG,0.06847,1.0,5,1.0,True,False,centred_gaussian@s20,0.0685,3.95464,True,False
+plantseg,vit_b16,localisation,attribution_localisation,corrected,kernelshap,KernelSHAP,0.03528,4.0,5,0.25,False,False,centred_gaussian@s20,0.0353,2.15539,True,False
+plantseg,vit_b16,localisation,attribution_localisation,corrected,lime,LIME,0.05672,3.0,5,0.5,False,False,centred_gaussian@s20,0.0567,3.53361,True,False
+plantseg,vit_b16,localisation,attribution_localisation,corrected,vit_gradcam,Grad-CAM,0.0585,2.0,5,0.75,False,False,centred_gaussian@s20,0.0585,3.07399,True,False
+plantseg,vit_b16,localisation,top_k_intersection,primary,attention_rollout,Attention Rollout,0.24827,5.0,5,0.0,False,False,centred_gaussian@s100,-0.2354,-7.88691,False,True
+plantseg,vit_b16,localisation,top_k_intersection,primary,integrated_gradients,IG,0.4481,3.0,5,0.5,False,False,centred_gaussian@s100,-0.0356,-1.46588,False,True
+plantseg,vit_b16,localisation,top_k_intersection,primary,kernelshap,KernelSHAP,0.46168,1.0,5,1.0,True,False,centred_gaussian@s100,-0.022,-0.8818,False,True
+plantseg,vit_b16,localisation,top_k_intersection,primary,lime,LIME,0.4588,2.0,5,0.75,False,False,centred_gaussian@s100,-0.0249,-0.82509,False,True
+plantseg,vit_b16,localisation,top_k_intersection,primary,vit_gradcam,Grad-CAM,0.39247,4.0,5,0.25,False,False,centred_gaussian@s100,-0.0912,-2.99668,False,True
+plantseg,vit_b16,localisation,top_k_intersection,corrected,attention_rollout,Attention Rollout,0.01901,5.0,5,0.0,False,False,centred_gaussian@s100,0.019,0.64207,False,False
+plantseg,vit_b16,localisation,top_k_intersection,corrected,integrated_gradients,IG,0.13456,1.0,5,1.0,True,False,centred_gaussian@s100,0.1346,5.51916,True,False
+plantseg,vit_b16,localisation,top_k_intersection,corrected,kernelshap,KernelSHAP,0.12671,2.0,5,0.75,False,False,centred_gaussian@s100,0.1267,4.95673,True,False
+plantseg,vit_b16,localisation,top_k_intersection,corrected,lime,LIME,0.11645,3.0,5,0.5,False,False,centred_gaussian@s100,0.1164,3.88992,True,False
+plantseg,vit_b16,localisation,top_k_intersection,corrected,vit_gradcam,Grad-CAM,0.1144,4.0,5,0.25,False,False,centred_gaussian@s100,0.1144,3.77164,True,False
+plantseg,vit_b16,localisation,relevance_rank_accuracy,primary,attention_rollout,Attention Rollout,0.30374,5.0,5,0.0,False,False,centred_gaussian@s100,-0.0971,-6.30185,False,True
+plantseg,vit_b16,localisation,relevance_rank_accuracy,primary,integrated_gradients,IG,0.35287,4.0,5,0.25,False,False,centred_gaussian@s100,-0.048,-4.09043,False,True
+plantseg,vit_b16,localisation,relevance_rank_accuracy,primary,kernelshap,KernelSHAP,0.37942,3.0,5,0.5,False,False,centred_gaussian@s100,-0.0215,-1.62389,False,True
+plantseg,vit_b16,localisation,relevance_rank_accuracy,primary,lime,LIME,0.4087,1.0,5,1.0,True,False,centred_gaussian@s100,0.0078,0.54993,False,False
+plantseg,vit_b16,localisation,relevance_rank_accuracy,primary,vit_gradcam,Grad-CAM,0.38607,2.0,5,0.75,False,False,centred_gaussian@s100,-0.0148,-0.96693,False,True
+plantseg,vit_b16,localisation,relevance_rank_accuracy,corrected,attention_rollout,Attention Rollout,0.03957,5.0,5,0.0,False,False,constant,0.0396,3.36729,True,False
+plantseg,vit_b16,localisation,relevance_rank_accuracy,corrected,integrated_gradients,IG,0.06801,4.0,5,0.25,False,False,constant,0.068,7.55127,True,False
+plantseg,vit_b16,localisation,relevance_rank_accuracy,corrected,kernelshap,KernelSHAP,0.08061,3.0,5,0.5,False,False,constant,0.0806,6.85362,True,False
+plantseg,vit_b16,localisation,relevance_rank_accuracy,corrected,lime,LIME,0.10563,1.0,5,1.0,True,False,constant,0.1056,7.8848,True,False
+plantseg,vit_b16,localisation,relevance_rank_accuracy,corrected,vit_gradcam,Grad-CAM,0.09654,2.0,5,0.75,False,False,constant,0.0965,6.54464,True,False
+plantseg,vit_b16,localisation,relevance_mass_accuracy,primary,attention_rollout,Attention Rollout,0.28669,4.0,5,0.25,False,False,centred_gaussian@s20,-0.1631,-9.77602,False,True
+plantseg,vit_b16,localisation,relevance_mass_accuracy,primary,integrated_gradients,IG,0.72968,1.0,5,1.0,True,False,centred_gaussian@s20,0.2799,5.2248,True,False
+plantseg,vit_b16,localisation,relevance_mass_accuracy,primary,kernelshap,KernelSHAP,0.37231,2.0,5,0.75,False,False,centred_gaussian@s20,-0.0775,-1.8893,False,True
+plantseg,vit_b16,localisation,relevance_mass_accuracy,primary,lime,LIME,-1.06417,5.0,5,0.0,False,False,centred_gaussian@s20,-1.514,-1.25838,False,True
+plantseg,vit_b16,localisation,relevance_mass_accuracy,primary,vit_gradcam,Grad-CAM,0.34754,3.0,5,0.5,False,False,centred_gaussian@s20,-0.1023,-5.84571,False,True
+plantseg,vit_b16,localisation,relevance_mass_accuracy,corrected,attention_rollout,Attention Rollout,0.0167,4.0,5,0.25,False,False,centred_gaussian@s56,0.0167,2.76219,True,False
+plantseg,vit_b16,localisation,relevance_mass_accuracy,corrected,integrated_gradients,IG,0.38937,1.0,5,1.0,True,False,centred_gaussian@s56,0.3894,7.80393,True,False
+plantseg,vit_b16,localisation,relevance_mass_accuracy,corrected,kernelshap,KernelSHAP,0.06201,2.0,5,0.75,False,False,centred_gaussian@s56,0.062,1.74347,False,False
+plantseg,vit_b16,localisation,relevance_mass_accuracy,corrected,lime,LIME,-1.59796,5.0,5,0.0,False,False,centred_gaussian@s56,-1.598,-1.17085,False,True
+plantseg,vit_b16,localisation,relevance_mass_accuracy,corrected,vit_gradcam,Grad-CAM,0.06143,3.0,5,0.5,False,False,centred_gaussian@s56,0.0614,6.14,True,False
+plantseg,vit_b16,localisation,auc,primary,attention_rollout,Attention Rollout,0.58614,4.0,5,0.25,False,False,centred_gaussian@s100,-0.1051,-5.8772,False,True
+plantseg,vit_b16,localisation,auc,primary,integrated_gradients,IG,0.51753,5.0,5,0.0,False,False,centred_gaussian@s100,-0.1737,-14.67466,False,True
+plantseg,vit_b16,localisation,auc,primary,kernelshap,KernelSHAP,0.62778,3.0,5,0.5,False,False,centred_gaussian@s100,-0.0635,-4.21898,False,True
+plantseg,vit_b16,localisation,auc,primary,lime,LIME,0.63822,2.0,5,0.75,False,False,centred_gaussian@s100,-0.053,-3.75018,False,True
+plantseg,vit_b16,localisation,auc,primary,vit_gradcam,Grad-CAM,0.65303,1.0,5,1.0,True,False,centred_gaussian@s100,-0.0382,-2.09432,False,True
+plantseg,vit_b16,localisation,auc,corrected,attention_rollout,Attention Rollout,0.09984,3.0,5,0.5,False,False,random_uniform,0.0997,7.87952,True,False
+plantseg,vit_b16,localisation,auc,corrected,integrated_gradients,IG,0.01532,5.0,5,0.0,False,False,random_uniform,0.0152,6.54769,True,False
+plantseg,vit_b16,localisation,auc,corrected,kernelshap,KernelSHAP,0.09511,4.0,5,0.25,False,False,random_uniform,0.0949,8.77377,True,False
+plantseg,vit_b16,localisation,auc,corrected,lime,LIME,0.10433,2.0,5,0.75,False,False,random_uniform,0.1042,8.95754,True,False
+plantseg,vit_b16,localisation,auc,corrected,vit_gradcam,Grad-CAM,0.11765,1.0,5,1.0,True,False,random_uniform,0.1175,8.12346,True,False
+plantseg,vit_b16,localisation,pointing_game,corrected_content,attention_rollout,Attention Rollout,0.05284,5.0,5,0.0,False,False,sobel@bl7,-0.0688,-1.88599,False,True
+plantseg,vit_b16,localisation,pointing_game,corrected_content,integrated_gradients,IG,0.29508,1.0,5,1.0,True,False,sobel@bl7,0.1734,3.77627,True,False
+plantseg,vit_b16,localisation,pointing_game,corrected_content,kernelshap,KernelSHAP,0.10898,3.0,5,0.5,False,False,sobel@bl7,-0.0127,-0.33775,False,True
+plantseg,vit_b16,localisation,pointing_game,corrected_content,lime,LIME,0.11093,2.0,5,0.75,False,False,sobel@bl7,-0.0107,-0.28056,False,True
+plantseg,vit_b16,localisation,pointing_game,corrected_content,vit_gradcam,Grad-CAM,0.10337,4.0,5,0.25,False,False,sobel@bl7,-0.0183,-0.46132,False,True
+plantseg,vit_b16,localisation,attribution_localisation,corrected_content,attention_rollout,Attention Rollout,0.01604,5.0,5,0.0,False,False,sobel,-0.0304,-4.78586,False,True
+plantseg,vit_b16,localisation,attribution_localisation,corrected_content,integrated_gradients,IG,0.06847,1.0,5,1.0,True,False,sobel,0.022,3.76594,True,False
+plantseg,vit_b16,localisation,attribution_localisation,corrected_content,kernelshap,KernelSHAP,0.03528,4.0,5,0.25,False,False,sobel,-0.0112,-1.792,False,True
+plantseg,vit_b16,localisation,attribution_localisation,corrected_content,lime,LIME,0.05672,3.0,5,0.5,False,False,sobel,0.0102,1.48089,False,False
+plantseg,vit_b16,localisation,attribution_localisation,corrected_content,vit_gradcam,Grad-CAM,0.0585,2.0,5,0.75,False,False,sobel,0.012,1.10423,False,False
+plantseg,vit_b16,localisation,top_k_intersection,corrected_content,attention_rollout,Attention Rollout,0.01901,5.0,5,0.0,False,False,sobel@bl7,-0.0662,-2.5219,False,True
+plantseg,vit_b16,localisation,top_k_intersection,corrected_content,integrated_gradients,IG,0.13456,1.0,5,1.0,True,False,sobel@bl7,0.0494,2.2702,True,False
+plantseg,vit_b16,localisation,top_k_intersection,corrected_content,kernelshap,KernelSHAP,0.12671,2.0,5,0.75,False,False,sobel@bl7,0.0416,1.42049,False,False
+plantseg,vit_b16,localisation,top_k_intersection,corrected_content,lime,LIME,0.11645,3.0,5,0.5,False,False,sobel@bl7,0.0313,1.0623,False,False
+plantseg,vit_b16,localisation,top_k_intersection,corrected_content,vit_gradcam,Grad-CAM,0.1144,4.0,5,0.25,False,False,sobel@bl7,0.0292,0.98846,False,False
+plantseg,vit_b16,localisation,relevance_rank_accuracy,corrected_content,attention_rollout,Attention Rollout,0.03957,5.0,5,0.0,False,False,sobel@bl7,-0.0571,-3.55854,False,True
+plantseg,vit_b16,localisation,relevance_rank_accuracy,corrected_content,integrated_gradients,IG,0.06801,4.0,5,0.25,False,False,sobel@bl7,-0.0287,-2.25008,False,True
+plantseg,vit_b16,localisation,relevance_rank_accuracy,corrected_content,kernelshap,KernelSHAP,0.08061,3.0,5,0.5,False,False,sobel@bl7,-0.0161,-0.98152,False,True
+plantseg,vit_b16,localisation,relevance_rank_accuracy,corrected_content,lime,LIME,0.10563,1.0,5,1.0,True,False,sobel@bl7,0.009,0.56995,False,False
+plantseg,vit_b16,localisation,relevance_rank_accuracy,corrected_content,vit_gradcam,Grad-CAM,0.09654,2.0,5,0.75,False,False,sobel@bl7,-0.0001,-0.00577,False,True
+plantseg,vit_b16,localisation,relevance_mass_accuracy,corrected_content,attention_rollout,Attention Rollout,0.0167,4.0,5,0.25,False,False,sobel,-0.0285,-4.4688,False,True
+plantseg,vit_b16,localisation,relevance_mass_accuracy,corrected_content,integrated_gradients,IG,0.38937,1.0,5,1.0,True,False,sobel,0.3441,6.92795,True,False
+plantseg,vit_b16,localisation,relevance_mass_accuracy,corrected_content,kernelshap,KernelSHAP,0.06201,2.0,5,0.75,False,False,sobel,0.0168,0.48176,False,False
+plantseg,vit_b16,localisation,relevance_mass_accuracy,corrected_content,lime,LIME,-1.59796,5.0,5,0.0,False,False,sobel,-1.6432,-1.20428,False,True
+plantseg,vit_b16,localisation,relevance_mass_accuracy,corrected_content,vit_gradcam,Grad-CAM,0.06143,3.0,5,0.5,False,False,sobel,0.0162,1.56414,False,False
+plantseg,vit_b16,localisation,auc,corrected_content,attention_rollout,Attention Rollout,0.09984,3.0,5,0.5,False,False,sobel,-0.0372,-2.59473,False,True
+plantseg,vit_b16,localisation,auc,corrected_content,integrated_gradients,IG,0.01532,5.0,5,0.0,False,False,sobel,-0.1217,-14.86181,False,True
+plantseg,vit_b16,localisation,auc,corrected_content,kernelshap,KernelSHAP,0.09511,4.0,5,0.25,False,False,sobel,-0.0419,-3.46515,False,True
+plantseg,vit_b16,localisation,auc,corrected_content,lime,LIME,0.10433,2.0,5,0.75,False,False,sobel,-0.0327,-2.75073,False,True
+plantseg,vit_b16,localisation,auc,corrected_content,vit_gradcam,Grad-CAM,0.11765,1.0,5,1.0,True,False,sobel,-0.0194,-1.18455,False,True
+bracol,resnet50,faithfulness,faithfulness_correlation,primary,gradcam,Grad-CAM,0.03741,2.0,4,0.66667,False,False,centred_gaussian@s20,0.0411,1.78221,False,False
+bracol,resnet50,faithfulness,faithfulness_correlation,primary,integrated_gradients,IG,-0.03659,4.0,4,0.0,False,False,centred_gaussian@s20,-0.0329,-1.30799,False,True
+bracol,resnet50,faithfulness,faithfulness_correlation,primary,kernelshap,KernelSHAP,0.0493,1.0,4,1.0,True,False,centred_gaussian@s20,0.053,2.12651,True,False
+bracol,resnet50,faithfulness,faithfulness_correlation,primary,lime,LIME,0.02763,3.0,4,0.33333,False,False,centred_gaussian@s20,0.0313,1.28747,False,False
+bracol,resnet50,faithfulness,pixel_flipping,primary,gradcam,Grad-CAM,-0.36768,3.0,4,0.33333,False,False,random_uniform,-0.1424,-3.10979,False,True
+bracol,resnet50,faithfulness,pixel_flipping,primary,integrated_gradients,IG,-0.23683,1.0,4,1.0,True,False,random_uniform,-0.0116,-1.29182,False,True
+bracol,resnet50,faithfulness,pixel_flipping,primary,kernelshap,KernelSHAP,-0.37367,4.0,4,0.0,False,False,random_uniform,-0.1484,-3.70764,False,True
+bracol,resnet50,faithfulness,pixel_flipping,primary,lime,LIME,-0.35225,2.0,4,0.66667,False,False,random_uniform,-0.127,-3.18312,False,True
+bracol,resnet50,faithfulness,monotonicity,primary,gradcam,Grad-CAM,0.27325,2.0,4,0.66667,False,False,dataset_mean,-0.0341,-0.83233,False,True
+bracol,resnet50,faithfulness,monotonicity,primary,integrated_gradients,IG,0.34861,1.0,4,1.0,True,False,dataset_mean,0.0413,1.01185,False,False
+bracol,resnet50,faithfulness,monotonicity,primary,kernelshap,KernelSHAP,0.18735,4.0,4,0.0,False,False,dataset_mean,-0.12,-3.16555,False,True
+bracol,resnet50,faithfulness,monotonicity,primary,lime,LIME,0.24421,3.0,4,0.33333,False,False,dataset_mean,-0.0631,-1.65674,False,True
+bracol,resnet50,robustness,max_sensitivity,primary,gradcam,Grad-CAM,-0.73825,1.0,4,1.0,True,False,centred_gaussian@s100,-0.7383,-7.45335,False,True
+bracol,resnet50,robustness,max_sensitivity,primary,integrated_gradients,IG,-1.41413,4.0,4,0.0,False,False,centred_gaussian@s100,-1.4141,-64.01007,False,True
+bracol,resnet50,robustness,max_sensitivity,primary,kernelshap,KernelSHAP,-1.37722,3.0,4,0.33333,False,False,centred_gaussian@s100,-1.3772,-43.71355,False,True
+bracol,resnet50,robustness,max_sensitivity,primary,lime,LIME,-1.19236,2.0,4,0.66667,False,False,centred_gaussian@s100,-1.1924,-19.50838,False,True
+bracol,resnet50,complexity,sparseness,primary,gradcam,Grad-CAM,0.67659,1.0,4,1.0,True,False,centred_gaussian@s20,-0.2232,-27.6881,False,True
+bracol,resnet50,complexity,sparseness,primary,integrated_gradients,IG,0.58659,2.0,4,0.66667,False,False,centred_gaussian@s20,-0.3132,-77.2166,False,True
+bracol,resnet50,complexity,sparseness,primary,kernelshap,KernelSHAP,0.43889,4.0,4,0.0,False,False,centred_gaussian@s20,-0.4609,-84.82291,False,True
+bracol,resnet50,complexity,sparseness,primary,lime,LIME,0.55949,3.0,4,0.33333,False,False,centred_gaussian@s20,-0.3403,-45.99917,False,True
+bracol,resnet50,complexity,complexity,primary,gradcam,Grad-CAM,-9.95118,1.0,4,1.0,True,False,centred_gaussian@s20,-1.1218,-44.64422,False,True
+bracol,resnet50,complexity,complexity,primary,integrated_gradients,IG,-10.18715,2.0,4,0.66667,False,False,centred_gaussian@s20,-1.3578,-108.624,False,True
+bracol,resnet50,complexity,complexity,primary,kernelshap,KernelSHAP,-10.48734,4.0,4,0.0,False,False,centred_gaussian@s20,-1.658,-183.08056,False,True
+bracol,resnet50,complexity,complexity,primary,lime,LIME,-10.24101,3.0,4,0.33333,False,False,centred_gaussian@s20,-1.4117,-85.39914,False,True
+bracol,resnet50,complexity,effective_complexity,primary,gradcam,Grad-CAM,-50070.47,2.0,4,0.66667,False,False,centred_gaussian@s20,-21102.47,-2490.71668,False,True
+bracol,resnet50,complexity,effective_complexity,primary,integrated_gradients,IG,-50103.53,3.0,4,0.33333,False,False,centred_gaussian@s20,-21135.53,-4957.97768,False,True
+bracol,resnet50,complexity,effective_complexity,primary,kernelshap,KernelSHAP,-50176.0,4.0,4,0.0,False,False,centred_gaussian@s20,-21208.0,,False,True
+bracol,resnet50,complexity,effective_complexity,primary,lime,LIME,-42665.12,1.0,4,1.0,True,False,centred_gaussian@s20,-13697.12,-38.25754,False,True
+bracol,resnet50,randomisation,mprt,primary,gradcam,Grad-CAM,0.20279,1.0,3,1.0,True,False,centred_gaussian@s100,1.2028,29.0689,True,False
+bracol,resnet50,randomisation,mprt,primary,integrated_gradients,IG,-0.10774,3.0,3,0.0,False,False,centred_gaussian@s100,0.8923,94.53557,True,False
+bracol,resnet50,randomisation,mprt,primary,kernelshap,KernelSHAP,-0.05163,2.0,3,0.5,False,False,centred_gaussian@s100,0.9484,35.8508,True,False
+bracol,resnet50,randomisation,random_logit,primary,integrated_gradients,IG,-0.45239,3.0,3,0.0,False,False,random_uniform@img,0.5476,28.09675,True,False
+bracol,resnet50,randomisation,random_logit,primary,kernelshap,KernelSHAP,0.04156,1.0,3,1.0,True,False,random_uniform@img,1.0416,91.34389,True,False
+bracol,resnet50,randomisation,random_logit,primary,lime,LIME,0.01235,2.0,3,0.5,False,False,random_uniform@img,1.0123,51.8721,True,False
+bracol,resnet50,axiomatic,completeness,primary,gradcam,Grad-CAM,-2359.90273,2.0,4,0.66667,False,False,centred_gaussian@s20,5506.1251,1.22552,False,False
+bracol,resnet50,axiomatic,completeness,primary,integrated_gradients,IG,-24.68379,1.0,4,1.0,True,False,centred_gaussian@s20,7841.3441,1.43397,True,False
+bracol,resnet50,axiomatic,completeness,primary,kernelshap,KernelSHAP,-5293.82445,3.0,4,0.33333,False,False,centred_gaussian@s20,2572.2034,0.45906,False,False
+bracol,resnet50,axiomatic,completeness,primary,lime,LIME,-43864.28951,4.0,4,0.0,False,False,centred_gaussian@s20,-35998.2617,-1.52933,False,True
+bracol,resnet50,axiomatic,input_invariance,primary,gradcam,Grad-CAM,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+bracol,resnet50,axiomatic,input_invariance,primary,integrated_gradients,IG,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+bracol,resnet50,axiomatic,input_invariance,primary,kernelshap,KernelSHAP,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+bracol,resnet50,axiomatic,input_invariance,primary,lime,LIME,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+bracol,resnet50,localisation,pointing_game,primary,gradcam,Grad-CAM,0.20455,4.0,4,0.0,False,False,constant,-0.7955,-12.47344,False,True
+bracol,resnet50,localisation,pointing_game,primary,integrated_gradients,IG,0.22727,3.0,4,0.33333,False,False,constant,-0.7727,-12.11594,False,True
+bracol,resnet50,localisation,pointing_game,primary,kernelshap,KernelSHAP,0.72727,2.0,4,0.66667,False,False,constant,-0.2727,-3.92,False,True
+bracol,resnet50,localisation,pointing_game,primary,lime,LIME,0.95455,1.0,4,1.0,True,False,constant,-0.0455,-1.57007,False,True
+bracol,resnet50,localisation,pointing_game,corrected,gradcam,Grad-CAM,0.14693,4.0,4,0.0,False,False,random_uniform,0.1047,1.51672,False,False
+bracol,resnet50,localisation,pointing_game,corrected,integrated_gradients,IG,0.18922,3.0,4,0.33333,False,False,random_uniform,0.1469,2.08339,True,False
+bracol,resnet50,localisation,pointing_game,corrected,kernelshap,KernelSHAP,0.39376,2.0,4,0.66667,False,False,random_uniform,0.3515,5.16253,True,False
+bracol,resnet50,localisation,pointing_game,corrected,lime,LIME,0.50846,1.0,4,1.0,True,False,random_uniform,0.4662,9.074,True,False
+bracol,resnet50,localisation,attribution_localisation,primary,gradcam,Grad-CAM,0.11084,1.0,4,1.0,True,False,centred_gaussian@s20,0.0276,2.01851,False,False
+bracol,resnet50,localisation,attribution_localisation,primary,integrated_gradients,IG,0.07028,4.0,4,0.0,False,False,centred_gaussian@s20,-0.0129,-0.81299,False,True
+bracol,resnet50,localisation,attribution_localisation,primary,kernelshap,KernelSHAP,0.07587,3.0,4,0.33333,False,False,centred_gaussian@s20,-0.0073,-0.44435,False,True
+bracol,resnet50,localisation,attribution_localisation,primary,lime,LIME,0.10933,2.0,4,0.66667,False,False,centred_gaussian@s20,0.0261,1.63177,False,False
+bracol,resnet50,localisation,attribution_localisation,corrected,gradcam,Grad-CAM,0.05494,2.0,4,0.66667,False,False,random_uniform,0.0549,6.72525,True,False
+bracol,resnet50,localisation,attribution_localisation,corrected,integrated_gradients,IG,0.03286,4.0,4,0.0,False,False,random_uniform,0.0328,8.13772,True,False
+bracol,resnet50,localisation,attribution_localisation,corrected,kernelshap,KernelSHAP,0.03413,3.0,4,0.33333,False,False,random_uniform,0.034,5.79478,True,False
+bracol,resnet50,localisation,attribution_localisation,corrected,lime,LIME,0.06094,1.0,4,1.0,True,False,random_uniform,0.0609,7.65154,True,False
+bracol,resnet50,localisation,top_k_intersection,primary,gradcam,Grad-CAM,0.21545,3.0,4,0.33333,False,False,centred_gaussian@s100,0.1334,3.66196,True,False
+bracol,resnet50,localisation,top_k_intersection,primary,integrated_gradients,IG,0.12395,4.0,4,0.0,False,False,centred_gaussian@s100,0.0419,1.6087,False,False
+bracol,resnet50,localisation,top_k_intersection,primary,kernelshap,KernelSHAP,0.27255,2.0,4,0.66667,False,False,centred_gaussian@s100,0.1905,3.30133,True,False
+bracol,resnet50,localisation,top_k_intersection,primary,lime,LIME,0.34893,1.0,4,1.0,True,False,centred_gaussian@s100,0.2669,5.15139,True,False
+bracol,resnet50,localisation,top_k_intersection,corrected,gradcam,Grad-CAM,0.15769,3.0,4,0.33333,False,False,random_uniform,0.157,4.84217,True,False
+bracol,resnet50,localisation,top_k_intersection,corrected,integrated_gradients,IG,0.08516,4.0,4,0.0,False,False,random_uniform,0.0845,7.34457,True,False
+bracol,resnet50,localisation,top_k_intersection,corrected,kernelshap,KernelSHAP,0.22478,2.0,4,0.66667,False,False,random_uniform,0.2241,4.30835,True,False
+bracol,resnet50,localisation,top_k_intersection,corrected,lime,LIME,0.28652,1.0,4,1.0,True,False,random_uniform,0.2859,6.01249,True,False
+bracol,resnet50,localisation,relevance_rank_accuracy,primary,gradcam,Grad-CAM,0.19944,3.0,4,0.33333,False,False,centred_gaussian@s100,0.109,3.9417,True,False
+bracol,resnet50,localisation,relevance_rank_accuracy,primary,integrated_gradients,IG,0.12063,4.0,4,0.0,False,False,centred_gaussian@s100,0.0302,1.24353,False,False
+bracol,resnet50,localisation,relevance_rank_accuracy,primary,kernelshap,KernelSHAP,0.25851,2.0,4,0.66667,False,False,centred_gaussian@s100,0.1681,3.49391,True,False
+bracol,resnet50,localisation,relevance_rank_accuracy,primary,lime,LIME,0.3213,1.0,4,1.0,True,False,centred_gaussian@s100,0.2309,5.21688,True,False
+bracol,resnet50,localisation,relevance_rank_accuracy,corrected,gradcam,Grad-CAM,0.14048,3.0,4,0.33333,False,False,centred_gaussian@s100,0.1405,4.99329,True,False
+bracol,resnet50,localisation,relevance_rank_accuracy,corrected,integrated_gradients,IG,0.08264,4.0,4,0.0,False,False,centred_gaussian@s100,0.0826,3.22824,True,False
+bracol,resnet50,localisation,relevance_rank_accuracy,corrected,kernelshap,KernelSHAP,0.20931,2.0,4,0.66667,False,False,centred_gaussian@s100,0.2093,4.44692,True,False
+bracol,resnet50,localisation,relevance_rank_accuracy,corrected,lime,LIME,0.26158,1.0,4,1.0,True,False,centred_gaussian@s100,0.2616,5.86319,True,False
+bracol,resnet50,localisation,relevance_mass_accuracy,primary,gradcam,Grad-CAM,0.14007,2.0,4,0.66667,False,False,centred_gaussian@s20,0.0569,2.00043,True,False
+bracol,resnet50,localisation,relevance_mass_accuracy,primary,integrated_gradients,IG,0.47647,1.0,4,1.0,True,False,centred_gaussian@s20,0.3933,2.11719,True,False
+bracol,resnet50,localisation,relevance_mass_accuracy,primary,kernelshap,KernelSHAP,-7.26721,4.0,4,0.0,False,False,centred_gaussian@s20,-7.3504,-1.29271,False,True
+bracol,resnet50,localisation,relevance_mass_accuracy,primary,lime,LIME,0.13313,3.0,4,0.33333,False,False,centred_gaussian@s20,0.0499,1.51752,False,False
+bracol,resnet50,localisation,relevance_mass_accuracy,corrected,gradcam,Grad-CAM,0.0798,3.0,4,0.33333,False,False,random_uniform,0.0797,3.54624,True,False
+bracol,resnet50,localisation,relevance_mass_accuracy,corrected,integrated_gradients,IG,0.44566,1.0,4,1.0,True,False,random_uniform,0.4456,2.4396,True,False
+bracol,resnet50,localisation,relevance_mass_accuracy,corrected,kernelshap,KernelSHAP,-7.17579,4.0,4,0.0,False,False,random_uniform,-7.1759,-1.28617,False,True
+bracol,resnet50,localisation,relevance_mass_accuracy,corrected,lime,LIME,0.08205,2.0,4,0.66667,False,False,random_uniform,0.082,2.95713,True,False
+bracol,resnet50,localisation,auc,primary,gradcam,Grad-CAM,0.85885,2.0,4,0.66667,False,False,centred_gaussian@s100,0.1529,5.75762,True,False
+bracol,resnet50,localisation,auc,primary,integrated_gradients,IG,0.50567,4.0,4,0.0,False,False,centred_gaussian@s100,-0.2003,-7.93909,False,True
+bracol,resnet50,localisation,auc,primary,kernelshap,KernelSHAP,0.77382,3.0,4,0.33333,False,False,centred_gaussian@s100,0.0679,1.70949,False,False
+bracol,resnet50,localisation,auc,primary,lime,LIME,0.86228,1.0,4,1.0,True,False,centred_gaussian@s100,0.1563,4.53178,True,False
+bracol,resnet50,localisation,auc,corrected,gradcam,Grad-CAM,0.23467,3.0,4,0.33333,False,False,random_uniform,0.2336,11.19452,True,False
+bracol,resnet50,localisation,auc,corrected,integrated_gradients,IG,0.00611,4.0,4,0.0,False,False,random_uniform,0.0051,1.50316,False,False
+bracol,resnet50,localisation,auc,corrected,kernelshap,KernelSHAP,0.24177,2.0,4,0.66667,False,False,random_uniform,0.2407,8.44713,True,False
+bracol,resnet50,localisation,auc,corrected,lime,LIME,0.28784,1.0,4,1.0,True,False,random_uniform,0.2868,10.73788,True,False
+bracol,resnet50,localisation,pointing_game,corrected_content,gradcam,Grad-CAM,0.14693,4.0,4,0.0,False,False,sobel@bl7,-0.1358,-1.49449,False,True
+bracol,resnet50,localisation,pointing_game,corrected_content,integrated_gradients,IG,0.18922,3.0,4,0.33333,False,False,sobel@bl7,-0.0936,-0.99032,False,True
+bracol,resnet50,localisation,pointing_game,corrected_content,kernelshap,KernelSHAP,0.39376,2.0,4,0.66667,False,False,sobel@bl7,0.111,1.29848,False,False
+bracol,resnet50,localisation,pointing_game,corrected_content,lime,LIME,0.50846,1.0,4,1.0,True,False,sobel@bl7,0.2257,3.11091,True,False
+bracol,resnet50,localisation,attribution_localisation,corrected_content,gradcam,Grad-CAM,0.05494,2.0,4,0.66667,False,False,sobel,0.0162,1.89564,True,False
+bracol,resnet50,localisation,attribution_localisation,corrected_content,integrated_gradients,IG,0.03286,4.0,4,0.0,False,False,sobel,-0.0058,-1.02878,False,True
+bracol,resnet50,localisation,attribution_localisation,corrected_content,kernelshap,KernelSHAP,0.03413,3.0,4,0.33333,False,False,sobel,-0.0046,-0.68563,False,True
+bracol,resnet50,localisation,attribution_localisation,corrected_content,lime,LIME,0.06094,1.0,4,1.0,True,False,sobel,0.0222,2.9008,True,False
+bracol,resnet50,localisation,top_k_intersection,corrected_content,gradcam,Grad-CAM,0.15769,3.0,4,0.33333,False,False,sobel@bl7,-0.0968,-1.94194,False,True
+bracol,resnet50,localisation,top_k_intersection,corrected_content,integrated_gradients,IG,0.08516,4.0,4,0.0,False,False,sobel@bl7,-0.1693,-4.2325,False,True
+bracol,resnet50,localisation,top_k_intersection,corrected_content,kernelshap,KernelSHAP,0.22478,2.0,4,0.66667,False,False,sobel@bl7,-0.0297,-0.46458,False,True
+bracol,resnet50,localisation,top_k_intersection,corrected_content,lime,LIME,0.28652,1.0,4,1.0,True,False,sobel@bl7,0.032,0.56505,False,False
+bracol,resnet50,localisation,relevance_rank_accuracy,corrected_content,gradcam,Grad-CAM,0.14048,3.0,4,0.33333,False,False,sobel@bl7,-0.075,-1.85723,False,True
+bracol,resnet50,localisation,relevance_rank_accuracy,corrected_content,integrated_gradients,IG,0.08264,4.0,4,0.0,False,False,sobel@bl7,-0.1328,-4.10873,False,True
+bracol,resnet50,localisation,relevance_rank_accuracy,corrected_content,kernelshap,KernelSHAP,0.20931,2.0,4,0.66667,False,False,sobel@bl7,-0.0062,-0.11769,False,True
+bracol,resnet50,localisation,relevance_rank_accuracy,corrected_content,lime,LIME,0.26158,1.0,4,1.0,True,False,sobel@bl7,0.0461,1.01183,False,False
+bracol,resnet50,localisation,relevance_mass_accuracy,corrected_content,gradcam,Grad-CAM,0.0798,3.0,4,0.33333,False,False,sobel,0.0411,1.83499,True,False
+bracol,resnet50,localisation,relevance_mass_accuracy,corrected_content,integrated_gradients,IG,0.44566,1.0,4,1.0,True,False,sobel,0.407,2.2452,True,False
+bracol,resnet50,localisation,relevance_mass_accuracy,corrected_content,kernelshap,KernelSHAP,-7.17579,4.0,4,0.0,False,False,sobel,-7.2145,-1.29338,False,True
+bracol,resnet50,localisation,relevance_mass_accuracy,corrected_content,lime,LIME,0.08205,2.0,4,0.66667,False,False,sobel,0.0433,1.64314,False,False
+bracol,resnet50,localisation,auc,corrected_content,gradcam,Grad-CAM,0.23467,3.0,4,0.33333,False,False,sobel@bl7,0.0206,0.75681,False,False
+bracol,resnet50,localisation,auc,corrected_content,integrated_gradients,IG,0.00611,4.0,4,0.0,False,False,sobel@bl7,-0.2079,-9.85451,False,True
+bracol,resnet50,localisation,auc,corrected_content,kernelshap,KernelSHAP,0.24177,2.0,4,0.66667,False,False,sobel@bl7,0.0277,0.90111,False,False
+bracol,resnet50,localisation,auc,corrected_content,lime,LIME,0.28784,1.0,4,1.0,True,False,sobel@bl7,0.0738,2.60158,True,False
+bracol,vit_b16,faithfulness,faithfulness_correlation,primary,attention_rollout,Attention Rollout,0.03504,3.0,5,0.5,False,False,centred_gaussian@s56,0.0247,1.30667,False,False
+bracol,vit_b16,faithfulness,faithfulness_correlation,primary,integrated_gradients,IG,0.11157,1.0,5,1.0,True,False,centred_gaussian@s56,0.1012,3.4526,True,False
+bracol,vit_b16,faithfulness,faithfulness_correlation,primary,kernelshap,KernelSHAP,0.0358,2.0,5,0.75,False,False,centred_gaussian@s56,0.0255,1.26692,False,False
+bracol,vit_b16,faithfulness,faithfulness_correlation,primary,lime,LIME,0.01309,5.0,5,0.0,False,False,centred_gaussian@s56,0.0027,0.12955,False,False
+bracol,vit_b16,faithfulness,faithfulness_correlation,primary,vit_gradcam,Grad-CAM,0.01312,4.0,5,0.25,False,True,centred_gaussian@s56,-0.004,-0.10674,False,True
+bracol,vit_b16,faithfulness,pixel_flipping,primary,attention_rollout,Attention Rollout,-0.24443,1.0,5,1.0,True,False,dataset_mean,0.1743,7.9264,True,False
+bracol,vit_b16,faithfulness,pixel_flipping,primary,integrated_gradients,IG,-0.36876,4.0,5,0.25,False,False,dataset_mean,0.05,1.80313,False,False
+bracol,vit_b16,faithfulness,pixel_flipping,primary,kernelshap,KernelSHAP,-0.28199,3.0,5,0.5,False,False,dataset_mean,0.1368,6.00511,True,False
+bracol,vit_b16,faithfulness,pixel_flipping,primary,lime,LIME,-0.271,2.0,5,0.75,False,False,dataset_mean,0.1477,6.49085,True,False
+bracol,vit_b16,faithfulness,pixel_flipping,primary,vit_gradcam,Grad-CAM,-0.55272,5.0,5,0.0,False,True,dataset_mean,-0.134,-5.86905,False,True
+bracol,vit_b16,faithfulness,monotonicity,primary,attention_rollout,Attention Rollout,0.45085,2.0,5,0.75,False,False,centred_gaussian@s20,-0.0997,-3.21666,False,True
+bracol,vit_b16,faithfulness,monotonicity,primary,integrated_gradients,IG,0.62259,1.0,5,1.0,True,False,centred_gaussian@s20,0.072,2.4867,True,False
+bracol,vit_b16,faithfulness,monotonicity,primary,kernelshap,KernelSHAP,0.09225,5.0,5,0.0,False,False,centred_gaussian@s20,-0.4583,-15.30269,False,True
+bracol,vit_b16,faithfulness,monotonicity,primary,lime,LIME,0.17273,3.0,5,0.5,False,False,centred_gaussian@s20,-0.3778,-12.22936,False,True
+bracol,vit_b16,faithfulness,monotonicity,primary,vit_gradcam,Grad-CAM,0.0987,4.0,5,0.25,False,True,centred_gaussian@s20,-0.4226,-4.12601,False,True
+bracol,vit_b16,robustness,max_sensitivity,primary,attention_rollout,Attention Rollout,-0.05669,1.0,5,1.0,True,False,centred_gaussian@s100,-0.0567,-47.29021,False,True
+bracol,vit_b16,robustness,max_sensitivity,primary,integrated_gradients,IG,-0.33743,2.0,5,0.75,False,False,centred_gaussian@s100,-0.3374,-25.09693,False,True
+bracol,vit_b16,robustness,max_sensitivity,primary,kernelshap,KernelSHAP,-1.29633,4.0,5,0.25,False,False,centred_gaussian@s100,-1.2963,-40.36137,False,True
+bracol,vit_b16,robustness,max_sensitivity,primary,lime,LIME,-1.15342,3.0,5,0.5,False,False,centred_gaussian@s100,-1.1534,-27.3192,False,True
+bracol,vit_b16,robustness,max_sensitivity,primary,vit_gradcam,Grad-CAM,-inf,5.0,5,0.0,False,True,centred_gaussian@s100,-0.5625,-4.4708,False,True
+bracol,vit_b16,complexity,sparseness,primary,attention_rollout,Attention Rollout,0.32644,4.0,5,0.25,False,False,centred_gaussian@s20,-0.5734,-117.06917,False,True
+bracol,vit_b16,complexity,sparseness,primary,integrated_gradients,IG,0.73726,1.0,5,1.0,True,False,centred_gaussian@s20,-0.1626,-56.91,False,True
+bracol,vit_b16,complexity,sparseness,primary,kernelshap,KernelSHAP,0.4492,3.0,5,0.5,False,False,centred_gaussian@s20,-0.4506,-74.84542,False,True
+bracol,vit_b16,complexity,sparseness,primary,lime,LIME,0.60805,2.0,5,0.75,False,False,centred_gaussian@s20,-0.2918,-37.25915,False,True
+bracol,vit_b16,complexity,sparseness,primary,vit_gradcam,Grad-CAM,0.17467,5.0,5,0.0,False,True,centred_gaussian@s20,-0.7252,-24.42254,False,True
+bracol,vit_b16,complexity,complexity,primary,attention_rollout,Attention Rollout,-10.62012,5.0,5,0.0,False,False,centred_gaussian@s20,-1.7908,-287.7023,False,True
+bracol,vit_b16,complexity,complexity,primary,integrated_gradients,IG,-9.44165,1.0,5,1.0,True,False,centred_gaussian@s20,-0.6123,-35.45371,False,True
+bracol,vit_b16,complexity,complexity,primary,kernelshap,KernelSHAP,-10.45783,4.0,5,0.25,False,False,centred_gaussian@s20,-1.6285,-130.54642,False,True
+bracol,vit_b16,complexity,complexity,primary,lime,LIME,-10.07371,3.0,5,0.5,False,False,centred_gaussian@s20,-1.2444,-48.15447,False,True
+bracol,vit_b16,complexity,complexity,primary,vit_gradcam,Grad-CAM,-9.71999,2.0,5,0.75,False,True,centred_gaussian@s20,-0.8906,-4.19458,False,True
+bracol,vit_b16,complexity,effective_complexity,primary,attention_rollout,Attention Rollout,-50176.0,4.5,5,0.125,False,False,centred_gaussian@s20,-21208.0,,False,True
+bracol,vit_b16,complexity,effective_complexity,primary,integrated_gradients,IG,-49610.6,3.0,5,0.5,False,False,centred_gaussian@s20,-20642.6,-1545.94904,False,True
+bracol,vit_b16,complexity,effective_complexity,primary,kernelshap,KernelSHAP,-50176.0,4.5,5,0.125,False,False,centred_gaussian@s20,-21208.0,,False,True
+bracol,vit_b16,complexity,effective_complexity,primary,lime,LIME,-42846.5,2.0,5,0.75,False,False,centred_gaussian@s20,-13878.5,-38.92298,False,True
+bracol,vit_b16,complexity,effective_complexity,primary,vit_gradcam,Grad-CAM,-8771.99,1.0,5,1.0,True,True,centred_gaussian@s20,20196.01,12.66352,True,False
+bracol,vit_b16,randomisation,mprt,primary,attention_rollout,Attention Rollout,-0.31983,5.0,5,0.0,False,False,centred_gaussian@s100,0.6802,15.85246,True,False
+bracol,vit_b16,randomisation,mprt,primary,integrated_gradients,IG,0.00027,1.0,5,1.0,True,False,centred_gaussian@s100,1.0003,202.12247,True,False
+bracol,vit_b16,randomisation,mprt,primary,kernelshap,KernelSHAP,-0.05238,3.0,5,0.5,False,False,centred_gaussian@s100,0.9476,40.46397,True,False
+bracol,vit_b16,randomisation,mprt,primary,lime,LIME,-0.04273,2.0,5,0.75,False,False,centred_gaussian@s100,0.9573,33.99109,True,False
+bracol,vit_b16,randomisation,mprt,primary,vit_gradcam,Grad-CAM,-0.23921,4.0,5,0.25,False,True,centred_gaussian@s100,0.7608,5.49638,True,False
+bracol,vit_b16,randomisation,random_logit,primary,attention_rollout,Attention Rollout,-0.68218,3.0,4,0.33333,False,False,random_uniform@img,0.3178,12.35889,True,False
+bracol,vit_b16,randomisation,random_logit,primary,integrated_gradients,IG,-0.86066,4.0,4,0.0,False,False,random_uniform@img,0.1393,20.92169,True,False
+bracol,vit_b16,randomisation,random_logit,primary,kernelshap,KernelSHAP,0.01238,1.0,4,1.0,True,False,random_uniform@img,1.0124,72.15651,True,False
+bracol,vit_b16,randomisation,random_logit,primary,lime,LIME,-0.10746,2.0,4,0.66667,False,False,random_uniform@img,0.8925,63.26582,True,False
+bracol,vit_b16,axiomatic,completeness,primary,attention_rollout,Attention Rollout,-104.17928,3.0,5,0.5,False,False,centred_gaussian@s20,1125.6065,3.54311,True,False
+bracol,vit_b16,axiomatic,completeness,primary,integrated_gradients,IG,-0.03661,1.0,5,1.0,True,False,centred_gaussian@s20,1229.7492,3.53031,True,False
+bracol,vit_b16,axiomatic,completeness,primary,kernelshap,KernelSHAP,-6851.97919,5.0,5,0.0,False,False,centred_gaussian@s20,-5622.1934,-4.09623,False,True
+bracol,vit_b16,axiomatic,completeness,primary,lime,LIME,-6269.49524,4.0,5,0.25,False,False,centred_gaussian@s20,-5039.7094,-4.17147,False,True
+bracol,vit_b16,axiomatic,completeness,primary,vit_gradcam,Grad-CAM,-8.92251,2.0,5,0.75,False,True,centred_gaussian@s20,1220.8633,3.5203,True,False
+bracol,vit_b16,axiomatic,input_invariance,primary,attention_rollout,Attention Rollout,0.31,2.0,5,0.75,False,False,centred_gaussian@s100,-0.69,-15.02667,False,True
+bracol,vit_b16,axiomatic,input_invariance,primary,integrated_gradients,IG,0.0,4.0,5,0.25,False,False,centred_gaussian@s100,-1.0,,False,True
+bracol,vit_b16,axiomatic,input_invariance,primary,kernelshap,KernelSHAP,0.0,4.0,5,0.25,False,False,centred_gaussian@s100,-1.0,,False,True
+bracol,vit_b16,axiomatic,input_invariance,primary,lime,LIME,0.0,4.0,5,0.25,False,False,centred_gaussian@s100,-1.0,,False,True
+bracol,vit_b16,axiomatic,input_invariance,primary,vit_gradcam,Grad-CAM,0.78,1.0,5,1.0,True,True,centred_gaussian@s100,-0.22,-5.39,False,True
+bracol,vit_b16,localisation,pointing_game,primary,attention_rollout,Attention Rollout,0.5,5.0,5,0.0,False,False,constant,-0.5,-6.63283,False,True
+bracol,vit_b16,localisation,pointing_game,primary,integrated_gradients,IG,0.70455,4.0,5,0.25,False,False,constant,-0.2955,-4.24774,False,True
+bracol,vit_b16,localisation,pointing_game,primary,kernelshap,KernelSHAP,0.88636,2.0,5,0.75,False,False,constant,-0.1136,-2.44946,False,True
+bracol,vit_b16,localisation,pointing_game,primary,lime,LIME,0.95455,1.0,5,1.0,True,False,constant,-0.0455,-1.57007,False,True
+bracol,vit_b16,localisation,pointing_game,primary,vit_gradcam,Grad-CAM,0.79545,3.0,5,0.5,False,True,constant,-0.2045,-3.52679,False,True
+bracol,vit_b16,localisation,pointing_game,corrected,attention_rollout,Attention Rollout,0.44767,4.0,5,0.25,False,False,random_uniform,0.4054,4.30202,True,False
+bracol,vit_b16,localisation,pointing_game,corrected,integrated_gradients,IG,0.66649,1.0,5,1.0,True,False,random_uniform,0.6242,8.16438,True,False
+bracol,vit_b16,localisation,pointing_game,corrected,kernelshap,KernelSHAP,0.51374,3.0,5,0.5,False,False,random_uniform,0.4715,8.52921,True,False
+bracol,vit_b16,localisation,pointing_game,corrected,lime,LIME,0.56237,2.0,5,0.75,False,False,random_uniform,0.5201,11.87415,True,False
+bracol,vit_b16,localisation,pointing_game,corrected,vit_gradcam,Grad-CAM,-0.00581,5.0,5,0.0,False,True,random_uniform,-0.0481,-1.19716,False,True
+bracol,vit_b16,localisation,attribution_localisation,primary,attention_rollout,Attention Rollout,0.08646,4.0,5,0.25,False,False,centred_gaussian@s40,0.0339,2.78591,True,False
+bracol,vit_b16,localisation,attribution_localisation,primary,integrated_gradients,IG,0.25199,1.0,5,1.0,True,False,centred_gaussian@s40,0.1994,4.91294,True,False
+bracol,vit_b16,localisation,attribution_localisation,primary,kernelshap,KernelSHAP,0.09683,3.0,5,0.5,False,False,centred_gaussian@s40,0.0442,2.79008,True,False
+bracol,vit_b16,localisation,attribution_localisation,primary,lime,LIME,0.17476,2.0,5,0.75,False,False,centred_gaussian@s40,0.1221,2.95634,True,False
+bracol,vit_b16,localisation,attribution_localisation,primary,vit_gradcam,Grad-CAM,0.03415,5.0,5,0.0,False,True,centred_gaussian@s40,-0.0185,-0.78062,False,True
+bracol,vit_b16,localisation,attribution_localisation,corrected,attention_rollout,Attention Rollout,0.04133,4.0,5,0.25,False,False,random_uniform,0.0412,3.99762,True,False
+bracol,vit_b16,localisation,attribution_localisation,corrected,integrated_gradients,IG,0.20652,1.0,5,1.0,True,False,random_uniform,0.2064,5.23343,True,False
+bracol,vit_b16,localisation,attribution_localisation,corrected,kernelshap,KernelSHAP,0.05431,3.0,5,0.5,False,False,random_uniform,0.0542,2.68263,True,False
+bracol,vit_b16,localisation,attribution_localisation,corrected,lime,LIME,0.12779,2.0,5,0.75,False,False,random_uniform,0.1277,2.78412,True,False
+bracol,vit_b16,localisation,attribution_localisation,corrected,vit_gradcam,Grad-CAM,-0.00927,5.0,5,0.0,False,True,random_uniform,-0.0094,-0.41683,False,True
+bracol,vit_b16,localisation,top_k_intersection,primary,attention_rollout,Attention Rollout,0.37027,3.0,5,0.5,False,False,centred_gaussian@s100,0.2882,6.65338,True,False
+bracol,vit_b16,localisation,top_k_intersection,primary,integrated_gradients,IG,0.334,4.0,5,0.25,False,False,centred_gaussian@s100,0.252,7.90272,True,False
+bracol,vit_b16,localisation,top_k_intersection,primary,kernelshap,KernelSHAP,0.40668,2.0,5,0.75,False,False,centred_gaussian@s100,0.3246,5.78904,True,False
+bracol,vit_b16,localisation,top_k_intersection,primary,lime,LIME,0.46661,1.0,5,1.0,True,False,centred_gaussian@s100,0.3846,6.32927,True,False
+bracol,vit_b16,localisation,top_k_intersection,primary,vit_gradcam,Grad-CAM,0.05655,5.0,5,0.0,False,True,centred_gaussian@s100,-0.0255,-0.83369,False,True
+bracol,vit_b16,localisation,top_k_intersection,corrected,attention_rollout,Attention Rollout,0.30996,3.0,5,0.5,False,False,random_uniform,0.3093,9.47231,True,False
+bracol,vit_b16,localisation,top_k_intersection,corrected,integrated_gradients,IG,0.28759,4.0,5,0.25,False,False,random_uniform,0.2869,15.42727,True,False
+bracol,vit_b16,localisation,top_k_intersection,corrected,kernelshap,KernelSHAP,0.35297,2.0,5,0.75,False,False,random_uniform,0.3523,6.72354,True,False
+bracol,vit_b16,localisation,top_k_intersection,corrected,lime,LIME,0.40562,1.0,5,1.0,True,False,random_uniform,0.405,7.22951,True,False
+bracol,vit_b16,localisation,top_k_intersection,corrected,vit_gradcam,Grad-CAM,-0.00076,5.0,5,0.0,False,True,random_uniform,-0.0014,-0.11132,False,True
+bracol,vit_b16,localisation,relevance_rank_accuracy,primary,attention_rollout,Attention Rollout,0.38591,2.0,5,0.75,False,False,centred_gaussian@s100,0.2955,8.52362,True,False
+bracol,vit_b16,localisation,relevance_rank_accuracy,primary,integrated_gradients,IG,0.2827,4.0,5,0.25,False,False,centred_gaussian@s100,0.1923,8.52733,True,False
+bracol,vit_b16,localisation,relevance_rank_accuracy,primary,kernelshap,KernelSHAP,0.36744,3.0,5,0.5,False,False,centred_gaussian@s100,0.277,6.15207,True,False
+bracol,vit_b16,localisation,relevance_rank_accuracy,primary,lime,LIME,0.40598,1.0,5,1.0,True,False,centred_gaussian@s100,0.3156,6.78635,True,False
+bracol,vit_b16,localisation,relevance_rank_accuracy,primary,vit_gradcam,Grad-CAM,0.05644,5.0,5,0.0,False,True,centred_gaussian@s100,-0.034,-1.28154,False,True
+bracol,vit_b16,localisation,relevance_rank_accuracy,corrected,attention_rollout,Attention Rollout,0.32456,2.0,5,0.75,False,False,centred_gaussian@s100,0.3246,9.14103,True,False
+bracol,vit_b16,localisation,relevance_rank_accuracy,corrected,integrated_gradients,IG,0.23518,4.0,5,0.25,False,False,centred_gaussian@s100,0.2352,10.05435,True,False
+bracol,vit_b16,localisation,relevance_rank_accuracy,corrected,kernelshap,KernelSHAP,0.31793,3.0,5,0.5,False,False,centred_gaussian@s100,0.3179,7.09259,True,False
+bracol,vit_b16,localisation,relevance_rank_accuracy,corrected,lime,LIME,0.35015,1.0,5,1.0,True,False,centred_gaussian@s100,0.3502,7.49336,True,False
+bracol,vit_b16,localisation,relevance_rank_accuracy,corrected,vit_gradcam,Grad-CAM,-0.00171,5.0,5,0.0,False,True,centred_gaussian@s100,-0.0017,-0.06216,False,True
+bracol,vit_b16,localisation,relevance_mass_accuracy,primary,attention_rollout,Attention Rollout,0.08646,3.0,5,0.5,False,False,centred_gaussian@s40,0.0339,2.78591,True,False
+bracol,vit_b16,localisation,relevance_mass_accuracy,primary,integrated_gradients,IG,9.58506,1.0,5,1.0,True,False,centred_gaussian@s40,9.5324,1.23528,False,False
+bracol,vit_b16,localisation,relevance_mass_accuracy,primary,kernelshap,KernelSHAP,0.01895,5.0,5,0.0,False,False,centred_gaussian@s40,-0.0337,-0.12721,False,True
+bracol,vit_b16,localisation,relevance_mass_accuracy,primary,lime,LIME,0.22153,2.0,5,0.75,False,False,centred_gaussian@s40,0.1689,2.21138,True,False
+bracol,vit_b16,localisation,relevance_mass_accuracy,primary,vit_gradcam,Grad-CAM,0.03415,4.0,5,0.25,False,True,centred_gaussian@s40,-0.0185,-0.78062,False,True
+bracol,vit_b16,localisation,relevance_mass_accuracy,corrected,attention_rollout,Attention Rollout,0.04133,3.0,5,0.5,False,False,random_uniform,0.0412,3.99762,True,False
+bracol,vit_b16,localisation,relevance_mass_accuracy,corrected,integrated_gradients,IG,9.26176,1.0,5,1.0,True,False,random_uniform,9.2616,1.24028,False,False
+bracol,vit_b16,localisation,relevance_mass_accuracy,corrected,kernelshap,KernelSHAP,-0.03406,5.0,5,0.0,False,False,random_uniform,-0.0342,-0.15819,False,True
+bracol,vit_b16,localisation,relevance_mass_accuracy,corrected,lime,LIME,0.16489,2.0,5,0.75,False,False,random_uniform,0.1648,2.09406,True,False
+bracol,vit_b16,localisation,relevance_mass_accuracy,corrected,vit_gradcam,Grad-CAM,-0.00927,4.0,5,0.25,False,True,random_uniform,-0.0094,-0.41683,False,True
+bracol,vit_b16,localisation,auc,primary,attention_rollout,Attention Rollout,0.92442,1.0,5,1.0,True,False,centred_gaussian@s100,0.2185,7.96022,True,False
+bracol,vit_b16,localisation,auc,primary,integrated_gradients,IG,0.53121,4.0,5,0.25,False,False,centred_gaussian@s100,-0.1747,-6.69427,False,True
+bracol,vit_b16,localisation,auc,primary,kernelshap,KernelSHAP,0.79641,3.0,5,0.5,False,False,centred_gaussian@s100,0.0905,2.36035,True,False
+bracol,vit_b16,localisation,auc,primary,lime,LIME,0.81871,2.0,5,0.75,False,False,centred_gaussian@s100,0.1128,2.94588,True,False
+bracol,vit_b16,localisation,auc,primary,vit_gradcam,Grad-CAM,0.48301,5.0,5,0.0,False,True,centred_gaussian@s100,-0.2229,-7.96507,False,True
+bracol,vit_b16,localisation,auc,corrected,attention_rollout,Attention Rollout,0.2649,3.0,5,0.5,False,False,random_uniform,0.2638,26.58344,True,False
+bracol,vit_b16,localisation,auc,corrected,integrated_gradients,IG,0.02456,4.0,5,0.25,False,False,random_uniform,0.0235,2.46971,True,False
+bracol,vit_b16,localisation,auc,corrected,kernelshap,KernelSHAP,0.28569,2.0,5,0.75,False,False,random_uniform,0.2846,9.67591,True,False
+bracol,vit_b16,localisation,auc,corrected,lime,LIME,0.29079,1.0,5,1.0,True,False,random_uniform,0.2897,9.64846,True,False
+bracol,vit_b16,localisation,auc,corrected,vit_gradcam,Grad-CAM,-0.01525,5.0,5,0.0,False,True,random_uniform,-0.0163,-1.36822,False,True
+bracol,vit_b16,localisation,pointing_game,corrected_content,attention_rollout,Attention Rollout,0.44767,4.0,5,0.25,False,False,sobel@bl7,0.1649,1.59214,False,False
+bracol,vit_b16,localisation,pointing_game,corrected_content,integrated_gradients,IG,0.66649,1.0,5,1.0,True,False,sobel@bl7,0.3837,4.07065,True,False
+bracol,vit_b16,localisation,pointing_game,corrected_content,kernelshap,KernelSHAP,0.51374,3.0,5,0.5,False,False,sobel@bl7,0.231,2.88382,True,False
+bracol,vit_b16,localisation,pointing_game,corrected_content,lime,LIME,0.56237,2.0,5,0.75,False,False,sobel@bl7,0.2796,3.90464,True,False
+bracol,vit_b16,localisation,pointing_game,corrected_content,vit_gradcam,Grad-CAM,-0.00581,5.0,5,0.0,False,True,sobel@bl7,-0.2886,-4.12436,False,True
+bracol,vit_b16,localisation,attribution_localisation,corrected_content,attention_rollout,Attention Rollout,0.04133,4.0,5,0.25,False,False,sobel,0.0164,1.66549,False,False
+bracol,vit_b16,localisation,attribution_localisation,corrected_content,integrated_gradients,IG,0.20652,1.0,5,1.0,True,False,sobel,0.1815,5.28196,True,False
+bracol,vit_b16,localisation,attribution_localisation,corrected_content,kernelshap,KernelSHAP,0.05431,3.0,5,0.5,False,False,sobel,0.0293,1.78903,True,False
+bracol,vit_b16,localisation,attribution_localisation,corrected_content,lime,LIME,0.12779,2.0,5,0.75,False,False,sobel,0.1028,2.45268,True,False
+bracol,vit_b16,localisation,attribution_localisation,corrected_content,vit_gradcam,Grad-CAM,-0.00927,5.0,5,0.0,False,True,sobel,-0.0342,-1.30794,False,True
+bracol,vit_b16,localisation,top_k_intersection,corrected_content,attention_rollout,Attention Rollout,0.30996,3.0,5,0.5,False,False,sobel@bl7,0.0555,0.96995,False,False
+bracol,vit_b16,localisation,top_k_intersection,corrected_content,integrated_gradients,IG,0.28759,4.0,5,0.25,False,False,sobel@bl7,0.0331,0.86042,False,False
+bracol,vit_b16,localisation,top_k_intersection,corrected_content,kernelshap,KernelSHAP,0.35297,2.0,5,0.75,False,False,sobel@bl7,0.0985,1.71228,False,False
+bracol,vit_b16,localisation,top_k_intersection,corrected_content,lime,LIME,0.40562,1.0,5,1.0,True,False,sobel@bl7,0.1511,2.8837,True,False
+bracol,vit_b16,localisation,top_k_intersection,corrected_content,vit_gradcam,Grad-CAM,-0.00076,5.0,5,0.0,False,True,sobel@bl7,-0.2553,-6.25485,False,True
+bracol,vit_b16,localisation,relevance_rank_accuracy,corrected_content,attention_rollout,Attention Rollout,0.32456,2.0,5,0.75,False,False,sobel@bl7,0.1091,2.27849,True,False
+bracol,vit_b16,localisation,relevance_rank_accuracy,corrected_content,integrated_gradients,IG,0.23518,4.0,5,0.25,False,False,sobel@bl7,0.0197,0.5763,False,False
+bracol,vit_b16,localisation,relevance_rank_accuracy,corrected_content,kernelshap,KernelSHAP,0.31793,3.0,5,0.5,False,False,sobel@bl7,0.1024,2.03554,True,False
+bracol,vit_b16,localisation,relevance_rank_accuracy,corrected_content,lime,LIME,0.35015,1.0,5,1.0,True,False,sobel@bl7,0.1347,2.89964,True,False
+bracol,vit_b16,localisation,relevance_rank_accuracy,corrected_content,vit_gradcam,Grad-CAM,-0.00171,5.0,5,0.0,False,True,sobel@bl7,-0.2172,-6.77885,False,True
+bracol,vit_b16,localisation,relevance_mass_accuracy,corrected_content,attention_rollout,Attention Rollout,0.04133,3.0,5,0.5,False,False,sobel,0.0164,1.66549,False,False
+bracol,vit_b16,localisation,relevance_mass_accuracy,corrected_content,integrated_gradients,IG,9.26176,1.0,5,1.0,True,False,sobel,9.2368,1.23763,False,False
+bracol,vit_b16,localisation,relevance_mass_accuracy,corrected_content,kernelshap,KernelSHAP,-0.03406,5.0,5,0.0,False,False,sobel,-0.059,-0.26959,False,True
+bracol,vit_b16,localisation,relevance_mass_accuracy,corrected_content,lime,LIME,0.16489,2.0,5,0.75,False,False,sobel,0.1399,1.83598,True,False
+bracol,vit_b16,localisation,relevance_mass_accuracy,corrected_content,vit_gradcam,Grad-CAM,-0.00927,4.0,5,0.25,False,True,sobel,-0.0342,-1.30794,False,True
+bracol,vit_b16,localisation,auc,corrected_content,attention_rollout,Attention Rollout,0.2649,3.0,5,0.5,False,False,sobel@bl7,0.0509,2.06124,True,False
+bracol,vit_b16,localisation,auc,corrected_content,integrated_gradients,IG,0.02456,4.0,5,0.25,False,False,sobel@bl7,-0.1895,-8.00474,False,True
+bracol,vit_b16,localisation,auc,corrected_content,kernelshap,KernelSHAP,0.28569,2.0,5,0.75,False,False,sobel@bl7,0.0716,2.01777,True,False
+bracol,vit_b16,localisation,auc,corrected_content,lime,LIME,0.29079,1.0,5,1.0,True,False,sobel@bl7,0.0767,2.30394,True,False
+bracol,vit_b16,localisation,auc,corrected_content,vit_gradcam,Grad-CAM,-0.01525,5.0,5,0.0,False,True,sobel@bl7,-0.2293,-9.172,False,True
+carrotweeds,resnet50,faithfulness,faithfulness_correlation,primary,gradcam,Grad-CAM,0.0945,1.0,4,1.0,True,False,centred_gaussian@s20,0.0434,1.9668,True,False
+carrotweeds,resnet50,faithfulness,faithfulness_correlation,primary,integrated_gradients,IG,0.0119,4.0,4,0.0,False,False,centred_gaussian@s20,-0.0392,-1.40204,False,True
+carrotweeds,resnet50,faithfulness,faithfulness_correlation,primary,kernelshap,KernelSHAP,0.04665,2.0,4,0.66667,False,False,centred_gaussian@s20,-0.0045,-0.19754,False,True
+carrotweeds,resnet50,faithfulness,faithfulness_correlation,primary,lime,LIME,0.04529,3.0,4,0.33333,False,False,centred_gaussian@s20,-0.0059,-0.22876,False,True
+carrotweeds,resnet50,faithfulness,pixel_flipping,primary,gradcam,Grad-CAM,-0.48636,4.0,4,0.0,False,False,random_uniform,-0.2274,-8.89629,False,True
+carrotweeds,resnet50,faithfulness,pixel_flipping,primary,integrated_gradients,IG,-0.21281,1.0,4,1.0,True,False,random_uniform,0.0461,4.26208,True,False
+carrotweeds,resnet50,faithfulness,pixel_flipping,primary,kernelshap,KernelSHAP,-0.41868,3.0,4,0.33333,False,False,random_uniform,-0.1598,-5.67406,False,True
+carrotweeds,resnet50,faithfulness,pixel_flipping,primary,lime,LIME,-0.39719,2.0,4,0.66667,False,False,random_uniform,-0.1383,-4.75141,False,True
+carrotweeds,resnet50,faithfulness,monotonicity,primary,gradcam,Grad-CAM,0.66811,1.0,4,1.0,True,False,dataset_mean,-0.0443,-2.50586,False,True
+carrotweeds,resnet50,faithfulness,monotonicity,primary,integrated_gradients,IG,0.37234,2.0,4,0.66667,False,False,dataset_mean,-0.34,-9.56784,False,True
+carrotweeds,resnet50,faithfulness,monotonicity,primary,kernelshap,KernelSHAP,0.28931,3.0,4,0.33333,False,False,dataset_mean,-0.423,-17.65879,False,True
+carrotweeds,resnet50,faithfulness,monotonicity,primary,lime,LIME,0.28314,4.0,4,0.0,False,False,dataset_mean,-0.4292,-14.81042,False,True
+carrotweeds,resnet50,robustness,max_sensitivity,primary,gradcam,Grad-CAM,-0.5347,1.0,4,1.0,True,False,centred_gaussian@s100,-0.5347,-12.97848,False,True
+carrotweeds,resnet50,robustness,max_sensitivity,primary,integrated_gradients,IG,-1.48397,2.0,4,0.66667,False,False,centred_gaussian@s100,-1.484,-39.76268,False,True
+carrotweeds,resnet50,robustness,max_sensitivity,primary,kernelshap,KernelSHAP,-2.5347,3.0,4,0.33333,False,False,centred_gaussian@s100,-2.5347,-12.71079,False,True
+carrotweeds,resnet50,robustness,max_sensitivity,primary,lime,LIME,-3.59166,4.0,4,0.0,False,False,centred_gaussian@s100,-3.5917,-6.94493,False,True
+carrotweeds,resnet50,complexity,sparseness,primary,gradcam,Grad-CAM,0.62896,1.0,4,1.0,True,False,centred_gaussian@s20,-0.2709,-23.54608,False,True
+carrotweeds,resnet50,complexity,sparseness,primary,integrated_gradients,IG,0.60415,2.0,4,0.66667,False,False,centred_gaussian@s20,-0.2957,-62.99696,False,True
+carrotweeds,resnet50,complexity,sparseness,primary,kernelshap,KernelSHAP,0.45529,4.0,4,0.0,False,False,centred_gaussian@s20,-0.4445,-76.08908,False,True
+carrotweeds,resnet50,complexity,sparseness,primary,lime,LIME,0.58338,3.0,4,0.33333,False,False,centred_gaussian@s20,-0.3164,-39.24962,False,True
+carrotweeds,resnet50,complexity,complexity,primary,gradcam,Grad-CAM,-10.0762,1.0,4,1.0,True,False,centred_gaussian@s20,-1.2469,-46.11177,False,True
+carrotweeds,resnet50,complexity,complexity,primary,integrated_gradients,IG,-10.13194,2.0,4,0.66667,False,False,centred_gaussian@s20,-1.3026,-83.70807,False,True
+carrotweeds,resnet50,complexity,complexity,primary,kernelshap,KernelSHAP,-10.45549,4.0,4,0.0,False,False,centred_gaussian@s20,-1.6262,-151.77867,False,True
+carrotweeds,resnet50,complexity,complexity,primary,lime,LIME,-10.16604,3.0,4,0.33333,False,False,centred_gaussian@s20,-1.3367,-56.16146,False,True
+carrotweeds,resnet50,complexity,effective_complexity,primary,gradcam,Grad-CAM,-50132.64,3.0,4,0.33333,False,False,centred_gaussian@s20,-21164.64,-4060.76006,False,True
+carrotweeds,resnet50,complexity,effective_complexity,primary,integrated_gradients,IG,-50021.53,2.0,4,0.66667,False,False,centred_gaussian@s20,-21053.53,-2369.36153,False,True
+carrotweeds,resnet50,complexity,effective_complexity,primary,kernelshap,KernelSHAP,-50176.0,4.0,4,0.0,False,False,centred_gaussian@s20,-21208.0,,False,True
+carrotweeds,resnet50,complexity,effective_complexity,primary,lime,LIME,-43270.76,1.0,4,1.0,True,False,centred_gaussian@s20,-14302.76,-41.50405,False,True
+carrotweeds,resnet50,randomisation,mprt,primary,gradcam,Grad-CAM,-0.06486,1.0,3,1.0,True,False,centred_gaussian@s100,0.9351,17.13694,True,False
+carrotweeds,resnet50,randomisation,mprt,primary,integrated_gradients,IG,-0.18974,2.0,3,0.5,False,False,centred_gaussian@s100,0.8103,82.9341,True,False
+carrotweeds,resnet50,randomisation,mprt,primary,kernelshap,KernelSHAP,-0.22304,3.0,3,0.0,False,False,centred_gaussian@s100,0.777,22.56178,True,False
+carrotweeds,resnet50,randomisation,random_logit,primary,integrated_gradients,IG,-0.48289,3.0,3,0.0,False,False,random_uniform@img,0.5171,31.97211,True,False
+carrotweeds,resnet50,randomisation,random_logit,primary,kernelshap,KernelSHAP,0.03812,1.0,3,1.0,True,False,random_uniform@img,1.0381,107.65481,True,False
+carrotweeds,resnet50,randomisation,random_logit,primary,lime,LIME,-0.02056,2.0,3,0.5,False,False,random_uniform@img,0.9794,74.40403,True,False
+carrotweeds,resnet50,axiomatic,completeness,primary,gradcam,Grad-CAM,-979.10525,2.0,4,0.66667,False,False,centred_gaussian@s20,-498.0856,-16.82234,False,True
+carrotweeds,resnet50,axiomatic,completeness,primary,integrated_gradients,IG,-0.37373,1.0,4,1.0,True,False,centred_gaussian@s20,480.6459,13.10771,True,False
+carrotweeds,resnet50,axiomatic,completeness,primary,kernelshap,KernelSHAP,-4837.35115,3.0,4,0.33333,False,False,centred_gaussian@s20,-4356.3315,-17.23086,False,True
+carrotweeds,resnet50,axiomatic,completeness,primary,lime,LIME,-5226.04895,4.0,4,0.0,False,False,centred_gaussian@s20,-4745.0293,-13.1771,False,True
+carrotweeds,resnet50,axiomatic,input_invariance,primary,gradcam,Grad-CAM,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+carrotweeds,resnet50,axiomatic,input_invariance,primary,integrated_gradients,IG,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+carrotweeds,resnet50,axiomatic,input_invariance,primary,kernelshap,KernelSHAP,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+carrotweeds,resnet50,axiomatic,input_invariance,primary,lime,LIME,0.0,2.5,4,0.5,True,False,centred_gaussian@s100,-1.0,,False,True
+carrotweeds,resnet50,localisation,pointing_game,primary,gradcam,Grad-CAM,0.875,3.0,4,0.33333,False,False,constant,-0.125,-5.15789,False,True
+carrotweeds,resnet50,localisation,pointing_game,primary,integrated_gradients,IG,0.835,4.0,4,0.0,False,False,constant,-0.165,-6.468,False,True
+carrotweeds,resnet50,localisation,pointing_game,primary,kernelshap,KernelSHAP,0.905,2.0,4,0.66667,False,False,constant,-0.095,-4.38118,False,True
+carrotweeds,resnet50,localisation,pointing_game,primary,lime,LIME,0.95,1.0,4,1.0,True,False,constant,-0.05,-3.26667,False,True
+carrotweeds,resnet50,localisation,pointing_game,corrected,gradcam,Grad-CAM,0.14595,2.0,4,0.66667,False,False,constant,0.146,7.3,True,False
+carrotweeds,resnet50,localisation,pointing_game,corrected,integrated_gradients,IG,0.16683,1.0,4,1.0,True,False,constant,0.1668,7.71057,True,False
+carrotweeds,resnet50,localisation,pointing_game,corrected,kernelshap,KernelSHAP,0.04241,4.0,4,0.0,False,False,constant,0.0424,2.60106,True,False
+carrotweeds,resnet50,localisation,pointing_game,corrected,lime,LIME,0.05372,3.0,4,0.33333,False,False,constant,0.0537,4.18497,True,False
+carrotweeds,resnet50,localisation,attribution_localisation,primary,gradcam,Grad-CAM,0.63135,1.0,4,1.0,True,False,centred_gaussian@s20,-0.2073,-13.38741,False,True
+carrotweeds,resnet50,localisation,attribution_localisation,primary,integrated_gradients,IG,0.45695,3.0,4,0.33333,False,False,centred_gaussian@s20,-0.3817,-22.94883,False,True
+carrotweeds,resnet50,localisation,attribution_localisation,primary,kernelshap,KernelSHAP,0.42532,4.0,4,0.0,False,False,centred_gaussian@s20,-0.4133,-23.51431,False,True
+carrotweeds,resnet50,localisation,attribution_localisation,primary,lime,LIME,0.52655,2.0,4,0.66667,False,False,centred_gaussian@s20,-0.3121,-17.40302,False,True
+carrotweeds,resnet50,localisation,attribution_localisation,corrected,gradcam,Grad-CAM,0.07052,2.0,4,0.66667,False,False,centred_gaussian@s20,0.0705,4.18727,True,False
+carrotweeds,resnet50,localisation,attribution_localisation,corrected,integrated_gradients,IG,0.03116,4.0,4,0.0,False,False,centred_gaussian@s20,0.0312,1.83916,False,False
+carrotweeds,resnet50,localisation,attribution_localisation,corrected,kernelshap,KernelSHAP,0.03621,3.0,4,0.33333,False,False,centred_gaussian@s20,0.0362,2.04473,True,False
+carrotweeds,resnet50,localisation,attribution_localisation,corrected,lime,LIME,0.07586,1.0,4,1.0,True,False,centred_gaussian@s20,0.0759,4.06459,True,False
+carrotweeds,resnet50,localisation,top_k_intersection,primary,gradcam,Grad-CAM,0.86939,1.0,4,1.0,True,False,centred_gaussian@s100,-0.0289,-1.20905,False,True
+carrotweeds,resnet50,localisation,top_k_intersection,primary,integrated_gradients,IG,0.63451,4.0,4,0.0,False,False,centred_gaussian@s100,-0.2638,-13.15644,False,True
+carrotweeds,resnet50,localisation,top_k_intersection,primary,kernelshap,KernelSHAP,0.74101,3.0,4,0.33333,False,False,centred_gaussian@s100,-0.1573,-5.50059,False,True
+carrotweeds,resnet50,localisation,top_k_intersection,primary,lime,LIME,0.82433,2.0,4,0.66667,False,False,centred_gaussian@s100,-0.0739,-2.71498,False,True
+carrotweeds,resnet50,localisation,top_k_intersection,corrected,gradcam,Grad-CAM,0.12633,3.0,4,0.33333,False,False,constant,0.1263,5.61333,True,False
+carrotweeds,resnet50,localisation,top_k_intersection,corrected,integrated_gradients,IG,0.07837,4.0,4,0.0,False,False,constant,0.0784,5.44908,True,False
+carrotweeds,resnet50,localisation,top_k_intersection,corrected,kernelshap,KernelSHAP,0.13329,2.0,4,0.66667,False,False,constant,0.1333,6.16198,True,False
+carrotweeds,resnet50,localisation,top_k_intersection,corrected,lime,LIME,0.17506,1.0,4,1.0,True,False,constant,0.1751,7.85346,True,False
+carrotweeds,resnet50,localisation,relevance_rank_accuracy,primary,gradcam,Grad-CAM,0.6744,1.0,4,1.0,True,False,centred_gaussian@s100,-0.0211,-1.37395,False,True
+carrotweeds,resnet50,localisation,relevance_rank_accuracy,primary,integrated_gradients,IG,0.38478,4.0,4,0.0,False,False,centred_gaussian@s100,-0.3107,-21.71023,False,True
+carrotweeds,resnet50,localisation,relevance_rank_accuracy,primary,kernelshap,KernelSHAP,0.47783,3.0,4,0.33333,False,False,centred_gaussian@s100,-0.2177,-12.56825,False,True
+carrotweeds,resnet50,localisation,relevance_rank_accuracy,primary,lime,LIME,0.52706,2.0,4,0.66667,False,False,centred_gaussian@s100,-0.1684,-9.16844,False,True
+carrotweeds,resnet50,localisation,relevance_rank_accuracy,corrected,gradcam,Grad-CAM,0.09744,1.0,4,1.0,True,False,dataset_mean,0.0974,6.69839,True,False
+carrotweeds,resnet50,localisation,relevance_rank_accuracy,corrected,integrated_gradients,IG,0.01772,4.0,4,0.0,False,False,dataset_mean,0.0177,1.33431,False,False
+carrotweeds,resnet50,localisation,relevance_rank_accuracy,corrected,kernelshap,KernelSHAP,0.05584,3.0,4,0.33333,False,False,dataset_mean,0.0558,3.70112,True,False
+carrotweeds,resnet50,localisation,relevance_rank_accuracy,corrected,lime,LIME,0.08266,2.0,4,0.66667,False,False,dataset_mean,0.0827,4.97978,True,False
+carrotweeds,resnet50,localisation,relevance_mass_accuracy,primary,gradcam,Grad-CAM,0.65084,3.0,4,0.33333,False,False,centred_gaussian@s20,-0.1878,-9.45027,False,True
+carrotweeds,resnet50,localisation,relevance_mass_accuracy,primary,integrated_gradients,IG,-10.34116,4.0,4,0.0,False,False,centred_gaussian@s20,-11.1798,-1.29977,False,True
+carrotweeds,resnet50,localisation,relevance_mass_accuracy,primary,kernelshap,KernelSHAP,3.9127,1.0,4,1.0,True,False,centred_gaussian@s20,3.074,1.23059,False,False
+carrotweeds,resnet50,localisation,relevance_mass_accuracy,primary,lime,LIME,0.68349,2.0,4,0.66667,False,False,centred_gaussian@s20,-0.1552,-2.86568,False,True
+carrotweeds,resnet50,localisation,relevance_mass_accuracy,corrected,gradcam,Grad-CAM,0.08445,3.0,4,0.33333,False,False,centred_gaussian@s20,0.0844,3.95278,True,False
+carrotweeds,resnet50,localisation,relevance_mass_accuracy,corrected,integrated_gradients,IG,-4.91519,4.0,4,0.0,False,False,centred_gaussian@s20,-4.9152,-1.22101,False,True
+carrotweeds,resnet50,localisation,relevance_mass_accuracy,corrected,kernelshap,KernelSHAP,2.31437,1.0,4,1.0,True,False,centred_gaussian@s20,2.3144,1.26414,False,False
+carrotweeds,resnet50,localisation,relevance_mass_accuracy,corrected,lime,LIME,0.18474,2.0,4,0.66667,False,False,centred_gaussian@s20,0.1847,3.96725,True,False
+carrotweeds,resnet50,localisation,auc,primary,gradcam,Grad-CAM,0.84111,1.0,4,1.0,True,False,centred_gaussian@s100,-0.0147,-1.07507,False,True
+carrotweeds,resnet50,localisation,auc,primary,integrated_gradients,IG,0.50222,4.0,4,0.0,False,False,centred_gaussian@s100,-0.3536,-34.22499,False,True
+carrotweeds,resnet50,localisation,auc,primary,kernelshap,KernelSHAP,0.64995,3.0,4,0.33333,False,False,centred_gaussian@s100,-0.2058,-15.39573,False,True
+carrotweeds,resnet50,localisation,auc,primary,lime,LIME,0.68416,2.0,4,0.66667,False,False,centred_gaussian@s100,-0.1716,-11.02741,False,True
+carrotweeds,resnet50,localisation,auc,corrected,gradcam,Grad-CAM,0.07722,1.0,4,1.0,True,False,constant,0.0772,8.8746,True,False
+carrotweeds,resnet50,localisation,auc,corrected,integrated_gradients,IG,0.00067,4.0,4,0.0,False,False,constant,0.0007,3.04889,True,False
+carrotweeds,resnet50,localisation,auc,corrected,kernelshap,KernelSHAP,0.04665,3.0,4,0.33333,False,False,constant,0.0467,7.72422,True,False
+carrotweeds,resnet50,localisation,auc,corrected,lime,LIME,0.06947,2.0,4,0.66667,False,False,constant,0.0695,9.39448,True,False
+carrotweeds,resnet50,localisation,pointing_game,corrected_content,gradcam,Grad-CAM,0.14595,2.0,4,0.66667,False,False,excess_green@bl7,-0.1776,-6.32902,False,True
+carrotweeds,resnet50,localisation,pointing_game,corrected_content,integrated_gradients,IG,0.16683,1.0,4,1.0,True,False,excess_green@bl7,-0.1568,-5.89881,False,True
+carrotweeds,resnet50,localisation,pointing_game,corrected_content,kernelshap,KernelSHAP,0.04241,4.0,4,0.0,False,False,excess_green@bl7,-0.2812,-11.98157,False,True
+carrotweeds,resnet50,localisation,pointing_game,corrected_content,lime,LIME,0.05372,3.0,4,0.33333,False,False,excess_green@bl7,-0.2699,-11.83454,False,True
+carrotweeds,resnet50,localisation,attribution_localisation,corrected_content,gradcam,Grad-CAM,0.07052,2.0,4,0.66667,False,False,excess_green,-0.0784,-6.82951,False,True
+carrotweeds,resnet50,localisation,attribution_localisation,corrected_content,integrated_gradients,IG,0.03116,4.0,4,0.0,False,False,excess_green,-0.1178,-12.1201,False,True
+carrotweeds,resnet50,localisation,attribution_localisation,corrected_content,kernelshap,KernelSHAP,0.03621,3.0,4,0.33333,False,False,excess_green,-0.1128,-12.28267,False,True
+carrotweeds,resnet50,localisation,attribution_localisation,corrected_content,lime,LIME,0.07586,1.0,4,1.0,True,False,excess_green,-0.0731,-7.52105,False,True
+carrotweeds,resnet50,localisation,top_k_intersection,corrected_content,gradcam,Grad-CAM,0.12633,3.0,4,0.33333,False,False,excess_green@bl7,-0.1896,-8.42667,False,True
+carrotweeds,resnet50,localisation,top_k_intersection,corrected_content,integrated_gradients,IG,0.07837,4.0,4,0.0,False,False,excess_green@bl7,-0.2375,-13.33811,False,True
+carrotweeds,resnet50,localisation,top_k_intersection,corrected_content,kernelshap,KernelSHAP,0.13329,2.0,4,0.66667,False,False,excess_green@bl7,-0.1826,-8.52133,False,True
+carrotweeds,resnet50,localisation,top_k_intersection,corrected_content,lime,LIME,0.17506,1.0,4,1.0,True,False,excess_green@bl7,-0.1408,-6.73915,False,True
+carrotweeds,resnet50,localisation,relevance_rank_accuracy,corrected_content,gradcam,Grad-CAM,0.09744,1.0,4,1.0,True,False,excess_green@bl7,-0.1508,-10.78715,False,True
+carrotweeds,resnet50,localisation,relevance_rank_accuracy,corrected_content,integrated_gradients,IG,0.01772,4.0,4,0.0,False,False,excess_green@bl7,-0.2305,-21.72019,False,True
+carrotweeds,resnet50,localisation,relevance_rank_accuracy,corrected_content,kernelshap,KernelSHAP,0.05584,3.0,4,0.33333,False,False,excess_green@bl7,-0.1924,-15.87806,False,True
+carrotweeds,resnet50,localisation,relevance_rank_accuracy,corrected_content,lime,LIME,0.08266,2.0,4,0.66667,False,False,excess_green@bl7,-0.1656,-14.55498,False,True
+carrotweeds,resnet50,localisation,relevance_mass_accuracy,corrected_content,gradcam,Grad-CAM,0.08445,3.0,4,0.33333,False,False,excess_green,-0.0645,-4.18609,False,True
+carrotweeds,resnet50,localisation,relevance_mass_accuracy,corrected_content,integrated_gradients,IG,-4.91519,4.0,4,0.0,False,False,excess_green,-5.0642,-1.25849,False,True
+carrotweeds,resnet50,localisation,relevance_mass_accuracy,corrected_content,kernelshap,KernelSHAP,2.31437,1.0,4,1.0,True,False,excess_green,2.1654,1.18558,False,False
+carrotweeds,resnet50,localisation,relevance_mass_accuracy,corrected_content,lime,LIME,0.18474,2.0,4,0.66667,False,False,excess_green,0.0358,0.91663,False,False
+carrotweeds,resnet50,localisation,auc,corrected_content,gradcam,Grad-CAM,0.07722,1.0,4,1.0,True,False,excess_green@bl7,-0.1076,-9.24982,False,True
+carrotweeds,resnet50,localisation,auc,corrected_content,integrated_gradients,IG,0.00067,4.0,4,0.0,False,False,excess_green@bl7,-0.1841,-25.86638,False,True
+carrotweeds,resnet50,localisation,auc,corrected_content,kernelshap,KernelSHAP,0.04665,3.0,4,0.33333,False,False,excess_green@bl7,-0.1381,-14.63114,False,True
+carrotweeds,resnet50,localisation,auc,corrected_content,lime,LIME,0.06947,2.0,4,0.66667,False,False,excess_green@bl7,-0.1153,-12.02064,False,True
+carrotweeds,vit_b16,faithfulness,faithfulness_correlation,primary,attention_rollout,Attention Rollout,0.02685,3.0,5,0.5,False,False,centred_gaussian@s70,-0.0128,-0.5304,False,True
+carrotweeds,vit_b16,faithfulness,faithfulness_correlation,primary,integrated_gradients,IG,0.12662,1.0,5,1.0,True,False,centred_gaussian@s70,0.087,3.15486,True,False
+carrotweeds,vit_b16,faithfulness,faithfulness_correlation,primary,kernelshap,KernelSHAP,0.02125,4.0,5,0.25,False,False,centred_gaussian@s70,-0.0184,-0.79699,False,True
+carrotweeds,vit_b16,faithfulness,faithfulness_correlation,primary,lime,LIME,0.01308,5.0,5,0.0,False,False,centred_gaussian@s70,-0.0266,-1.12362,False,True
+carrotweeds,vit_b16,faithfulness,faithfulness_correlation,primary,vit_gradcam,Grad-CAM,0.03818,2.0,5,0.75,False,True,centred_gaussian@s70,-0.0358,-0.87165,False,True
+carrotweeds,vit_b16,faithfulness,pixel_flipping,primary,attention_rollout,Attention Rollout,-0.57129,2.0,5,0.75,False,False,random_uniform,-0.3854,-12.10551,False,True
+carrotweeds,vit_b16,faithfulness,pixel_flipping,primary,integrated_gradients,IG,-0.13353,1.0,5,1.0,True,False,random_uniform,0.0524,6.69081,True,False
+carrotweeds,vit_b16,faithfulness,pixel_flipping,primary,kernelshap,KernelSHAP,-0.58389,4.0,5,0.25,False,False,random_uniform,-0.398,-11.96442,False,True
+carrotweeds,vit_b16,faithfulness,pixel_flipping,primary,lime,LIME,-0.57904,3.0,5,0.5,False,False,random_uniform,-0.3931,-11.70936,False,True
+carrotweeds,vit_b16,faithfulness,pixel_flipping,primary,vit_gradcam,Grad-CAM,-0.7094,5.0,5,0.0,False,True,random_uniform,-0.5235,-16.41696,False,True
+carrotweeds,vit_b16,faithfulness,monotonicity,primary,attention_rollout,Attention Rollout,0.37528,2.0,5,0.75,False,False,centred_gaussian@s70,-0.0969,-2.75652,False,True
+carrotweeds,vit_b16,faithfulness,monotonicity,primary,integrated_gradients,IG,0.62852,1.0,5,1.0,True,False,centred_gaussian@s70,0.1563,4.9173,True,False
+carrotweeds,vit_b16,faithfulness,monotonicity,primary,kernelshap,KernelSHAP,0.12011,4.0,5,0.25,False,False,centred_gaussian@s70,-0.3521,-10.74111,False,True
+carrotweeds,vit_b16,faithfulness,monotonicity,primary,lime,LIME,0.2564,3.0,5,0.5,False,False,centred_gaussian@s70,-0.2158,-6.66091,False,True
+carrotweeds,vit_b16,faithfulness,monotonicity,primary,vit_gradcam,Grad-CAM,0.08373,5.0,5,0.0,False,True,centred_gaussian@s70,-0.3879,-6.15615,False,True
+carrotweeds,vit_b16,robustness,max_sensitivity,primary,attention_rollout,Attention Rollout,-0.08686,1.0,5,1.0,True,False,centred_gaussian@s100,-0.0869,-27.92197,False,True
+carrotweeds,vit_b16,robustness,max_sensitivity,primary,integrated_gradients,IG,-0.42617,2.0,5,0.75,False,False,centred_gaussian@s100,-0.4262,-26.7741,False,True
+carrotweeds,vit_b16,robustness,max_sensitivity,primary,kernelshap,KernelSHAP,-2.24422,3.0,5,0.5,False,False,centred_gaussian@s100,-2.2442,-9.87569,False,True
+carrotweeds,vit_b16,robustness,max_sensitivity,primary,lime,LIME,-3.90711,4.0,5,0.25,False,False,centred_gaussian@s100,-3.9071,-4.53856,False,True
+carrotweeds,vit_b16,robustness,max_sensitivity,primary,vit_gradcam,Grad-CAM,-inf,5.0,5,0.0,False,True,centred_gaussian@s100,-1.0644,-4.40132,False,True
+carrotweeds,vit_b16,complexity,sparseness,primary,attention_rollout,Attention Rollout,0.3493,5.0,5,0.0,False,False,centred_gaussian@s20,-0.5505,-75.98451,False,True
+carrotweeds,vit_b16,complexity,sparseness,primary,integrated_gradients,IG,0.64987,1.0,5,1.0,True,False,centred_gaussian@s20,-0.2499,-72.03,False,True
+carrotweeds,vit_b16,complexity,sparseness,primary,kernelshap,KernelSHAP,0.44733,3.0,5,0.5,False,False,centred_gaussian@s20,-0.4525,-81.36697,False,True
+carrotweeds,vit_b16,complexity,sparseness,primary,lime,LIME,0.58743,2.0,5,0.75,False,False,centred_gaussian@s20,-0.3124,-38.14978,False,True
+carrotweeds,vit_b16,complexity,sparseness,primary,vit_gradcam,Grad-CAM,0.39369,4.0,5,0.25,False,True,centred_gaussian@s20,-0.5061,-11.60861,False,True
+carrotweeds,vit_b16,complexity,complexity,primary,attention_rollout,Attention Rollout,-10.59235,5.0,5,0.0,False,False,centred_gaussian@s20,-1.763,-165.33397,False,True
+carrotweeds,vit_b16,complexity,complexity,primary,integrated_gradients,IG,-9.94866,2.0,5,0.75,False,False,centred_gaussian@s20,-1.1193,-77.1117,False,True
+carrotweeds,vit_b16,complexity,complexity,primary,kernelshap,KernelSHAP,-10.46589,4.0,5,0.25,False,False,centred_gaussian@s20,-1.6365,-151.29906,False,True
+carrotweeds,vit_b16,complexity,complexity,primary,lime,LIME,-10.15126,3.0,5,0.5,False,False,centred_gaussian@s20,-1.3219,-57.44843,False,True
+carrotweeds,vit_b16,complexity,complexity,primary,vit_gradcam,Grad-CAM,-8.71669,1.0,5,1.0,True,True,centred_gaussian@s20,0.1127,0.59404,False,False
+carrotweeds,vit_b16,complexity,effective_complexity,primary,attention_rollout,Attention Rollout,-50176.0,4.5,5,0.125,False,False,centred_gaussian@s20,-21208.0,,False,True
+carrotweeds,vit_b16,complexity,effective_complexity,primary,integrated_gradients,IG,-49941.6,3.0,5,0.5,False,False,centred_gaussian@s20,-20973.6,-2316.59107,False,True
+carrotweeds,vit_b16,complexity,effective_complexity,primary,kernelshap,KernelSHAP,-50176.0,4.5,5,0.125,False,False,centred_gaussian@s20,-21208.0,,False,True
+carrotweeds,vit_b16,complexity,effective_complexity,primary,lime,LIME,-43892.14,2.0,5,0.75,False,False,centred_gaussian@s20,-14924.14,-44.29963,False,True
+carrotweeds,vit_b16,complexity,effective_complexity,primary,vit_gradcam,Grad-CAM,-9465.13,1.0,5,1.0,True,True,centred_gaussian@s20,19502.87,12.27531,True,False
+carrotweeds,vit_b16,randomisation,mprt,primary,attention_rollout,Attention Rollout,-0.09121,3.0,5,0.5,False,False,centred_gaussian@s100,0.9088,37.93925,True,False
+carrotweeds,vit_b16,randomisation,mprt,primary,integrated_gradients,IG,-0.11741,5.0,5,0.0,False,False,centred_gaussian@s100,0.8826,74.24446,True,False
+carrotweeds,vit_b16,randomisation,mprt,primary,kernelshap,KernelSHAP,-0.07754,2.0,5,0.75,False,False,centred_gaussian@s100,0.9225,29.3047,True,False
+carrotweeds,vit_b16,randomisation,mprt,primary,lime,LIME,-0.11271,4.0,5,0.25,False,False,centred_gaussian@s100,0.8873,16.90917,True,False
+carrotweeds,vit_b16,randomisation,mprt,primary,vit_gradcam,Grad-CAM,0.04014,1.0,5,1.0,True,True,centred_gaussian@s100,1.0401,31.70445,True,False
+carrotweeds,vit_b16,randomisation,random_logit,primary,attention_rollout,Attention Rollout,-0.60838,3.0,4,0.33333,False,False,random_uniform@img,0.3916,15.52146,True,False
+carrotweeds,vit_b16,randomisation,random_logit,primary,integrated_gradients,IG,-0.76978,4.0,4,0.0,False,False,random_uniform@img,0.2302,21.13311,True,False
+carrotweeds,vit_b16,randomisation,random_logit,primary,kernelshap,KernelSHAP,-0.03607,1.0,4,1.0,True,False,random_uniform@img,0.9639,69.7138,True,False
+carrotweeds,vit_b16,randomisation,random_logit,primary,lime,LIME,-0.10784,2.0,4,0.66667,False,False,random_uniform@img,0.8922,73.47529,True,False
+carrotweeds,vit_b16,axiomatic,completeness,primary,attention_rollout,Attention Rollout,-47.78171,3.0,5,0.5,False,False,centred_gaussian@s20,721.2077,2.90404,True,False
+carrotweeds,vit_b16,axiomatic,completeness,primary,integrated_gradients,IG,-0.00382,1.0,5,1.0,True,False,centred_gaussian@s20,768.9856,2.91259,True,False
+carrotweeds,vit_b16,axiomatic,completeness,primary,kernelshap,KernelSHAP,-6155.65219,5.0,5,0.0,False,False,centred_gaussian@s20,-5386.6628,-6.89422,False,True
+carrotweeds,vit_b16,axiomatic,completeness,primary,lime,LIME,-4418.06173,4.0,5,0.25,False,False,centred_gaussian@s20,-3649.0723,-8.29817,False,True
+carrotweeds,vit_b16,axiomatic,completeness,primary,vit_gradcam,Grad-CAM,-5.70701,2.0,5,0.75,False,True,centred_gaussian@s20,763.2824,2.91005,True,False
+carrotweeds,vit_b16,axiomatic,input_invariance,primary,attention_rollout,Attention Rollout,0.0,3.5,5,0.375,False,False,centred_gaussian@s100,-1.0,,False,True
+carrotweeds,vit_b16,axiomatic,input_invariance,primary,integrated_gradients,IG,0.0,3.5,5,0.375,False,False,centred_gaussian@s100,-1.0,,False,True
+carrotweeds,vit_b16,axiomatic,input_invariance,primary,kernelshap,KernelSHAP,0.0,3.5,5,0.375,False,False,centred_gaussian@s100,-1.0,,False,True
+carrotweeds,vit_b16,axiomatic,input_invariance,primary,lime,LIME,0.0,3.5,5,0.375,False,False,centred_gaussian@s100,-1.0,,False,True
+carrotweeds,vit_b16,axiomatic,input_invariance,primary,vit_gradcam,Grad-CAM,0.75,1.0,5,1.0,True,True,centred_gaussian@s100,-0.25,-5.76471,False,True
+carrotweeds,vit_b16,localisation,pointing_game,primary,attention_rollout,Attention Rollout,0.78,3.0,5,0.5,False,False,constant,-0.22,-7.49913,False,True
+carrotweeds,vit_b16,localisation,pointing_game,primary,integrated_gradients,IG,0.765,4.0,5,0.25,False,False,constant,-0.235,-7.67667,False,True
+carrotweeds,vit_b16,localisation,pointing_game,primary,kernelshap,KernelSHAP,0.85,2.0,5,0.75,False,False,constant,-0.15,-6.18947,False,True
+carrotweeds,vit_b16,localisation,pointing_game,primary,lime,LIME,0.915,1.0,5,1.0,True,False,constant,-0.085,-4.44267,False,True
+carrotweeds,vit_b16,localisation,pointing_game,primary,vit_gradcam,Grad-CAM,0.715,5.0,5,0.0,False,True,constant,-0.285,-9.31,False,True
+carrotweeds,vit_b16,localisation,pointing_game,corrected,attention_rollout,Attention Rollout,0.20593,1.0,5,1.0,True,False,dataset_mean,0.2059,7.81344,True,False
+carrotweeds,vit_b16,localisation,pointing_game,corrected,integrated_gradients,IG,0.16415,2.0,5,0.75,False,False,dataset_mean,0.1641,5.37404,True,False
+carrotweeds,vit_b16,localisation,pointing_game,corrected,kernelshap,KernelSHAP,0.08342,4.0,5,0.25,False,False,dataset_mean,0.0834,3.39137,True,False
+carrotweeds,vit_b16,localisation,pointing_game,corrected,lime,LIME,0.0991,3.0,5,0.5,False,False,dataset_mean,0.0991,4.31156,True,False
+carrotweeds,vit_b16,localisation,pointing_game,corrected,vit_gradcam,Grad-CAM,0.02776,5.0,5,0.0,False,True,dataset_mean,0.0278,1.05597,False,False
+carrotweeds,vit_b16,localisation,attribution_localisation,primary,attention_rollout,Attention Rollout,0.33758,4.0,5,0.25,False,False,centred_gaussian@s20,-0.3964,-8.71502,False,True
+carrotweeds,vit_b16,localisation,attribution_localisation,primary,integrated_gradients,IG,0.4212,2.0,5,0.75,False,False,centred_gaussian@s20,-0.3127,-6.95678,False,True
+carrotweeds,vit_b16,localisation,attribution_localisation,primary,kernelshap,KernelSHAP,0.35238,3.0,5,0.5,False,False,centred_gaussian@s20,-0.3815,-9.11322,False,True
+carrotweeds,vit_b16,localisation,attribution_localisation,primary,lime,LIME,0.46584,1.0,5,1.0,True,False,centred_gaussian@s20,-0.2681,-6.03648,False,True
+carrotweeds,vit_b16,localisation,attribution_localisation,primary,vit_gradcam,Grad-CAM,0.30911,5.0,5,0.0,False,True,centred_gaussian@s20,-0.4248,-7.40425,False,True
+carrotweeds,vit_b16,localisation,attribution_localisation,corrected,attention_rollout,Attention Rollout,0.06571,3.0,5,0.5,False,False,centred_gaussian@s40,0.0657,2.09215,True,False
+carrotweeds,vit_b16,localisation,attribution_localisation,corrected,integrated_gradients,IG,0.09227,2.0,5,0.75,False,False,centred_gaussian@s40,0.0923,2.94879,True,False
+carrotweeds,vit_b16,localisation,attribution_localisation,corrected,kernelshap,KernelSHAP,0.05927,4.0,5,0.25,False,False,centred_gaussian@s40,0.0593,2.3084,True,False
+carrotweeds,vit_b16,localisation,attribution_localisation,corrected,lime,LIME,0.11256,1.0,5,1.0,True,False,centred_gaussian@s40,0.1126,3.48376,True,False
+carrotweeds,vit_b16,localisation,attribution_localisation,corrected,vit_gradcam,Grad-CAM,0.05549,5.0,5,0.0,False,True,centred_gaussian@s40,0.0555,1.85157,False,False
+carrotweeds,vit_b16,localisation,top_k_intersection,primary,attention_rollout,Attention Rollout,0.77523,2.0,5,0.75,False,False,centred_gaussian@s100,-0.123,-5.12391,False,True
+carrotweeds,vit_b16,localisation,top_k_intersection,primary,integrated_gradients,IG,0.68358,4.0,5,0.25,False,False,centred_gaussian@s100,-0.2147,-11.41959,False,True
+carrotweeds,vit_b16,localisation,top_k_intersection,primary,kernelshap,KernelSHAP,0.71533,3.0,5,0.5,False,False,centred_gaussian@s100,-0.1829,-5.42746,False,True
+carrotweeds,vit_b16,localisation,top_k_intersection,primary,lime,LIME,0.81817,1.0,5,1.0,True,False,centred_gaussian@s100,-0.0801,-2.70217,False,True
+carrotweeds,vit_b16,localisation,top_k_intersection,primary,vit_gradcam,Grad-CAM,0.4345,5.0,5,0.0,False,True,centred_gaussian@s100,-0.4638,-15.86471,False,True
+carrotweeds,vit_b16,localisation,top_k_intersection,corrected,attention_rollout,Attention Rollout,0.2109,2.0,5,0.75,False,False,dataset_mean,0.2109,10.7228,True,False
+carrotweeds,vit_b16,localisation,top_k_intersection,corrected,integrated_gradients,IG,0.14799,4.0,5,0.25,False,False,dataset_mean,0.148,8.89816,True,False
+carrotweeds,vit_b16,localisation,top_k_intersection,corrected,kernelshap,KernelSHAP,0.17441,3.0,5,0.5,False,False,dataset_mean,0.1744,7.88521,True,False
+carrotweeds,vit_b16,localisation,top_k_intersection,corrected,lime,LIME,0.22912,1.0,5,1.0,True,False,dataset_mean,0.2291,11.07364,True,False
+carrotweeds,vit_b16,localisation,top_k_intersection,corrected,vit_gradcam,Grad-CAM,0.04617,5.0,5,0.0,False,True,dataset_mean,0.0462,2.09611,True,False
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,primary,attention_rollout,Attention Rollout,0.5371,1.0,5,1.0,True,False,centred_gaussian@s100,-0.1584,-9.24,False,True
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,primary,integrated_gradients,IG,0.37965,4.0,5,0.25,False,False,centred_gaussian@s100,-0.3159,-21.09588,False,True
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,primary,kernelshap,KernelSHAP,0.40889,3.0,5,0.5,False,False,centred_gaussian@s100,-0.2866,-17.44522,False,True
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,primary,lime,LIME,0.44961,2.0,5,0.75,False,False,centred_gaussian@s100,-0.2459,-14.89842,False,True
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,primary,vit_gradcam,Grad-CAM,0.37016,5.0,5,0.0,False,True,centred_gaussian@s100,-0.3253,-19.23342,False,True
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,corrected,attention_rollout,Attention Rollout,0.13222,1.0,5,1.0,True,False,dataset_mean,0.1322,12.67051,True,False
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,corrected,integrated_gradients,IG,0.02801,4.0,5,0.25,False,False,dataset_mean,0.028,5.99781,True,False
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,corrected,kernelshap,KernelSHAP,0.03392,3.0,5,0.5,False,False,dataset_mean,0.0339,4.78014,True,False
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,corrected,lime,LIME,0.06927,2.0,5,0.75,False,False,dataset_mean,0.0693,7.48364,True,False
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,corrected,vit_gradcam,Grad-CAM,0.01222,5.0,5,0.0,False,True,dataset_mean,0.0122,1.3664,False,False
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,primary,attention_rollout,Attention Rollout,0.37298,5.0,5,0.0,False,False,centred_gaussian@s20,-0.4312,-16.00667,False,True
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,primary,integrated_gradients,IG,1.28575,1.0,5,1.0,True,False,centred_gaussian@s20,0.4816,1.26474,False,False
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,primary,kernelshap,KernelSHAP,0.64249,3.0,5,0.5,False,False,centred_gaussian@s20,-0.1617,-1.39988,False,True
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,primary,lime,LIME,0.64884,2.0,5,0.75,False,False,centred_gaussian@s20,-0.1553,-0.2679,False,True
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,primary,vit_gradcam,Grad-CAM,0.38767,4.0,5,0.25,False,True,centred_gaussian@s20,-0.4165,-9.41026,False,True
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,corrected,attention_rollout,Attention Rollout,0.06447,4.0,5,0.25,False,False,constant,0.0645,8.77917,True,False
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,corrected,integrated_gradients,IG,0.63276,1.0,5,1.0,True,False,constant,0.6328,1.48511,True,False
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,corrected,kernelshap,KernelSHAP,0.19627,2.0,5,0.75,False,False,constant,0.1963,2.19542,True,False
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,corrected,lime,LIME,0.01998,5.0,5,0.0,False,False,constant,0.02,0.05472,False,False
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,corrected,vit_gradcam,Grad-CAM,0.08643,3.0,5,0.5,False,True,constant,0.0864,4.39855,True,False
+carrotweeds,vit_b16,localisation,auc,primary,attention_rollout,Attention Rollout,0.71032,1.0,5,1.0,True,False,centred_gaussian@s100,-0.1455,-10.52325,False,True
+carrotweeds,vit_b16,localisation,auc,primary,integrated_gradients,IG,0.50924,4.0,5,0.25,False,False,centred_gaussian@s100,-0.3466,-34.48406,False,True
+carrotweeds,vit_b16,localisation,auc,primary,kernelshap,KernelSHAP,0.57806,2.0,5,0.75,False,False,centred_gaussian@s100,-0.2777,-20.69551,False,True
+carrotweeds,vit_b16,localisation,auc,primary,lime,LIME,0.57282,3.0,5,0.5,False,False,centred_gaussian@s100,-0.283,-20.58182,False,True
+carrotweeds,vit_b16,localisation,auc,primary,vit_gradcam,Grad-CAM,0.49182,5.0,5,0.0,False,True,centred_gaussian@s100,-0.364,-28.31111,False,True
+carrotweeds,vit_b16,localisation,auc,corrected,attention_rollout,Attention Rollout,0.14613,1.0,5,1.0,True,False,constant,0.1461,15.52065,True,False
+carrotweeds,vit_b16,localisation,auc,corrected,integrated_gradients,IG,0.00301,5.0,5,0.0,False,False,constant,0.003,2.86829,True,False
+carrotweeds,vit_b16,localisation,auc,corrected,kernelshap,KernelSHAP,0.02408,3.0,5,0.5,False,False,constant,0.0241,3.856,True,False
+carrotweeds,vit_b16,localisation,auc,corrected,lime,LIME,0.03063,2.0,5,0.75,False,False,constant,0.0306,4.77896,True,False
+carrotweeds,vit_b16,localisation,auc,corrected,vit_gradcam,Grad-CAM,0.00765,4.0,5,0.25,False,True,constant,0.0077,1.78604,False,False
+carrotweeds,vit_b16,localisation,pointing_game,corrected_content,attention_rollout,Attention Rollout,0.20593,1.0,5,1.0,True,False,excess_green@bl7,-0.1177,-4.91881,False,True
+carrotweeds,vit_b16,localisation,pointing_game,corrected_content,integrated_gradients,IG,0.16415,2.0,5,0.75,False,False,excess_green@bl7,-0.1594,-5.48594,False,True
+carrotweeds,vit_b16,localisation,pointing_game,corrected_content,kernelshap,KernelSHAP,0.08342,4.0,5,0.25,False,False,excess_green@bl7,-0.2402,-9.84921,False,True
+carrotweeds,vit_b16,localisation,pointing_game,corrected_content,lime,LIME,0.0991,3.0,5,0.5,False,False,excess_green@bl7,-0.2245,-9.74574,False,True
+carrotweeds,vit_b16,localisation,pointing_game,corrected_content,vit_gradcam,Grad-CAM,0.02776,5.0,5,0.0,False,True,excess_green@bl7,-0.2958,-11.424,False,True
+carrotweeds,vit_b16,localisation,attribution_localisation,corrected_content,attention_rollout,Attention Rollout,0.06571,3.0,5,0.5,False,False,excess_green,-0.0731,-4.2769,False,True
+carrotweeds,vit_b16,localisation,attribution_localisation,corrected_content,integrated_gradients,IG,0.09227,2.0,5,0.75,False,False,excess_green,-0.0466,-2.63216,False,True
+carrotweeds,vit_b16,localisation,attribution_localisation,corrected_content,kernelshap,KernelSHAP,0.05927,4.0,5,0.25,False,False,excess_green,-0.0796,-4.27441,False,True
+carrotweeds,vit_b16,localisation,attribution_localisation,corrected_content,lime,LIME,0.11256,1.0,5,1.0,True,False,excess_green,-0.0263,-1.39696,False,True
+carrotweeds,vit_b16,localisation,attribution_localisation,corrected_content,vit_gradcam,Grad-CAM,0.05549,5.0,5,0.0,False,True,excess_green,-0.0834,-2.65795,False,True
+carrotweeds,vit_b16,localisation,top_k_intersection,corrected_content,attention_rollout,Attention Rollout,0.2109,2.0,5,0.75,False,False,excess_green@bl7,-0.105,-8.03906,False,True
+carrotweeds,vit_b16,localisation,top_k_intersection,corrected_content,integrated_gradients,IG,0.14799,4.0,5,0.25,False,False,excess_green@bl7,-0.1679,-12.09868,False,True
+carrotweeds,vit_b16,localisation,top_k_intersection,corrected_content,kernelshap,KernelSHAP,0.17441,3.0,5,0.5,False,False,excess_green@bl7,-0.1415,-6.39032,False,True
+carrotweeds,vit_b16,localisation,top_k_intersection,corrected_content,lime,LIME,0.22912,1.0,5,1.0,True,False,excess_green@bl7,-0.0868,-4.05067,False,True
+carrotweeds,vit_b16,localisation,top_k_intersection,corrected_content,vit_gradcam,Grad-CAM,0.04617,5.0,5,0.0,False,True,excess_green@bl7,-0.2697,-12.152,False,True
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,corrected_content,attention_rollout,Attention Rollout,0.13222,1.0,5,1.0,True,False,excess_green@bl7,-0.116,-15.36216,False,True
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,corrected_content,integrated_gradients,IG,0.02801,4.0,5,0.25,False,False,excess_green@bl7,-0.2202,-22.83556,False,True
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,corrected_content,kernelshap,KernelSHAP,0.03392,3.0,5,0.5,False,False,excess_green@bl7,-0.2143,-18.83534,False,True
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,corrected_content,lime,LIME,0.06927,2.0,5,0.75,False,False,excess_green@bl7,-0.1789,-16.53981,False,True
+carrotweeds,vit_b16,localisation,relevance_rank_accuracy,corrected_content,vit_gradcam,Grad-CAM,0.01222,5.0,5,0.0,False,True,excess_green@bl7,-0.236,-15.44441,False,True
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,corrected_content,attention_rollout,Attention Rollout,0.06447,4.0,5,0.25,False,False,excess_green,-0.0623,-5.65315,False,True
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,corrected_content,integrated_gradients,IG,0.63276,1.0,5,1.0,True,False,excess_green,0.506,1.1832,False,False
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,corrected_content,kernelshap,KernelSHAP,0.19627,2.0,5,0.75,False,False,excess_green,0.0695,0.77266,False,False
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,corrected_content,lime,LIME,0.01998,5.0,5,0.0,False,False,excess_green,-0.1068,-0.29169,False,True
+carrotweeds,vit_b16,localisation,relevance_mass_accuracy,corrected_content,vit_gradcam,Grad-CAM,0.08643,3.0,5,0.5,False,True,excess_green,-0.0403,-1.68239,False,True
+carrotweeds,vit_b16,localisation,auc,corrected_content,attention_rollout,Attention Rollout,0.14613,1.0,5,1.0,True,False,excess_green@bl7,-0.0387,-5.6606,False,True
+carrotweeds,vit_b16,localisation,auc,corrected_content,integrated_gradients,IG,0.00301,5.0,5,0.0,False,False,excess_green@bl7,-0.1818,-25.00547,False,True
+carrotweeds,vit_b16,localisation,auc,corrected_content,kernelshap,KernelSHAP,0.02408,3.0,5,0.5,False,False,excess_green@bl7,-0.1607,-17.30615,False,True
+carrotweeds,vit_b16,localisation,auc,corrected_content,lime,LIME,0.03063,2.0,5,0.75,False,False,excess_green@bl7,-0.1542,-16.47041,False,True
+carrotweeds,vit_b16,localisation,auc,corrected_content,vit_gradcam,Grad-CAM,0.00765,4.0,5,0.25,False,True,excess_green@bl7,-0.1771,-19.7225,False,True

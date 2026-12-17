@@ -1,0 +1,57 @@
+# Citation metadata for this repository (https://citation-file-format.github.io/).
+# The software DOI (Zenodo) and the paper DOI are added once they exist.
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper below."
+type: software
+title: "xai-nulls: null-map tests and a localisation correction for XAI evaluation metrics"
+version: 0.1.0
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/AI-RLA/xai-nulls"
+authors:
+  - family-names: "Niehaus"
+    given-names: "Lukas"
+    orcid: "https://orcid.org/0009-0009-9978-6851"
+    affiliation: "Osnabrück University of Applied Sciences"
+  - family-names: "Wachter"
+    given-names: "Paul"
+    orcid: "https://orcid.org/0000-0002-6224-6140"
+    affiliation: "Osnabrück University of Applied Sciences"
+  - family-names: "Schöning"
+    given-names: "Julius"
+    orcid: "https://orcid.org/0000-0003-4921-5179"
+    affiliation: "Osnabrück University of Applied Sciences"
+abstract: >-
+  Eight image-independent null maps (a constant, uniform noise, a centred Gaussian blob at
+  five widths, the dataset-mean map), an admissibility test that asks whether the best real
+  saliency map beats the best null map at a 95% bootstrap interval, and a permutation
+  correction for localisation metrics that scores any image-independent map at zero by
+  construction. Works with Quantus 0.5.3 and depends on numpy only.
+keywords:
+  - explainable AI
+  - saliency maps
+  - evaluation metrics
+  - Quantus
+  - null models
+  - agriculture
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Can a Gaussian Blob Beat Real Saliency Maps? Testing Quantitative XAI Evaluation Metrics
+    with Null Maps on Agricultural Images
+  authors:
+    - family-names: "Niehaus"
+      given-names: "Lukas"
+      orcid: "https://orcid.org/0009-0009-9978-6851"
+    - family-names: "Wachter"
+      given-names: "Paul"
+      orcid: "https://orcid.org/0000-0002-6224-6140"
+    - family-names: "Schöning"
+      given-names: "Julius"
+      orcid: "https://orcid.org/0000-0003-4921-5179"
+  conference:
+    name: "47. GIL-Jahrestagung 2027"
+  collection-title: "Lecture Notes in Informatics (LNI)"
+  publisher:
+    name: "Gesellschaft für Informatik e.V."
+  year: 2027

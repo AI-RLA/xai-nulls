@@ -1,0 +1,17 @@
+dataset,arch,method,metric,score
+plantvillage,resnet50,gradcam,faithfulness_correlation,0.029486191110726825
+plantvillage,resnet50,gradcam,pixel_flipping,0.23290838545676046
+plantvillage,resnet50,gradcam,monotonicity,0.6361044689352404
+plantvillage,resnet50,gradcam,sparseness,0.5148406649928093
+plantvillage,resnet50,integrated_gradients,faithfulness_correlation,-0.02563589163232552
+plantvillage,resnet50,integrated_gradients,pixel_flipping,0.24504039200897132
+plantvillage,resnet50,integrated_gradients,monotonicity,0.5366768904224279
+plantvillage,resnet50,integrated_gradients,sparseness,0.5985418751781003
+plantvillage,resnet50,kernelshap,faithfulness_correlation,0.005668869482997394
+plantvillage,resnet50,kernelshap,pixel_flipping,0.24176086198439642
+plantvillage,resnet50,kernelshap,monotonicity,0.2539255002731971
+plantvillage,resnet50,kernelshap,sparseness,0.3814470531815834
+plantvillage,resnet50,lime,faithfulness_correlation,-0.010452746411644998
+plantvillage,resnet50,lime,pixel_flipping,0.2507019188312785
+plantvillage,resnet50,lime,monotonicity,0.29633926384772374
+plantvillage,resnet50,lime,sparseness,0.378874829920715
